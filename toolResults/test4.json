@@ -1,0 +1,2789 @@
+{
+  "income": {
+    "structured": null,
+    "compliance": [
+      {
+        "analysis": "Ensure that the base pay is consistent across documents",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.11.25 - 07.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.12.25 - 06.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/ato_notice_assessment_james_volt_001_20260205_131044_2109.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Volt NOA FY22.23.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/processed/James Volt NOA FY22.23.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 3,
+          "explanation": "Analysis of base pay consistency across all three documents reveals strong consistency with no discrepancies. Document 1 (Payslip 07.11.25-07.12.25) shows gross monthly salary of $12,500.00 AUD with stated annual salary of $150,000.00 AUD. Document 2 (Payslip 07.12.25-06.01.26) shows identical monthly salary of $12,500.00 AUD with stated annual salary of $150,000.00 AUD. Document 3 (NOA FY22-23) confirms taxable income of $150,000.00 AUD for the tax year ended 30 June 2023. The calculated annual salary from monthly figures ($12,500 x 12 = $150,000) matches the stated annual salary in both payslips and aligns with the NOA assessment. No hourly rates or hours worked are specified in any document, so no discrepancies exist in those areas. The base pay is entirely consistent across all documents with no variations detected."
+        }
+      },
+      {
+        "analysis": "Ensure that all payslips are from within the past 90 days",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.11.25 - 07.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.12.25 - 06.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 3,
+          "explanation": "Analysis of payslip recency based on days_old values: Payslip 1 (07.11.25 - 07.12.25) has days_old of 64 days, which is less than 90 days and passes. Payslip 2 (07.12.25 - 06.01.26) has days_old of 34 days, which is less than 90 days and passes. Since all payslips have days_old values less than 90 days, the overall analysis passes. Both payslips are within the required 90-day window from the current date of 2026-02-09."
+        }
+      },
+      {
+        "analysis": "Ensure that the annualised YTD income is consistent across documents and matches the base pay",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.11.25 - 07.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.12.25 - 06.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/ato_notice_assessment_james_volt_001_20260205_131044_2109.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Volt NOA FY22.23.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/processed/James Volt NOA FY22.23.pdf"
+          }
+        ],
+        "result": {
+          "passed": false,
+          "confidence": 2,
+          "explanation": "Analysis of annualised YTD income consistency across documents reveals significant discrepancies. The first payslip (07.11.25-07.12.25) shows annualised YTD income of $300,000.00 AUD based on YTD gross of $150,000.00 AUD (12 months of payments). The second payslip (07.12.25-06.01.26) shows annualised YTD income of $21,428.57 AUD based on YTD gross of only $12,500.00 AUD (1 month of payments), suggesting it represents the start of a new financial year. The NOA for FY22-23 shows taxable income of $150,000.00 AUD. The stated annual salary across both payslips is consistently $150,000.00 AUD. The inconsistency appears to stem from the second payslip representing a new financial year (FY25-26) with only one month of payments recorded, while the first payslip shows a full year of accumulated income. This creates a mathematical inconsistency where the annualised figures do not align when comparing across different financial periods. Additionally, the second payslip shows a different bank account (088-602 vs 638-609), which raises questions about income continuity. Without clarification on whether these represent different financial years or employment periods, the annualised YTD income cannot be confirmed as consistent."
+        }
+      },
+      {
+        "analysis": "Ensure that the employer's ABN is still active",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.11.25 - 07.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.12.25 - 06.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/ato_notice_assessment_james_volt_001_20260205_131044_2109.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Volt NOA FY22.23.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/processed/James Volt NOA FY22.23.pdf"
+          }
+        ],
+        "result": {
+          "passed": false,
+          "confidence": 1,
+          "explanation": "Unable to verify if the employer's ABN is still active. The documents show that TechCorp Pty Ltd has ABN 12 345 678 901, however the ABN lookup failed with an error message: \"Unable to fetch information for ABN 12 345 678 901: 'NoneType' object has no attribute 'find_all'\". This suggests either the ABN is invalid, the lookup service is unavailable, or there is a technical issue preventing verification. Without successful ABN verification, compliance cannot be confirmed. The ABN status (active, cancelled, or suspended) cannot be determined from the provided documents."
+        }
+      }
+    ]
+  },
+  "liability": {
+    "structured": {
+      "analysis": "Find and document all existing debts and financial obligations",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/home_loan_statement_james_volt_001_20260205_131042_7353.pdf",
+          "classification": "Commitments",
+          "new_file_name": "James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/processed/James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Payslip 07.11.25 - 07.12.25.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Payslip 07.12.25 - 06.01.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/ato_notice_assessment_james_volt_001_20260205_131044_2109.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Volt NOA FY22.23.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/processed/James Volt NOA FY22.23.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 3,
+            "explanation": "This liability was identified from the Westpac Home Loan statement dated 08.08.2025 - 04.02.2026. The document clearly identifies this as a home loan account for James Volt with account number 2924805213. Key details extracted:\n\nAccount Information:\n- Account Name: Home Loan\n- Account Holder: James Volt\n- Account Number: 2924805213\n- Financial Institution: Westpac Bank\n- Document Date: 2026-02-04 (most recent statement end date)\n\nLoan Details:\n- Current Balance: $565,730.85 AUD (as at 2026-02-04)\n- Interest Rate: 3.94% per annum\n- Interest Charged: $10,967.24 (for the statement period)\n- Monthly Payment: $3,004.20 AUD\n- Loan Term: 25 years (300 months)\n- Statement Period: 08.08.2025 to 04.02.2026\n\nTransaction Analysis:\n- The statement shows 6 loan repayment transactions totalling $18,025.20 in debits\n- Average monthly payment: $3,004.20 (consistent with stated minimum payment)\n- This confirms regular monthly repayments are being made\n\nNo credit report was provided in the documents, so in_credit_report is marked as 'not_in_credit_report'. The liability is clearly found in the supporting documents (the loan statement), so found_in_supporting_documents is marked as 'found_in_supporting_documents'. Ownership is 100% James Volt as he is the sole account holder.",
+            "liability_type": "mortgage",
+            "creditor_name": "Westpac Bank",
+            "bsb": null,
+            "ownership_status": null,
+            "ownership": [
+              {
+                "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+                "applicant_name": "James Volt",
+                "ownership_percent": 100.0
+              }
+            ],
+            "account_number": "2924805213",
+            "financial_institution": "Westpac Bank",
+            "credit_limit": null,
+            "current_balance": 565730.85,
+            "balance_date": "2026-02-04",
+            "payment_amount": 3004.2,
+            "payment_frequency": "monthly",
+            "end_date": null,
+            "start_date": "2025-08-08",
+            "loan_term_months": 300.0,
+            "interest_rate": 3.94,
+            "interest_charged": 10967.24,
+            "available_redraw": null,
+            "in_credit_report": "not_in_credit_report",
+            "found_in_supporting_documents": "found_in_supporting_documents",
+            "is_in_credit_report": false,
+            "is_in_supporting_documents": true,
+            "monthly_repayment": 3004.2,
+            "computed_credit_limit": 565730.85
+          }
+        ]
+      }
+    },
+    "compliance": []
+  },
+  "session_id": "4285ae49-395c-4ee3-b81c-9383fc34bcec",
+  "personal": {
+    "structured": {
+      "analysis": "Find all basic personal information for each applicant",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Payslip 07.11.25 - 07.12.25.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Payslip 07.12.25 - 06.01.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/ato_notice_assessment_james_volt_001_20260205_131044_2109.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Volt NOA FY22.23.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/processed/James Volt NOA FY22.23.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/drivers_licence_james_volt_front_20260205_131038_5115.pdf",
+          "classification": "Identification",
+          "new_file_name": "James Drivers License Front - 20.10.29.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/processed/James Drivers License Front - 20.10.29.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/medicare_james_volt_001_20260205_125150_4285.pdf",
+          "classification": "Identification",
+          "new_file_name": "James Medicare Card - 05.28.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/processed/James Medicare Card - 05.28.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/drivers_licence_james_volt_back_20260205_131038_5611.pdf",
+          "classification": "Identification",
+          "new_file_name": "James Volt Drivers License Back.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/processed/James Volt Drivers License Back.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 3,
+            "explanation": "Personal information extracted from multiple identification documents and employment records:\n\nName and Identity:\n- First Name: James (confirmed across all documents)\n- Last Name: Volt (confirmed across all documents)\n- Gender: Male (extracted from South Australian Driver License front)\n\nDate of Birth:\n- 22/11/1978 (extracted from South Australian Driver License front and Medicare Card, both showing consistent date)\n\nContact Information:\n- Email: david.smit@afgonline.com.au (provided in applicant data)\n- Phone Number: Not provided in any documents\n\nAddress:\n- Current Address: 7 Samantha Circus, New Mistyland SA 2080 (extracted from South Australian Driver License front)\n\nCitizenship:\n- Australia (inferred from Medicare Card issued by Commonwealth of Australia)\n\nIdentification Documents Provided:\n- Driver License Number: 57744203 (South Australian Driver License, valid until 20/10/2029)\n- Medicare Number: 770 564 712 / 9 (Australian Medicare Card, valid until 05/2028)\n- Passport Number: Not provided in any documents\n\nAll identification documents are currently valid. The applicant has provided two forms of identification (Driver License and Medicare Card), confirming provided_identification_documents as true.",
+            "id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+            "title": null,
+            "first_name": "James",
+            "middle_name": null,
+            "last_name": "Volt",
+            "date_of_birth": "1978-11-22",
+            "citizenship": "Australia",
+            "gender": "Male",
+            "email": "david.smit@afgonline.com.au",
+            "phone_number": null,
+            "current_address": "7 Samantha Circus, New Mistyland SA 2080",
+            "credit_score": null,
+            "drivers_licence_number": "57744203",
+            "passport_number": null,
+            "medicare_number": "770 564 712 / 9",
+            "provided_identification_documents": true,
+            "credit_score_source": null,
+            "full_name": "James Volt"
+          }
+        ]
+      }
+    },
+    "compliance": []
+  },
+  "employment": {
+    "structured": {
+      "analysis": "Build employment history for each applicant",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Payslip 07.11.25 - 07.12.25.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Payslip 07.12.25 - 06.01.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/ato_notice_assessment_james_volt_001_20260205_131044_2109.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Volt NOA FY22.23.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/processed/James Volt NOA FY22.23.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 3,
+            "explanation": "Employment history for James Volt based on analysis of three documents:\n\nCurrent Employment - TechCorp Pty Ltd (Full-time):\n\nEmployer Details:\n- Company Name: TechCorp Pty Ltd\n- ABN: 12 345 678 901\n- Address: 789 Pine Road, Brisbane QLD 4000\n- Employment Basis: Full-time (inferred from consistent monthly salary structure across all payslips)\n\nIncome Details:\n- Annual Salary: $150,000.00 AUD (stated on both payslips dated 07/11/2025-07/12/2025 and 07/12/2025-06/01/2026)\n- Monthly Gross: $12,500.00 AUD (consistent across both recent payslips)\n- Income Type: Gross salary paid monthly\n\nEmployment Status:\n- Current: Yes - The most recent payslip is dated 06/01/2026 (34 days old as of the document analysis date of 05/02/2026), indicating ongoing employment\n- Start Date: Not explicitly stated in any document\n- End Date: Not applicable as this is current employment\n\nSupporting Evidence:\n1. First Payslip (07/11/2025-07/12/2025): Shows YTD gross of $150,000.00 with YTD tax of $55,500.00, indicating 12 months of employment at this salary level\n2. Second Payslip (07/12/2025-06/01/2026): Shows YTD gross of $12,500.00 with YTD tax of $4,625.00, indicating this is the first pay period of the new financial year (FY2025-26)\n3. Notice of Assessment (FY2022-23): Confirms historical income of $150,000.00 for the 2022-23 tax year, demonstrating consistent employment at this salary level\n\nThe consistent annual salary of $150,000.00 across multiple documents and tax years, combined with the full-time employment basis and regular monthly payments, provides high confidence in this employment record.",
+            "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+            "applicant_first_name": "James",
+            "employer_name": "TechCorp Pty Ltd",
+            "employer_address": "789 Pine Road, Brisbane QLD 4000",
+            "unit_level": null,
+            "street_number": "789",
+            "street_name": "Pine",
+            "street_type": "Road",
+            "suburb": "Brisbane",
+            "state": "QLD",
+            "postcode": "4000",
+            "country": "Australia",
+            "employer_abn": "12 345 678 901",
+            "annualised_ytd_income": null,
+            "annual_salary": 150000.0,
+            "start_date": null,
+            "end_date": null,
+            "job_title": null,
+            "employment_basis": "full_time",
+            "current": true,
+            "income": [
+              {
+                "type": "gross",
+                "amount": 12500.0,
+                "frequency": "monthly",
+                "hours": null,
+                "rate": null
+              }
+            ],
+            "years_at_employment": null,
+            "employment_status": "PAYG"
+          }
+        ]
+      }
+    },
+    "compliance": []
+  },
+  "identification": {
+    "structured": {
+      "analysis": "Extract identification document details from Australian-issued ID cards and documents.\n    There may be duplicate documents. When you see this please include each document only once.",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/drivers_licence_james_volt_front_20260205_131038_5115.pdf",
+          "classification": "Identification",
+          "new_file_name": "James Drivers License Front - 20.10.29.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/processed/James Drivers License Front - 20.10.29.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/medicare_james_volt_001_20260205_125150_4285.pdf",
+          "classification": "Identification",
+          "new_file_name": "James Medicare Card - 05.28.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/processed/James Medicare Card - 05.28.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/drivers_licence_james_volt_back_20260205_131038_5611.pdf",
+          "classification": "Identification",
+          "new_file_name": "James Volt Drivers License Back.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/processed/James Volt Drivers License Back.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 3,
+            "explanation": "South Australian Driver License for James Volt. All information extracted directly from the front and back of the document. License number 57744203, card number 7528 8164 1175 7025, full name JAMES VOLT, date of birth 22/11/1978 (ISO: 1978-11-22), residential address 7 Samantha Circus, New Mistyland SA 2080, gender M, issuing state SA, issuing authority South Australia, issue date 21/10/2024 (ISO: 2024-10-21), and expiry date 20/10/2029 (ISO: 2029-10-20). All fields clearly visible and legible on the document. Document is currently valid and expires in 1348 days.",
+            "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+            "id_type": "Driver License",
+            "id_number": "57744203",
+            "expiry_date": "2029-10-20",
+            "date_of_issue": "2024-10-21",
+            "name_on_document": "JAMES VOLT",
+            "date_of_birth": "1978-11-22",
+            "gender": "M",
+            "citizenship": null,
+            "issuing_authority": "South Australia",
+            "issuing_state": "SA",
+            "card_number": "7528 8164 1175 7025",
+            "address": "7 Samantha Circus, New Mistyland SA 2080",
+            "days_until_expiry": 1348,
+            "is_valid": "YES: This document expires in 1348 days and IS valid."
+          },
+          {
+            "confidence": 3,
+            "explanation": "Australian Medicare Green Card for James Volt. Medicare reference number 770 564 712 with check digit 9 extracted from the card. Date of birth 22/11/1978 (ISO: 1978-11-22) matches the Driver License. Expiry date shown as 05/28 interpreted as May 2028 (ISO: 2028-05). Issued by Commonwealth of Australia. Citizenship confirmed as Australia. Document is currently valid and expires in 811 days.",
+            "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+            "id_type": "Medicare Card",
+            "id_number": "770 564 712 / 9",
+            "expiry_date": "2028-05",
+            "date_of_issue": null,
+            "name_on_document": "James Volt",
+            "date_of_birth": "1978-11-22",
+            "gender": null,
+            "citizenship": "Australia",
+            "issuing_authority": "Commonwealth of Australia",
+            "issuing_state": null,
+            "card_number": null,
+            "address": null,
+            "days_until_expiry": 811,
+            "is_valid": "YES: This document expires in 811 days and IS valid."
+          }
+        ]
+      }
+    },
+    "compliance": [
+      {
+        "analysis": "Ensure that all ID documents are valid and up to date, and that and DoB's are consistent",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/drivers_licence_james_volt_front_20260205_131038_5115.pdf",
+            "classification": "Identification",
+            "new_file_name": "James Drivers License Front - 20.10.29.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/processed/James Drivers License Front - 20.10.29.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/medicare_james_volt_001_20260205_125150_4285.pdf",
+            "classification": "Identification",
+            "new_file_name": "James Medicare Card - 05.28.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/processed/James Medicare Card - 05.28.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/drivers_licence_james_volt_back_20260205_131038_5611.pdf",
+            "classification": "Identification",
+            "new_file_name": "James Volt Drivers License Back.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/processed/James Volt Drivers License Back.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 3,
+          "explanation": "All ID documents provided are valid and up to date. The Driver License (expires 2029-10-20) is marked as valid with 1348 days until expiry. The Medicare Card (expires 2028-05) is marked as valid with 811 days until expiry. Both documents show consistent date of birth information for James Volt: 1978-11-22 (22/11/1978). No discrepancies were found between the identification documents. All documents are current and have not expired."
+        }
+      },
+      {
+        "analysis": "Ensure that the clients name on the ID matches the name of the payslips, income statements, tax returns and notice of assessments.",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/drivers_licence_james_volt_front_20260205_131038_5115.pdf",
+            "classification": "Identification",
+            "new_file_name": "James Drivers License Front - 20.10.29.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/processed/James Drivers License Front - 20.10.29.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/medicare_james_volt_001_20260205_125150_4285.pdf",
+            "classification": "Identification",
+            "new_file_name": "James Medicare Card - 05.28.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/processed/James Medicare Card - 05.28.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/drivers_licence_james_volt_back_20260205_131038_5611.pdf",
+            "classification": "Identification",
+            "new_file_name": "James Volt Drivers License Back.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/processed/James Volt Drivers License Back.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.11.25 - 07.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Payslip 07.12.25 - 06.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/ato_notice_assessment_james_volt_001_20260205_131044_2109.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "James Volt NOA FY22.23.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/processed/James Volt NOA FY22.23.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 3,
+          "explanation": "The applicant's name has been verified across all documents in the submission. The identification documents show the name as \"JAMES VOLT\" (Driver License Front and Back) and \"James Volt\" (Medicare Card). The employment and income documents consistently show the name as \"James Volt\" across both payslips (07.11.25-07.12.25 and 07.12.25-06.01.26) and the Notice of Assessment for FY22-23. All documents use the same name with only minor formatting variations (full capitals on driver license versus standard capitalization on other documents), which is normal and expected. There are no discrepancies in the applicant's name across identification, employment, income, and tax documents."
+        }
+      }
+    ]
+  },
+  "residential": {
+    "structured": {
+      "analysis": "Build residential history for each applicant",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/drivers_licence_james_volt_front_20260205_131038_5115.pdf",
+          "classification": "Identification",
+          "new_file_name": "James Drivers License Front - 20.10.29.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/processed/James Drivers License Front - 20.10.29.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Payslip 07.11.25 - 07.12.25.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Payslip 07.12.25 - 06.01.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/ato_notice_assessment_james_volt_001_20260205_131044_2109.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "James Volt NOA FY22.23.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/processed/James Volt NOA FY22.23.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/bank_statement_james_volt_001_20260205_131042_5348.pdf",
+          "classification": "Assets",
+          "new_file_name": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/processed/James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/bank_statement_james_volt_003_20260205_131044_9088.pdf",
+          "classification": "Assets",
+          "new_file_name": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/processed/James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 2,
+            "explanation": "Current residential address extracted from James Volt's South Australian Driver License dated 21/10/2024. The address is listed as 7 Samantha Circus, New Mistyland SA 2080. This is marked as current based on the driver license being the most recent identification document available. The start date is set to the driver license issue date (21/10/2024) as this is the earliest confirmed date this address is associated with the applicant. No end date is provided as this is the current address. Housing status cannot be determined from the available documents as there is no information indicating whether the applicant owns, rents, or has another arrangement at this address. Confidence is set to 2 rather than 3 because while the address is clearly stated on the driver license, there is no explicit confirmation that this remains the current address as of the current date (09/02/2026), though it is reasonable to assume it is current given the recent issue date and lack of contradictory information in other documents.",
+            "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+            "applicant_first_name": "James",
+            "start_date": "2024-10-21",
+            "end_date": null,
+            "address": "7 Samantha Circus, New Mistyland SA 2080",
+            "unit_level": null,
+            "street_number": "7",
+            "street_name": "Samantha",
+            "street_type": "Circus",
+            "suburb": "New Mistyland",
+            "state": "SA",
+            "postcode": "2080",
+            "country": "Australia",
+            "housing_status": null,
+            "current": true,
+            "years_at_address": 1.3
+          }
+        ]
+      }
+    },
+    "compliance": []
+  },
+  "files": [
+    {
+      "file_id": "fd2c1a0c-b997-477e-b636-a2f5985f681d",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/bank_statement_james_volt_001_20260205_131042_5348.pdf",
+      "classification": "Assets",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/processed/James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf"
+    },
+    {
+      "file_id": "dd46f0ad-423d-4301-bf97-1bcc6fd198e0:498e04e8-40a1-709b-12ae-d47f55d17b45_certificate",
+      "store_path": "s3://talos-uat-temporary/applications/4285ae49-395c-4ee3-b81c-9383fc34bcec/a7c8b05a-126a-4420-b2db-c4a3faff7830/James Volt (498e04) Signed consent.certificate.pdf",
+      "classification": "E-Signed",
+      "processed_key": "applications/4285ae49-395c-4ee3-b81c-9383fc34bcec/a7c8b05a-126a-4420-b2db-c4a3faff7830/James Volt (498e04) Signed consent.certificate.pdf"
+    },
+    {
+      "file_id": "d5a0866e-18de-497d-85c7-94e6ebbd2589",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/drivers_licence_james_volt_front_20260205_131038_5115.pdf",
+      "classification": "Identification",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/fcb31280-1c9d-4790-a278-d2dd4e01b734/processed/James Drivers License Front - 20.10.29.pdf"
+    },
+    {
+      "file_id": "f58cf54c-0a8f-4d22-a794-119a3e1ef528",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/payslip_james_volt_001_20260205_131039_1619.pdf",
+      "classification": "Employment Income",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8e7b3b98-9c10-433b-b9a4-903095cd48dd/processed/James Payslip 07.11.25 - 07.12.25.pdf"
+    },
+    {
+      "file_id": "78d06852-7cd9-4e53-bcf9-f39cac8595ea",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/bank_statement_james_volt_003_20260205_131044_9088.pdf",
+      "classification": "Assets",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/processed/James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf"
+    },
+    {
+      "file_id": "b42bd1b1-da83-461c-a53b-26d4439d0613",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/medicare_james_volt_001_20260205_125150_4285.pdf",
+      "classification": "Identification",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/5c9ee81f-433e-47e6-a51b-862d154ff766/processed/James Medicare Card - 05.28.pdf"
+    },
+    {
+      "file_id": "809b91e2-106e-46e8-9329-48390767ce59",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/salary_credit_account_james_volt_001_20260205_125151_6148.pdf",
+      "classification": "Assets",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/processed/James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf"
+    },
+    {
+      "file_id": "40701432-136c-4d1a-b480-a0ead79d0d40",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/home_loan_statement_james_volt_001_20260205_131042_7353.pdf",
+      "classification": "Commitments",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/processed/James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf"
+    },
+    {
+      "file_id": "dd46f0ad-423d-4301-bf97-1bcc6fd198e0:498e04e8-40a1-709b-12ae-d47f55d17b45_signed",
+      "store_path": "s3://talos-uat-temporary/applications/4285ae49-395c-4ee3-b81c-9383fc34bcec/a7c8b05a-126a-4420-b2db-c4a3faff7830/James Volt (498e04) Signed consent.pdf",
+      "classification": "E-Signed",
+      "processed_key": "applications/4285ae49-395c-4ee3-b81c-9383fc34bcec/a7c8b05a-126a-4420-b2db-c4a3faff7830/James Volt (498e04) Signed consent.pdf"
+    },
+    {
+      "file_id": "e43e831f-d3db-4bd5-844e-a19426f54f58",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/payslip_james_volt_002_20260205_131040_9204.pdf",
+      "classification": "Employment Income",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/4c150e0b-f566-4d41-8a10-77c56b1142cb/processed/James Payslip 07.12.25 - 06.01.26.pdf"
+    },
+    {
+      "file_id": "990df248-23ba-49c4-9a26-0e32a11f0908",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/drivers_licence_james_volt_back_20260205_131038_5611.pdf",
+      "classification": "Identification",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8ac983a1-9709-4aea-a699-d1fb30401a5a/processed/James Volt Drivers License Back.pdf"
+    },
+    {
+      "file_id": "40badf1c-16f2-466a-bd74-3aa7717ecca2",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/ato_notice_assessment_james_volt_001_20260205_131044_2109.pdf",
+      "classification": "Employment Income",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/398eb6dc-90b9-428f-a1fe-a3d491201437/processed/James Volt NOA FY22.23.pdf"
+    }
+  ],
+  "self_employment": {
+    "structured": {
+      "analysis": "Find and document all self employed income. If the applicant does not have self employed income (i.e. only has PAYG) do not fill this. It should not be filled with payg income",
+      "documents": [],
+      "result": null
+    },
+    "compliance": []
+  },
+  "asset": {
+    "structured": {
+      "analysis": "Find and document all assets owned by the applicants",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/bank_statement_james_volt_001_20260205_131042_5348.pdf",
+          "classification": "Assets",
+          "new_file_name": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/processed/James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/bank_statement_james_volt_003_20260205_131044_9088.pdf",
+          "classification": "Assets",
+          "new_file_name": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/processed/James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/salary_credit_account_james_volt_001_20260205_125151_6148.pdf",
+          "classification": "Assets",
+          "new_file_name": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/processed/James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 3,
+            "explanation": "Bank transaction account statement for James Volt from Commonwealth Bank dated 05.01.26 - 04.02.26. The closing balance as at 2026-02-04 is $18,479.64. This is a transaction account (not a loan account) held in the applicant's name at 789 Pine Road, Brisbane QLD 4000.",
+            "asset_name": "CBA Complete Access Transaction Account",
+            "asset_type": "bank_account",
+            "bsb": "062-000",
+            "account_number": "1490571423",
+            "ownership_status": null,
+            "ownership": [
+              {
+                "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+                "applicant_name": "James Volt",
+                "ownership_percent": 100.0
+              }
+            ],
+            "vehicle_type": null,
+            "vehicle_model": null,
+            "vehicle_make": null,
+            "vehicle_year": null,
+            "location": null,
+            "financial_institution": "Commonwealth Bank",
+            "estimated_value": 18479.64,
+            "valuation_date": "2026-02-04",
+            "income_amount": null,
+            "frequency": null,
+            "monthly_income": 0.0
+          },
+          {
+            "confidence": 3,
+            "explanation": "Bank savings account statement for James Volt from ANZ Bank dated 05.01.26 - 04.02.26. The closing balance as at 2026-02-04 is $21,771.79. This is a savings account held in the applicant's name at 789 Pine Road, Brisbane QLD 4000.",
+            "asset_name": "ANZ Savings Account",
+            "asset_type": "bank_account",
+            "bsb": "013-000",
+            "account_number": "0814188963",
+            "ownership_status": null,
+            "ownership": [
+              {
+                "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+                "applicant_name": "James Volt",
+                "ownership_percent": 100.0
+              }
+            ],
+            "vehicle_type": null,
+            "vehicle_model": null,
+            "vehicle_make": null,
+            "vehicle_year": null,
+            "location": null,
+            "financial_institution": "ANZ Bank",
+            "estimated_value": 21771.79,
+            "valuation_date": "2026-02-04",
+            "income_amount": null,
+            "frequency": null,
+            "monthly_income": 0.0
+          },
+          {
+            "confidence": 3,
+            "explanation": "Bank transaction account statement for James Volt from Westpac Bank dated 06.11.25 - 04.02.26. The closing balance as at 2026-02-04 is $36,405.80. This is a salary credit transaction account held in the applicant's name.",
+            "asset_name": "Westpac Salary Credit Account",
+            "asset_type": "bank_account",
+            "bsb": "032-000",
+            "account_number": "0863665821",
+            "ownership_status": null,
+            "ownership": [
+              {
+                "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+                "applicant_name": "James Volt",
+                "ownership_percent": 100.0
+              }
+            ],
+            "vehicle_type": null,
+            "vehicle_model": null,
+            "vehicle_make": null,
+            "vehicle_year": null,
+            "location": null,
+            "financial_institution": "Westpac Bank",
+            "estimated_value": 36405.8,
+            "valuation_date": "2026-02-04",
+            "income_amount": null,
+            "frequency": null,
+            "monthly_income": 0.0
+          }
+        ]
+      }
+    },
+    "compliance": []
+  },
+  "transaction": {
+    "structured": {
+      "analysis": "Find and calculate all regular living expenses",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/bank_statement_james_volt_001_20260205_131042_5348.pdf",
+          "classification": "Assets",
+          "new_file_name": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/processed/James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/bank_statement_james_volt_003_20260205_131044_9088.pdf",
+          "classification": "Assets",
+          "new_file_name": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/processed/James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/salary_credit_account_james_volt_001_20260205_125151_6148.pdf",
+          "classification": "Assets",
+          "new_file_name": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/processed/James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/home_loan_statement_james_volt_001_20260205_131042_7353.pdf",
+          "classification": "Commitments",
+          "new_file_name": "James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/processed/James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf"
+        }
+      ],
+      "result": {
+        "dining_out": {
+          "average_monthly_amount": 865.3043511111111,
+          "transactions": [
+            {
+              "date": "2026-01-05",
+              "amount": -156.06,
+              "category": "dining_out",
+              "description": "Online Purchase - Hungry Jacks",
+              "balance": 7415.6,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Hungry Jacks is a fast food restaurant",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-06",
+              "amount": -7.1,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Uber Eats",
+              "balance": 12592.45,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Uber Eats is a food delivery service",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-09",
+              "amount": -120.73,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Hungry Jacks",
+              "balance": 15245.54,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Hungry Jacks is a fast food restaurant",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-17",
+              "amount": -249.7,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - The Clock Hotel",
+              "balance": 16788.56,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an EFTPOS purchase from The Clock Hotel, likely for dining out",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-17",
+              "amount": -78.31,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - The Golden Sheaf",
+              "balance": 16710.25,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an EFTPOS purchase from The Golden Sheaf, likely for dining out",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-18",
+              "amount": -197.0,
+              "category": "dining_out",
+              "description": "Online Purchase - Woolloomooloo ...",
+              "balance": 16060.19,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an online purchase, likely for dining out",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-19",
+              "amount": -63.03,
+              "category": "dining_out",
+              "description": "Online Purchase - The Unicorn Hotel",
+              "balance": 15701.57,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an online purchase, likely for dining out",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-22",
+              "amount": -215.57,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Woolloomooloo ...",
+              "balance": 19930.85,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an EFTPOS purchase, likely for dining out",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-25",
+              "amount": -269.16,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - The Star",
+              "balance": 15040.55,
+              "type": "DR",
+              "type_reason": "The balance went down and it's an EFTPOS purchase",
+              "category_reason": "The Star is likely a dining or entertainment venue",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-25",
+              "amount": -218.39,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Gloria Jeans",
+              "balance": 14479.66,
+              "type": "DR",
+              "type_reason": "The balance went down and it's an EFTPOS purchase",
+              "category_reason": "Gloria Jeans is a coffee shop",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-30",
+              "amount": -297.37,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Stan",
+              "balance": 23181.28,
+              "type": "DR",
+              "type_reason": "The amount is in the debit column and the balance went down",
+              "category_reason": "The description indicates a purchase at a restaurant or cafe",
+              "category_confidence": 2
+            },
+            {
+              "date": "2025-11-17",
+              "amount": -73.56,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Uber Eats",
+              "balance": 2365.32,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Uber Eats is a food delivery service",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-04",
+              "amount": -157.31,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Menulog",
+              "balance": 14295.09,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Menulog is a food delivery service",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-09",
+              "amount": -193.32,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Subway",
+              "balance": 13793.25,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Subway is a restaurant",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-24",
+              "amount": -118.86,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Menulog",
+              "balance": 13047.91,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Menulog is a food delivery service",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-10",
+              "amount": -142.92,
+              "category": "dining_out",
+              "description": "EFTPOS Purchase - Uber Eats",
+              "balance": 25160.64,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Uber Eats is a food delivery service",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 16,
+          "total_amount": 2558.39,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 685.9699999999999,
+              "transaction_count": 5,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 232.01029777777777
+            },
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 1575.0499999999997,
+              "transaction_count": 10,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 1598.1507333333332
+            },
+            {
+              "document_id": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 297.37,
+              "transaction_count": 1,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 301.73142666666666
+            }
+          ],
+          "group": "Recreation"
+        },
+        "gambling": {
+          "average_monthly_amount": 452.3384000000001,
+          "transactions": [
+            {
+              "date": "2026-01-06",
+              "amount": -247.86,
+              "category": "gambling",
+              "description": "EFTPOS Purchase - Crown Casino",
+              "balance": 12344.59,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Crown Casino is a gambling venue",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-20",
+              "amount": -138.46,
+              "category": "gambling",
+              "description": "Online Purchase - TAB",
+              "balance": 18890.77,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an online purchase from TAB, likely for gambling",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-22",
+              "amount": -59.48,
+              "category": "gambling",
+              "description": "Online Purchase - Sportsbet",
+              "balance": 20012.96,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an online purchase from Sportsbet, likely for gambling",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 3,
+          "total_amount": 445.80000000000007,
+          "coverage_months": 0.9855453350854139,
+          "merged_periods": [
+            [
+              "2026-01-05",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 445.80000000000007,
+              "transaction_count": 3,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 452.3384000000001
+            }
+          ],
+          "group": "Other"
+        },
+        "optical_and_pharmaceutical": {
+          "average_monthly_amount": 166.65223555555556,
+          "transactions": [
+            {
+              "date": "2026-01-06",
+              "amount": -298.91,
+              "category": "optical_and_pharmaceutical",
+              "description": "EFTPOS Purchase - Chemist Warehouse",
+              "balance": 12050.71,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Chemist Warehouse is a pharmacy",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-27",
+              "amount": -107.24,
+              "category": "optical_and_pharmaceutical",
+              "description": "Online Purchase - Chemist Warehouse",
+              "balance": 12554.86,
+              "type": "DR",
+              "type_reason": "The balance went down and it's an online purchase",
+              "category_reason": "Chemist Warehouse is a pharmacy",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-11",
+              "amount": -86.58,
+              "category": "optical_and_pharmaceutical",
+              "description": "EFTPOS Purchase - Chemist Warehouse",
+              "balance": 25074.07,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Chemist Warehouse is a pharmacy",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 3,
+          "total_amount": 492.73,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 86.58,
+              "transaction_count": 1,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 29.28328
+            },
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 406.15000000000003,
+              "transaction_count": 2,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 412.10686666666675
+            }
+          ],
+          "group": "Medical"
+        },
+        "telephone": {
+          "average_monthly_amount": 1342.0522488888892,
+          "transactions": [
+            {
+              "date": "2026-01-07",
+              "amount": -189.41,
+              "category": "telephone",
+              "description": "Online Purchase - Vodafone",
+              "balance": 14737.6,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Vodafone is a telecommunications company",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-08",
+              "amount": -30.54,
+              "category": "telephone",
+              "description": "EFTPOS Purchase - Vodafone",
+              "balance": 14473.13,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Vodafone is a telecommunications company",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-11",
+              "amount": -308.11,
+              "category": "telephone",
+              "description": "Bill Payment - Telstra",
+              "balance": 14685.79,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to Telstra, likely for telephone services",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-15",
+              "amount": -123.87,
+              "category": "telephone",
+              "description": "Bill Payment - Telstra",
+              "balance": 13749.11,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to Telstra, likely for telephone services",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-24",
+              "amount": -426.48,
+              "category": "telephone",
+              "description": "Bill Payment - Optus",
+              "balance": 17212.96,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to Optus, likely for telephone services",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-25",
+              "amount": -410.76,
+              "category": "telephone",
+              "description": "Bill Payment - Optus",
+              "balance": 15309.71,
+              "type": "DR",
+              "type_reason": "The balance went down and it's a bill payment",
+              "category_reason": "Optus is a telephone service provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-27",
+              "amount": -217.78,
+              "category": "telephone",
+              "description": "Online Purchase - Vodafone",
+              "balance": 12662.1,
+              "type": "DR",
+              "type_reason": "The balance went down and it's an online purchase",
+              "category_reason": "Vodafone is a telephone service provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-29",
+              "amount": -136.42,
+              "category": "telephone",
+              "description": "Bill Payment - Optus",
+              "balance": 17543.56,
+              "type": "DR",
+              "type_reason": "The balance went down and it's a bill payment",
+              "category_reason": "Optus is a telephone service provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-02-01",
+              "amount": -212.0,
+              "category": "telephone",
+              "description": "EFTPOS Purchase - Optus",
+              "balance": 19630.03,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Optus is a telecommunications provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-02-03",
+              "amount": -325.21,
+              "category": "telephone",
+              "description": "Bill Payment - Optus",
+              "balance": 19284.13,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Optus is a telecommunications provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-02-04",
+              "amount": -425.63,
+              "category": "telephone",
+              "description": "Bill Payment - Telstra",
+              "balance": 19059.44,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Telstra is a telecommunications provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-02-04",
+              "amount": -319.3,
+              "category": "telephone",
+              "description": "Bill Payment - Optus",
+              "balance": 18740.14,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Optus is a telecommunications provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-10",
+              "amount": -230.77,
+              "category": "telephone",
+              "description": "Bill Payment - Telstra",
+              "balance": 10641.66,
+              "type": "DR",
+              "type_reason": "Debit column and bill payment description",
+              "category_reason": "Telstra is a telephone service provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-23",
+              "amount": -13.83,
+              "category": "telephone",
+              "description": "EFTPOS Purchase - Vodafone",
+              "balance": 10208.56,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Vodafone is a telecommunications company",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-28",
+              "amount": -401.4,
+              "category": "telephone",
+              "description": "Bill Payment - Optus",
+              "balance": 22370.43,
+              "type": "DR",
+              "type_reason": "The amount is in the debit column and the balance went down",
+              "category_reason": "Optus is a telephone service provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-30",
+              "amount": -152.59,
+              "category": "telephone",
+              "description": "Bill Payment - Optus",
+              "balance": 23478.65,
+              "type": "DR",
+              "type_reason": "The amount is in the debit column and the balance went down",
+              "category_reason": "Optus is a telephone service provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-24",
+              "amount": -43.86,
+              "category": "telephone",
+              "description": "EFTPOS Purchase - Telstra",
+              "balance": 13166.77,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Telstra is a telecom provider",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 17,
+          "total_amount": 3967.9600000000005,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 43.86,
+              "transaction_count": 1,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 14.834426666666667
+            },
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 3125.51,
+              "transaction_count": 12,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 3171.350813333334
+            },
+            {
+              "document_id": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 798.59,
+              "transaction_count": 4,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 810.3026533333334
+            }
+          ],
+          "group": "Communications"
+        },
+        "media_streaming": {
+          "average_monthly_amount": 253.41638222222224,
+          "transactions": [
+            {
+              "date": "2026-01-08",
+              "amount": -178.02,
+              "category": "media_streaming",
+              "description": "EFTPOS Purchase - Spotify",
+              "balance": 14531.01,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Spotify is a media streaming service",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-05",
+              "amount": -183.09,
+              "category": "media_streaming",
+              "description": "EFTPOS Purchase - Spotify",
+              "balance": 5658.32,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Spotify is a media streaming service",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-22",
+              "amount": -76.17,
+              "category": "media_streaming",
+              "description": "Online Purchase - Stan",
+              "balance": 11197.63,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Stan is a media streaming service",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-11-20",
+              "amount": -59.84,
+              "category": "media_streaming",
+              "description": "EFTPOS Purchase - Amazon",
+              "balance": 2305.48,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Amazon is likely a subscription or purchase",
+              "category_confidence": 2
+            },
+            {
+              "date": "2025-12-10",
+              "amount": -179.18,
+              "category": "media_streaming",
+              "description": "EFTPOS Purchase - Netflix",
+              "balance": 13614.06,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Netflix is a streaming service",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-20",
+              "amount": -72.96,
+              "category": "media_streaming",
+              "description": "EFTPOS Purchase - Stan",
+              "balance": 13210.62,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Stan is a streaming service",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 6,
+          "total_amount": 749.26,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 311.98,
+              "transaction_count": 3,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 105.5185688888889
+            },
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 178.02,
+              "transaction_count": 1,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 180.63096000000002
+            },
+            {
+              "document_id": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 259.26,
+              "transaction_count": 2,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 263.06248
+            }
+          ],
+          "group": "Communications"
+        },
+        "public_transport": {
+          "average_monthly_amount": 145.63510666666667,
+          "transactions": [
+            {
+              "date": "2026-01-08",
+              "amount": -27.35,
+              "category": "public_transport",
+              "description": "EFTPOS Purchase - Uber",
+              "balance": 14503.66,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Uber is a ride-sharing service",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-23",
+              "amount": -262.8,
+              "category": "public_transport",
+              "description": "EFTPOS Purchase - Uber",
+              "balance": 18178.65,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an EFTPOS purchase from Uber, likely for public transport",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-17",
+              "amount": -140.44,
+              "category": "public_transport",
+              "description": "EFTPOS Purchase - Uber",
+              "balance": 13283.59,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Uber is a ride sharing service",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 3,
+          "total_amount": 430.59000000000003,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 140.44,
+              "transaction_count": 1,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 47.49992888888889
+            },
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 290.15000000000003,
+              "transaction_count": 2,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 294.4055333333334
+            }
+          ],
+          "group": "Transport"
+        },
+        "utilities": {
+          "average_monthly_amount": 3898.05508,
+          "transactions": [
+            {
+              "date": "2026-01-09",
+              "amount": -394.99,
+              "category": "utilities",
+              "description": "Bill Payment - Origin",
+              "balance": 14982.89,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to Origin, likely for energy services",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-11",
+              "amount": -132.65,
+              "category": "utilities",
+              "description": "Bill Payment - Origin",
+              "balance": 14301.0,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to Origin, likely for energy services",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-13",
+              "amount": -435.9,
+              "category": "utilities",
+              "description": "Bill Payment - AGL",
+              "balance": 14554.19,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to AGL, likely for energy services",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-15",
+              "amount": -58.47,
+              "category": "utilities",
+              "description": "EFTPOS Purchase - Origin Energy",
+              "balance": 13690.64,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an EFTPOS purchase from Origin Energy, likely for energy services",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-18",
+              "amount": -453.05,
+              "category": "utilities",
+              "description": "Bill Payment - Origin",
+              "balance": 16257.19,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to Origin, likely for energy or gas",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-19",
+              "amount": -295.59,
+              "category": "utilities",
+              "description": "Bill Payment - AGL",
+              "balance": 15764.6,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to AGL, likely for energy or gas",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-21",
+              "amount": -245.22,
+              "category": "utilities",
+              "description": "Bill Payment - Origin",
+              "balance": 21759.16,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to Origin, likely for energy or gas",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-22",
+              "amount": -146.05,
+              "category": "utilities",
+              "description": "Bill Payment - Origin",
+              "balance": 19294.71,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates a bill payment to Origin, likely for energy or gas",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-29",
+              "amount": -81.35,
+              "category": "utilities",
+              "description": "EFTPOS Purchase - Origin Energy",
+              "balance": 17462.21,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Origin Energy is an energy provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-30",
+              "amount": -256.54,
+              "category": "utilities",
+              "description": "EFTPOS Purchase - Origin Energy",
+              "balance": 17205.67,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Origin Energy is an energy provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-17",
+              "amount": -299.59,
+              "category": "utilities",
+              "description": "Online Purchase - AGL Energy",
+              "balance": 9030.45,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "AGL is an energy provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-18",
+              "amount": -295.23,
+              "category": "utilities",
+              "description": "Bill Payment - AGL",
+              "balance": 8685.22,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "AGL is an energy company",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-21",
+              "amount": -165.21,
+              "category": "utilities",
+              "description": "Bill Payment - AGL",
+              "balance": 12033.51,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "AGL is an energy company",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-29",
+              "amount": -441.83,
+              "category": "utilities",
+              "description": "Bill Payment - AGL",
+              "balance": 25147.03,
+              "type": "DR",
+              "type_reason": "The amount is in the debit column and the balance went down",
+              "category_reason": "AGL is a utility provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-02-01",
+              "amount": -140.04,
+              "category": "utilities",
+              "description": "Bill Payment - AGL",
+              "balance": 22069.84,
+              "type": "DR",
+              "type_reason": "The amount is in the debit column and the balance went down",
+              "category_reason": "AGL is a utility provider",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 15,
+          "total_amount": 3841.71,
+          "coverage_months": 0.9855453350854139,
+          "merged_periods": [
+            [
+              "2026-01-05",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 2499.81,
+              "transaction_count": 10,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 2536.47388
+            },
+            {
+              "document_id": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 1341.8999999999999,
+              "transaction_count": 5,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 1361.5811999999999
+            }
+          ],
+          "group": "Housing Costs"
+        },
+        "groceries": {
+          "average_monthly_amount": 318.8623822222222,
+          "transactions": [
+            {
+              "date": "2026-01-13",
+              "amount": -104.73,
+              "category": "groceries",
+              "description": "EFTPOS Purchase - Woolloomooloo ...",
+              "balance": 14990.1,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an EFTPOS purchase, likely for groceries",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-21",
+              "amount": -12.28,
+              "category": "groceries",
+              "description": "Online Purchase - Coles",
+              "balance": 22224.37,
+              "type": "DR",
+              "type_reason": "The balance went down indicating a debit",
+              "category_reason": "The description indicates an online purchase from Coles, likely for groceries",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-26",
+              "amount": -221.56,
+              "category": "groceries",
+              "description": "Online Purchase - Woolloomooloo ...",
+              "balance": 13922.89,
+              "type": "DR",
+              "type_reason": "The balance went down and it's an online purchase",
+              "category_reason": "Woolloomooloo is likely a grocery store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-02-01",
+              "amount": -32.17,
+              "category": "groceries",
+              "description": "EFTPOS Purchase - Woolworths",
+              "balance": 19597.86,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Woolworths is a grocery store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-16",
+              "amount": -54.7,
+              "category": "groceries",
+              "description": "Online Purchase - Aldi",
+              "balance": 9330.04,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Aldi is a grocery store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-02-02",
+              "amount": -47.46,
+              "category": "groceries",
+              "description": "EFTPOS Purchase - Woolworths",
+              "balance": 22022.38,
+              "type": "DR",
+              "type_reason": "The amount is in the debit column and the balance went down",
+              "category_reason": "Woolworths is a grocery store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-11-13",
+              "amount": -80.28,
+              "category": "groceries",
+              "description": "EFTPOS Purchase - Woolworths",
+              "balance": 2583.02,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Woolworths is a supermarket",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-11-22",
+              "amount": -35.44,
+              "category": "groceries",
+              "description": "EFTPOS Purchase - Woolworths",
+              "balance": 2270.04,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Woolworths is a supermarket",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-03",
+              "amount": -36.41,
+              "category": "groceries",
+              "description": "EFTPOS Purchase - IGA",
+              "balance": 25459.34,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "IGA is a supermarket",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-12",
+              "amount": -35.08,
+              "category": "groceries",
+              "description": "EFTPOS Purchase - Coles",
+              "balance": 25038.99,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Coles is a supermarket",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-16",
+              "amount": -198.37,
+              "category": "groceries",
+              "description": "EFTPOS Purchase - Aldi",
+              "balance": 24698.81,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Aldi is a supermarket",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-18",
+              "amount": -84.28,
+              "category": "groceries",
+              "description": "EFTPOS Purchase - Woolworths",
+              "balance": 24614.53,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Woolworths is a supermarket",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 12,
+          "total_amount": 942.7599999999999,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 469.86,
+              "transaction_count": 6,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 158.91709333333336
+            },
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 370.74,
+              "transaction_count": 4,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 376.17752
+            },
+            {
+              "document_id": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 102.16,
+              "transaction_count": 2,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 103.65834666666667
+            }
+          ],
+          "group": "Groceries"
+        },
+        "motor_vehicle": {
+          "average_monthly_amount": 403.57352000000003,
+          "transactions": [
+            {
+              "date": "2026-01-25",
+              "amount": -242.51,
+              "category": "motor_vehicle",
+              "description": "EFTPOS Purchase - Caltex",
+              "balance": 14798.04,
+              "type": "DR",
+              "type_reason": "The balance went down and it's an EFTPOS purchase",
+              "category_reason": "Caltex is a fuel station",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-02-04",
+              "amount": -260.5,
+              "category": "motor_vehicle",
+              "description": "EFTPOS Purchase - Caltex",
+              "balance": 18479.64,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Caltex is a fuel retailer",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-10",
+              "amount": -223.4,
+              "category": "motor_vehicle",
+              "description": "EFTPOS Purchase - Shell",
+              "balance": 10418.26,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Shell is a fuel station",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-13",
+              "amount": -74.59,
+              "category": "motor_vehicle",
+              "description": "EFTPOS Purchase - Shell",
+              "balance": 9346.47,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Shell is a fuel station",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-11-14",
+              "amount": -144.14,
+              "category": "motor_vehicle",
+              "description": "EFTPOS Purchase - Shell",
+              "balance": 2438.89,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Shell is a petrol station",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-11-22",
+              "amount": -58.04,
+              "category": "motor_vehicle",
+              "description": "EFTPOS Purchase - Shell",
+              "balance": 2212.0,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Shell is a petrol station",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-11",
+              "amount": -190.04,
+              "category": "motor_vehicle",
+              "description": "EFTPOS Purchase - Shell",
+              "balance": 13424.02,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Shell is a petrol station",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 7,
+          "total_amount": 1193.22,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 392.21999999999997,
+              "transaction_count": 3,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 132.65752
+            },
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 503.01,
+              "transaction_count": 2,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 510.38748000000004
+            },
+            {
+              "document_id": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 297.99,
+              "transaction_count": 2,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 302.36052
+            }
+          ],
+          "group": "Transport"
+        },
+        "other": {
+          "average_monthly_amount": 445.1782355555556,
+          "transactions": [
+            {
+              "date": "2026-01-27",
+              "amount": -191.54,
+              "category": "other",
+              "description": "EFTPOS Purchase - JB Hi-Fi",
+              "balance": 12986.91,
+              "type": "DR",
+              "type_reason": "The balance went down and it's an EFTPOS purchase",
+              "category_reason": "JB Hi-Fi is an electronics store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-08",
+              "amount": -20.0,
+              "category": "other",
+              "description": "ATM Withdrawal - Jimmy Quays ATM",
+              "balance": 5873.85,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "ATM withdrawal",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-09",
+              "amount": -20.0,
+              "category": "other",
+              "description": "ATM Withdrawal - Trevino Cove ATM",
+              "balance": 5853.85,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "ATM withdrawal",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-11",
+              "amount": -200.0,
+              "category": "other",
+              "description": "ATM Withdrawal - Andrew Triangle....",
+              "balance": 10218.26,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "ATM withdrawal",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-11",
+              "amount": -100.0,
+              "category": "other",
+              "description": "ATM Withdrawal - Combs Cross ATM",
+              "balance": 10118.26,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "ATM withdrawal",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-13",
+              "amount": -100.0,
+              "category": "other",
+              "description": "ATM Withdrawal - Jason Outlook ATM",
+              "balance": 9246.47,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "ATM withdrawal",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-14",
+              "amount": -200.0,
+              "category": "other",
+              "description": "ATM Withdrawal - Garcia Extensio...",
+              "balance": 9469.74,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "ATM withdrawal",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-15",
+              "amount": -100.0,
+              "category": "other",
+              "description": "ATM Withdrawal - Nathaniel Copse...",
+              "balance": 9369.74,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "ATM withdrawal",
+              "category_confidence": 2
+            },
+            {
+              "date": "2026-01-17",
+              "amount": -50.0,
+              "category": "other",
+              "description": "ATM Withdrawal - William Distrib...",
+              "balance": 8980.45,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "ATM withdrawal",
+              "category_confidence": 2
+            },
+            {
+              "date": "2025-11-11",
+              "amount": -122.27,
+              "category": "other",
+              "description": "EFTPOS Purchase - Harvey Norman",
+              "balance": 2804.95,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Harvey Norman is a retailer",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-11-11",
+              "amount": -141.65,
+              "category": "other",
+              "description": "EFTPOS Purchase - Officeworks",
+              "balance": 2663.3,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Officeworks is a retailer",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-13",
+              "amount": -70.77,
+              "category": "other",
+              "description": "EFTPOS Purchase - eBay",
+              "balance": 24897.18,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "eBay is an online marketplace",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 12,
+          "total_amount": 1316.23,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 334.69,
+              "transaction_count": 3,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 113.19959555555556
+            },
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 191.54,
+              "transaction_count": 1,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 194.34925333333334
+            },
+            {
+              "document_id": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 790.0,
+              "transaction_count": 8,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 801.5866666666667
+            }
+          ],
+          "group": "Other"
+        },
+        "personal_care": {
+          "average_monthly_amount": 335.42850666666675,
+          "transactions": [
+            {
+              "date": "2026-01-27",
+              "amount": -156.9,
+              "category": "personal_care",
+              "description": "Online Purchase - Priceline",
+              "balance": 12879.88,
+              "type": "DR",
+              "type_reason": "The balance went down and it's an online purchase",
+              "category_reason": "Priceline is a pharmacy",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-31",
+              "amount": -173.68,
+              "category": "personal_care",
+              "description": "EFTPOS Purchase - Chemist Warehouse",
+              "balance": 14216.28,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Chemist Warehouse is a pharmacy",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 2,
+          "total_amount": 330.58000000000004,
+          "coverage_months": 0.9855453350854139,
+          "merged_periods": [
+            [
+              "2026-01-05",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 330.58000000000004,
+              "transaction_count": 2,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 335.42850666666675
+            }
+          ],
+          "group": "Clothing & Personal Care"
+        },
+        "internet": {
+          "average_monthly_amount": 545.0079066666667,
+          "transactions": [
+            {
+              "date": "2026-01-29",
+              "amount": -251.32,
+              "category": "internet",
+              "description": "Bill Payment - Telstra",
+              "balance": 15033.84,
+              "type": "DR",
+              "type_reason": "The balance went down and it's a bill payment",
+              "category_reason": "Telstra is an internet service provider",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-29",
+              "amount": -285.81,
+              "category": "internet",
+              "description": "Bill Payment - Telstra",
+              "balance": 17679.98,
+              "type": "DR",
+              "type_reason": "The balance went down and it's a bill payment",
+              "category_reason": "Telstra is an internet service provider",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 2,
+          "total_amount": 537.13,
+          "coverage_months": 0.9855453350854139,
+          "merged_periods": [
+            [
+              "2026-01-05",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 537.13,
+              "transaction_count": 2,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 545.0079066666667
+            }
+          ],
+          "group": "Communications"
+        },
+        "repairs_and_maintenance": {
+          "average_monthly_amount": 294.34803555555555,
+          "transactions": [
+            {
+              "date": "2026-01-23",
+              "amount": -148.59,
+              "category": "repairs_and_maintenance",
+              "description": "Online Purchase - Bunnings",
+              "balance": 10059.97,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Bunnings is a hardware store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-24",
+              "amount": -278.61,
+              "category": "repairs_and_maintenance",
+              "description": "Online Purchase - Bunnings",
+              "balance": 9781.35,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Bunnings is a hardware store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-27",
+              "amount": -293.32,
+              "category": "repairs_and_maintenance",
+              "description": "Online Purchase - Bunnings",
+              "balance": 16545.96,
+              "type": "DR",
+              "type_reason": "The balance decreased indicating a debit",
+              "category_reason": "Bunnings is a hardware store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-11-23",
+              "amount": -78.72,
+              "category": "repairs_and_maintenance",
+              "description": "EFTPOS Purchase - Bunnings",
+              "balance": 2133.28,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Bunnings is a hardware store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-13",
+              "amount": -71.04,
+              "category": "repairs_and_maintenance",
+              "description": "EFTPOS Purchase - Bunnings",
+              "balance": 24967.95,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Bunnings is a hardware store",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 5,
+          "total_amount": 870.28,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 149.76,
+              "transaction_count": 2,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 50.652159999999995
+            },
+            {
+              "document_id": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+              "start_date": "2026-01-05",
+              "end_date": "2026-02-04",
+              "total_amount": 720.52,
+              "transaction_count": 3,
+              "period_duration_months": 0.9855453350854139,
+              "period_monthly_average": 731.0876266666667
+            }
+          ],
+          "group": "Housing Costs"
+        },
+        "cosmetics": {
+          "average_monthly_amount": 192.3469777777778,
+          "transactions": [
+            {
+              "date": "2025-11-10",
+              "amount": -110.18,
+              "category": "cosmetics",
+              "description": "EFTPOS Purchase - Priceline",
+              "balance": 2927.22,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Priceline is a pharmacy",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-11-26",
+              "amount": -75.16,
+              "category": "cosmetics",
+              "description": "EFTPOS Purchase - Priceline",
+              "balance": 1952.4,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Priceline is a pharmacy",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-07",
+              "amount": -136.77,
+              "category": "cosmetics",
+              "description": "EFTPOS Purchase - Priceline",
+              "balance": 13986.57,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Priceline is a pharmacy",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-30",
+              "amount": -52.16,
+              "category": "cosmetics",
+              "description": "EFTPOS Purchase - Priceline",
+              "balance": 25495.75,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Priceline is a pharmacy",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-19",
+              "amount": -194.43,
+              "category": "cosmetics",
+              "description": "EFTPOS Purchase - Priceline",
+              "balance": 24420.1,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "Priceline is a pharmacy",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 5,
+          "total_amount": 568.7,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 568.7,
+              "transaction_count": 5,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 192.3469777777778
+            }
+          ],
+          "group": "Clothing & Personal Care"
+        },
+        "alcohol_and_tobacco": {
+          "average_monthly_amount": 146.53139555555558,
+          "transactions": [
+            {
+              "date": "2025-11-24",
+              "amount": -105.72,
+              "category": "alcohol_and_tobacco",
+              "description": "EFTPOS Purchase - 7-Eleven",
+              "balance": 2027.56,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "7-Eleven is a convenience store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2025-12-05",
+              "amount": -171.75,
+              "category": "alcohol_and_tobacco",
+              "description": "EFTPOS Purchase - 7-Eleven",
+              "balance": 14123.34,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "7-Eleven is a convenience store",
+              "category_confidence": 3
+            },
+            {
+              "date": "2026-01-05",
+              "amount": -155.77,
+              "category": "alcohol_and_tobacco",
+              "description": "EFTPOS Purchase - 7-Eleven",
+              "balance": 25303.57,
+              "type": "DR",
+              "type_reason": "Debit column",
+              "category_reason": "7-Eleven is a convenience store",
+              "category_confidence": 3
+            }
+          ],
+          "transaction_count": 3,
+          "total_amount": 433.24,
+          "coverage_months": 2.9566360052562417,
+          "merged_periods": [
+            [
+              "2025-11-06",
+              "2026-02-04"
+            ]
+          ],
+          "breakdown": [
+            {
+              "document_id": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+              "start_date": "2025-11-06",
+              "end_date": "2026-02-04",
+              "total_amount": 433.24,
+              "transaction_count": 3,
+              "period_duration_months": 2.9566360052562417,
+              "period_monthly_average": 146.53139555555558
+            }
+          ],
+          "group": "Recreation"
+        },
+        "child_maintenance": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Childcare & Maintenance"
+        },
+        "daycare": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Childcare & Maintenance"
+        },
+        "nannies_and_babysitters": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Childcare & Maintenance"
+        },
+        "clothing_and_footwear": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Clothing & Personal Care"
+        },
+        "hecs_help": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Education"
+        },
+        "higher_education": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Education"
+        },
+        "private_schooling_and_tuition": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Education"
+        },
+        "public_primary_secondary_education": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Education"
+        },
+        "body_corp": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Housing Costs"
+        },
+        "council_rates": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Housing Costs"
+        },
+        "land_tax": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Housing Costs"
+        },
+        "home_and_contents": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "life_insurance": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "private_health": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "sickness_and_accident": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "vehicle_insurance": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "doctor_dentist": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Medical"
+        },
+        "pet_care": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Other"
+        },
+        "holidays": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Recreation"
+        },
+        "memberships": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Recreation"
+        },
+        "board": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Rent"
+        },
+        "rent": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Rent"
+        },
+        "parking_and_tolls": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Transport"
+        }
+      }
+    },
+    "compliance": [
+      {
+        "analysis": "Ensure all bank account transactions cover at least 90 days",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/bank_statement_james_volt_001_20260205_131042_5348.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/processed/James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/bank_statement_james_volt_003_20260205_131044_9088.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/processed/James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/salary_credit_account_james_volt_001_20260205_125151_6148.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/processed/James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/home_loan_statement_james_volt_001_20260205_131042_7353.pdf",
+            "classification": "Commitments",
+            "new_file_name": "James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/processed/James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf"
+          }
+        ],
+        "result": {
+          "passed": false,
+          "confidence": 3,
+          "explanation": "Analysis of bank account consecutive periods against the 90-day minimum requirement: Account #1423 has 30 consecutive days (2026-01-05 to 2026-02-04), which does not meet the 90-day requirement. Account #8963 has 30 consecutive days (2026-01-05 to 2026-02-04), which does not meet the 90-day requirement. Account #5821 has 90 consecutive days (2025-11-06 to 2026-02-04), which meets the requirement. Account #5213 has 180 consecutive days (2025-08-08 to 2026-02-04), which meets the requirement. Since accounts #1423 and #8963 fail to meet the minimum 90-day requirement, the overall compliance check fails."
+        }
+      },
+      {
+        "analysis": "Ensure that the all transaction files belong to the client.",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/bank_statement_james_volt_001_20260205_131042_5348.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/processed/James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/bank_statement_james_volt_003_20260205_131044_9088.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/processed/James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/salary_credit_account_james_volt_001_20260205_125151_6148.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/processed/James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/home_loan_statement_james_volt_001_20260205_131042_7353.pdf",
+            "classification": "Commitments",
+            "new_file_name": "James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/processed/James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 3,
+          "explanation": "All transaction files have been verified to belong to the same client, James Volt. Cross-referencing confirms: Account #1423 (Commonwealth Bank Complete Access) - James Volt at 789 Pine Road, Brisbane QLD 4000. Account #8963 (ANZ Bank Savings Account) - James Volt at 789 Pine Road, Brisbane QLD 4000. Account #5821 (Westpac Bank Salary Credit Account) - James Volt. Account #5213 (Westpac Bank Home Loan) - James Volt. All four accounts share the same account holder name and address information where available, confirming they belong to a single client. The transaction files represent a complete financial profile including transaction accounts, savings account, and loan account."
+        }
+      },
+      {
+        "analysis": "Cross reference all payments according to the payslips with the bank transactions and ensure they match.",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/bank_statement_james_volt_001_20260205_131042_5348.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/processed/James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/bank_statement_james_volt_003_20260205_131044_9088.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/processed/James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/salary_credit_account_james_volt_001_20260205_125151_6148.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/processed/James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/home_loan_statement_james_volt_001_20260205_131042_7353.pdf",
+            "classification": "Commitments",
+            "new_file_name": "James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/processed/James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf"
+          }
+        ],
+        "result": {
+          "passed": false,
+          "confidence": 3,
+          "explanation": "Compliance check failed due to missing bank transaction data. Two payslip payments were identified: 1) $7,875.00 to BSB 638-609, account 97593346 on 2025-12-07, and 2) $7,875.00 to BSB 088-602, account 95682614 on 2026-01-06. However, the Matching Transactions list is empty, indicating no bank transactions were provided for cross-reference verification. Without corresponding bank transaction records, it is impossible to confirm that the payslip payments were actually processed and cleared through the banking system. This represents a critical gap in the audit trail and prevents verification that funds were properly disbursed to the intended recipients."
+        }
+      },
+      {
+        "analysis": "Ensure there is not excessive gambling or overdraft activity",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/bank_statement_james_volt_001_20260205_131042_5348.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/edeb1992-75d7-416c-8ebd-1d1da4d0f8ad/processed/James Volt CBA Transaction #1423 05.01.26 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/bank_statement_james_volt_003_20260205_131044_9088.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c5e333ec-b99d-4711-929d-602097f7b3c1/processed/James Volt ANZ Savings #8963 05.01.26 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/salary_credit_account_james_volt_001_20260205_125151_6148.pdf",
+            "classification": "Assets",
+            "new_file_name": "James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/8caffecb-2628-4fb0-9eed-0b15de85b4ed/processed/James Volt Westpac Transaction #5821 06.11.25 - 04.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/home_loan_statement_james_volt_001_20260205_131042_7353.pdf",
+            "classification": "Commitments",
+            "new_file_name": "James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/32e6b0d1-de07-46eb-9ac7-0b8ad5522ee3/processed/James Volt Westpac Home Loan #5213 08.08.2025 - 04.02.2026.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 2,
+          "explanation": "Analysis of gambling and overdraft activity for account #1423 covering the period 2026-01-05 to 2026-02-04. Gambling activity identified: 3 transactions totaling $445.80 with a monthly average of $452.34. Specific transactions include Crown Casino ($247.86), TAB ($138.46), and Sportsbet ($59.48). No overdraft activity detected. While gambling activity is present, the total amount of approximately $446 over a one-month period and the relatively modest individual transaction amounts do not constitute excessive gambling activity. The activity appears to be occasional rather than habitual. No overdraft activity means no excessive overdraft concerns. Overall assessment: activity levels are within acceptable parameters and do not indicate problematic financial behavior."
+        }
+      }
+    ]
+  },
+  "username": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+  "summary": "Section: Missing/Invalid Documents\n- Bank transaction statements covering 90+ days for Commonwealth Bank #1490571423 (only 30 days provided)\n- Bank transaction statements covering 90+ days for ANZ Bank #0814188963 (only 30 days provided)\n- Payslip payment verification - salary deposits to BSB 638-609 account 97593346 and BSB 088-602 account 95682614 not found in provided bank statements\n- ABN verification for employer TechCorp Pty Ltd (ABN 12 345 678 901) - lookup failed, unable to confirm active status\n- Housing status documentation for James Volt's current address (7 Samantha Circus, New Mistyland SA 2080) - unclear if property is owned or rented\n\nSection: Requires Attention\n- Annualised YTD income inconsistency between payslips: First payslip shows $300,000 annualised YTD (12 months accumulated), second payslip shows $21,428.57 annualised YTD (1 month only), suggesting new financial year but requires clarification on employment continuity\n- Bank account discrepancy: Second payslip shows different bank account details (BSB 088-602 vs 638-609) than first payslip, raising questions about income continuity and account changes\n- Gambling activity detected: $445.80 in gambling transactions across Crown Casino ($247.86), TAB ($138.46), and Sportsbet ($59.48) during January 2026, though assessed as occasional rather than excessive\n- Westpac Home Loan #2924805213 liability of $565,730.85 found in supporting documents but not verified against credit report (credit report not provided)\n- Excessive telecommunications expenses: Monthly average of $1,342.05 across multiple providers (Telstra, Optus, Vodafone) with 17 transactions totaling $3,967.96 over 3-month period warrants review\n- Utilities expenses unusually high: Monthly average of $3,898.06 with 15 transactions totaling $3,841.71 in January-February 2026 alone, suggesting potential duplicate billing or multiple properties"
+}

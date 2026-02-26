@@ -1,0 +1,22 @@
+{
+  "side": "back",
+  "card_type": "Driver License",
+  "state": "SA",
+  "state_full": "South Australia",
+  "license_number": "57744203",
+  "card_number": "7528 8164 1175 7025",
+  "first_name": "James",
+  "last_name": "Volt",
+  "full_name": "James Volt",
+  "date_of_birth": "1978-11-22T00:00:00",
+  "address": "7 Samantha Circus",
+  "suburb": "New Mistyland",
+  "postcode": "2080",
+  "issue_date": "2024-10-21",
+  "expiry_date": "2029-10-20",
+  "license_class": "C",
+  "sex": "M",
+  "height": 191,
+  "eye_color": "HZL",
+  "conditions": "NONE"
+}

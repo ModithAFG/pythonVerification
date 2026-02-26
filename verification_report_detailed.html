@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Verification Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px 40px;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+        }
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .stat-label {
+            color: #6c757d;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .stat-passed { color: #28a745; }
+        .stat-failed { color: #dc3545; }
+        .stat-warnings { color: #ffc107; }
+        .stat-rate { color: #17a2b8; }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section-title {
+            font-size: 1.8em;
+            font-weight: 600;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            color: #2d3748;
+        }
+        .meta-info {
+            background: #e9ecef;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .meta-info p {
+            margin: 8px 0;
+            color: #495057;
+        }
+        .meta-info strong {
+            color: #2d3748;
+        }
+        .progress-bar {
+            height: 30px;
+            background: #e9ecef;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #28a745 0%, #20c997 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            transition: width 1s ease;
+        }
+        .group-section {
+            margin-bottom: 20px;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .group-header {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            cursor: pointer;
+            user-select: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s;
+        }
+        .group-header:hover {
+            background: #e9ecef;
+        }
+        .group-title {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #2d3748;
+        }
+        .group-stats {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+        .group-toggle {
+            font-size: 1.5em;
+            color: #6c757d;
+            transition: transform 0.3s;
+        }
+        .group-toggle.open {
+            transform: rotate(180deg);
+        }
+        .group-content {
+            padding: 20px;
+            display: none;
+        }
+        .group-content.open {
+            display: block;
+        }
+        .field-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #f1f3f5;
+        }
+        .field-item:last-child {
+            border-bottom: none;
+        }
+        .field-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .field-label {
+            font-weight: 600;
+            color: #2d3748;
+        }
+        .field-value {
+            color: #495057;
+            font-family: 'Courier New', monospace;
+            background: #f8f9fa;
+            padding: 6px 12px;
+            border-radius: 4px;
+            display: inline-block;
+            margin: 6px 0;
+        }
+        .field-meta {
+            color: #6c757d;
+            font-size: 0.85em;
+            margin: 4px 0;
+        }
+        .document-list {
+            margin: 8px 0 0 0;
+            padding: 0;
+        }
+        .document-item {
+            padding: 6px 12px;
+            margin: 4px 0;
+            background: #f8f9fa;
+            border-left: 3px solid #667eea;
+            border-radius: 4px;
+        }
+        .document-name {
+            font-family: 'Courier New', monospace;
+            font-size: 0.9em;
+            color: #495057;
+            margin-bottom: 2px;
+        }
+        .document-paths {
+            margin-left: 20px;
+            font-size: 0.85em;
+            color: #6c757d;
+        }
+        .show-more-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 6px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85em;
+            margin: 8px 0;
+            transition: background 0.2s;
+        }
+        .show-more-btn:hover {
+            background: #5568d3;
+        }
+        .extra-docs {
+            display: none;
+        }
+        .extra-docs.show {
+            display: block;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+        .badge-success {
+            background: #28a745;
+            color: white;
+        }
+        .badge-danger {
+            background: #dc3545;
+            color: white;
+        }
+        .badge-warning {
+            background: #ffc107;
+            color: #212529;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+    </style>
+    <script>
+        function toggleGroup(id) {
+            const content = document.getElementById('group-' + id);
+            const toggle = document.getElementById('toggle-' + id);
+            content.classList.toggle('open');
+            toggle.classList.toggle('open');
+        }
+        
+        function toggleDocs(id) {
+            const extraDocs = document.getElementById('extra-docs-' + id);
+            const btn = document.getElementById('btn-' + id);
+            extraDocs.classList.toggle('show');
+            if (extraDocs.classList.contains('show')) {
+                btn.textContent = 'Show Less';
+            } else {
+                btn.textContent = 'Show ' + btn.getAttribute('data-count') + ' More Documents';
+            }
+        }
+        
+        // Expand all groups on load
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.group-content').forEach(function(el) {
+                el.classList.add('open');
+            });
+            document.querySelectorAll('.group-toggle').forEach(function(el) {
+                el.classList.add('open');
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Data Verification Report</h1>
+            <p>February 24, 2026 at 12:58 PM</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value stat-passed">✓ 13</div>
+                <div class="stat-label">Passed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value stat-failed">✗ 1</div>
+                <div class="stat-label">Failed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value stat-warnings">⚠ 1</div>
+                <div class="stat-label">Unverifiable</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value stat-rate">92.9%</div>
+                <div class="stat-label">Success Rate</div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="meta-info">
+                <p><strong>📁 Aggregated File:</strong> volt3.json</p>
+                <p><strong>📂 Source Directory:</strong> testData\jameVolt2</p>
+                <p><strong>🔍 Total Checks:</strong> 15</p>
+            </div>
+            
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 92.85714285714286%">92.9%</div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">📋 Detailed Field Verification Results</h2>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(1)">
+                        <div class="group-title">👤 Personal Information</div>
+                        <div class="group-stats">
+                            <span style="color: #28a745;">✓ 6</span>
+                            <span style="color: #dc3545;">✗ 0</span>
+                            <span style="color: #ffc107;">⚠ 1</span>
+                            <span class="group-toggle open" id="toggle-1">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-1">
+
+                        <div style="margin: 20px 0; padding: 10px; background: #f8f9fa; border-radius: 6px;">
+                            <h4 style="margin: 0 0 10px 0; color: #2d3748;">💼 James Volt</h4>
+
+                            <div class="field-item">
+                                <div class="field-header">
+                                    <span class="field-label">✓ First Name:</span>
+                                    <span class="badge badge-success">VERIFIED</span>
+                                </div>
+                                <div class="field-value">James</div>
+<div class="field-meta">Found in 3 source document(s) (3 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ first_name</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ first_name</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 medicare_james_volt_001_20260205_125150_4285</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ first_name</div>
+                                </div>
+</div>
+                            </div>
+
+                            <div class="field-item">
+                                <div class="field-header">
+                                    <span class="field-label">✓ Last Name:</span>
+                                    <span class="badge badge-success">VERIFIED</span>
+                                </div>
+                                <div class="field-value">Volt</div>
+<div class="field-meta">Found in 3 source document(s) (3 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ last_name</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ last_name</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 medicare_james_volt_001_20260205_125150_4285</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ last_name</div>
+                                </div>
+</div>
+                            </div>
+
+                            <div class="field-item">
+                                <div class="field-header">
+                                    <span class="field-label">✓ Date of Birth:</span>
+                                    <span class="badge badge-success">VERIFIED</span>
+                                </div>
+                                <div class="field-value">1978-11-22</div>
+<div class="field-meta">Found in 3 source document(s) (3 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ date_of_birth</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ date_of_birth</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 medicare_james_volt_001_20260205_125150_4285</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ dob</div>
+                                </div>
+</div>
+                            </div>
+
+                            <div class="field-item">
+                                <div class="field-header">
+                                    <span class="field-label">✓ Gender:</span>
+                                    <span class="badge badge-success">VERIFIED</span>
+                                </div>
+                                <div class="field-value">Male</div>
+<div class="field-meta">Found in 2 source document(s) (2 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ sex</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ sex</div>
+                                </div>
+</div>
+                            </div>
+
+                            <div class="field-item">
+                                <div class="field-header">
+                                    <span class="field-label">✓ Phone:</span>
+                                    <span class="badge badge-success">VERIFIED</span>
+                                </div>
+                                <div class="field-value">0439 782 786</div>
+<div class="field-meta">Found in 1 source document(s) (1 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 phone_transcript_james_volt_001_20260205_125154_9393</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ customer_phone</div>
+                                </div>
+</div>
+                            </div>
+
+                            <div class="field-item">
+                                <div class="field-header">
+                                    <span class="field-label">✓ Current Address:</span>
+                                    <span class="badge badge-success">VERIFIED</span>
+                                </div>
+                                <div class="field-value">7 Samantha Circus, New Mistyland SA 2080</div>
+<div class="field-meta">Found in 2 source document(s) (2 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ address, suburb, state, postcode</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ address, suburb, state, postcode</div>
+                                </div>
+</div>
+                            </div>
+
+                            <div class="field-item">
+                                <div class="field-header">
+                                    <span class="field-label">⚠ Email:</span>
+                                    <span class="badge badge-warning">NOT VERIFIED</span>
+                                </div>
+                                <div class="field-value">david.smit@afgonline.com.au</div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(2)">
+                        <div class="group-title">🆔 Identification Documents</div>
+                        <div class="group-stats">
+                            <span style="color: #28a745;">✓ 2</span>
+                            <span style="color: #dc3545;">✗ 0</span>
+                            <span style="color: #ffc107;">⚠ 0</span>
+                            <span class="group-toggle open" id="toggle-2">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-2">
+
+                        <div style="margin: 20px 0; padding: 10px; background: #f8f9fa; border-radius: 6px;">
+                            <h4 style="margin: 0 0 10px 0; color: #2d3748;">🆔 James Volt</h4>
+
+                            <div class="field-item">
+                                <div class="field-header">
+                                    <span class="field-label">✓ Drivers Licence:</span>
+                                    <span class="badge badge-success">VERIFIED</span>
+                                </div>
+                                <div class="field-value">57744203</div>
+<div class="field-meta">Found in 2 source document(s) (2 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ license_number</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ license_number</div>
+                                </div>
+</div>
+                            </div>
+
+                            <div class="field-item">
+                                <div class="field-header">
+                                    <span class="field-label">✓ Medicare:</span>
+                                    <span class="badge badge-success">VERIFIED</span>
+                                </div>
+                                <div class="field-value">770 564 712 / 9</div>
+<div class="field-meta">Found in 1 source document(s) (1 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 medicare_james_volt_001_20260205_125150_4285</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ medicare_number, individual_number</div>
+                                </div>
+</div>
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(3)">
+                        <div class="group-title">💼 Employment Information</div>
+                        <div class="group-stats">
+                            <span style="color: #28a745;">✓ 1</span>
+                            <span style="color: #dc3545;">✗ 0</span>
+                            <span style="color: #ffc107;">⚠ 0</span>
+                            <span class="group-toggle open" id="toggle-3">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-3">
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ James - TechCorp Pty Ltd:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">gross: $12,500.00 monthly</div>
+<div class="field-meta">Found in 2 source document(s) (2 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_001_20260205_131039_1619</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ employer_name, gross_pay</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_002_20260205_131040_9204</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ employer_name, gross_pay</div>
+                                </div>
+</div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(4)">
+                        <div class="group-title">💰 Assets</div>
+                        <div class="group-stats">
+                            <span style="color: #28a745;">✓ 3</span>
+                            <span style="color: #dc3545;">✗ 0</span>
+                            <span style="color: #ffc107;">⚠ 1</span>
+                            <span class="group-toggle open" id="toggle-4">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-4">
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ James Volt - bank_account:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">$21,771.79 - BSB: 013-000 | Account: 0814188963</div>
+
+                            <div style="margin: 8px 0; color: #28a745; font-size: 0.9em;">
+                                <span style="font-weight: 600;">✓</span> Source closing_balance: $21,771.79
+                            </div>
+<div class="field-meta">Found in 1 source document(s) (1 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_003_20260205_131044_9088</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bsb, account_number, closing_balance</div>
+                                </div>
+</div>
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ James Volt - bank_account:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">$18,479.64 - BSB: 062-000 | Account: 1490571423</div>
+
+                            <div style="margin: 8px 0; color: #28a745; font-size: 0.9em;">
+                                <span style="font-weight: 600;">✓</span> Source closing_balance: $18,479.64
+                            </div>
+<div class="field-meta">Found in 1 source document(s) (1 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_001_20260205_131042_5348</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bsb, account_number, closing_balance</div>
+                                </div>
+</div>
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ James Volt - bank_account:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">$36,405.80 - BSB: 032-000 | Account: 0863665821</div>
+
+                            <div style="margin: 8px 0; color: #28a745; font-size: 0.9em;">
+                                <span style="font-weight: 600;">✓</span> Source closing_balance: $36,405.80
+                            </div>
+<div class="field-meta">Found in 1 source document(s) (1 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 salary_credit_account_james_volt_001_20260205_125151_6148</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bsb, account_number, closing_balance</div>
+                                </div>
+</div>
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">⚠ James Volt - bank_account:</span>
+                                <span class="badge badge-warning">NOT VERIFIED</span>
+                            </div>
+                            <div class="field-value">$10,762.57 - BSB: 062-000 | Account: 4829740942</div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(5)">
+                        <div class="group-title">📋 Liabilities</div>
+                        <div class="group-stats">
+                            <span style="color: #28a745;">✓ 1</span>
+                            <span style="color: #dc3545;">✗ 0</span>
+                            <span style="color: #ffc107;">⚠ 0</span>
+                            <span class="group-toggle open" id="toggle-5">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-5">
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Westpac Bank - mortgage:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">$565,730.85 - Account: 2924805213</div>
+
+                            <div style="margin: 8px 0; color: #28a745; font-size: 0.9em;">
+                                <span style="font-weight: 600;">✓</span> Source current_balance: $565,730.85
+                            </div>
+<div class="field-meta">Found in 1 source document(s) (1 occurrences)</div><div class="document-list">
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 home_loan_statement_james_volt_001_20260205_131042_7353</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ loan_account_number, current_balance</div>
+                                </div>
+</div>
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        
+        <div class="footer">
+            Generated by Data Verification System | 2026-02-24 12:58:05
+        </div>
+    </div>
+</body>
+</html>

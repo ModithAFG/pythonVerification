@@ -1,0 +1,16 @@
+{
+  "employee_name": "John Lender",
+  "employee_tfn": "360 174 677",
+  "employer_name": "National Australia Bank",
+  "employer_abn": "64 480 399 337",
+  "period_start": "2024-07-01T00:00:00",
+  "period_end": "2025-06-30T00:00:00",
+  "gross_income": 85000,
+  "tax_withheld": 19792.0,
+  "super_contribution": 9350.0,
+  "lump_sum_a": 0,
+  "lump_sum_b": 0,
+  "total_tax_withheld": 19792.0,
+  "income_code": "01",
+  "employment_type": "FULL TIME"
+}

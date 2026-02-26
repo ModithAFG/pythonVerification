@@ -1,0 +1,58 @@
+{
+  "account_holder": "Jim Johnson",
+  "loan_account_number": "4709183641",
+  "bank_name": "Bendigo Bank",
+  "loan_amount": 522779.10606720415,
+  "interest_rate": 5.152262846424295,
+  "term_years": 30,
+  "monthly_payment": 2855.2399074110567,
+  "statement_period": {
+    "start": "2025-08-09",
+    "end": "2026-02-05"
+  },
+  "payments": [
+    {
+      "date": "2025-08-01",
+      "payment_amount": 2855.2399074110567,
+      "principal_amount": 947.1035186571366,
+      "interest_amount": 1908.13638875392,
+      "remaining_balance": 521832.002548547
+    },
+    {
+      "date": "2025-09-01",
+      "payment_amount": 2855.2399074110567,
+      "principal_amount": 1239.68062302468,
+      "interest_amount": 1615.5592843863767,
+      "remaining_balance": 520592.3219255223
+    },
+    {
+      "date": "2025-10-01",
+      "payment_amount": 2855.2399074110567,
+      "principal_amount": 1459.542991298481,
+      "interest_amount": 1395.6969161125758,
+      "remaining_balance": 519132.7789342238
+    },
+    {
+      "date": "2025-11-01",
+      "payment_amount": 2855.2399074110567,
+      "principal_amount": 1079.3391698600074,
+      "interest_amount": 1775.9007375510494,
+      "remaining_balance": 518053.4397643638
+    },
+    {
+      "date": "2025-12-01",
+      "payment_amount": 2855.2399074110567,
+      "principal_amount": 1185.430891236422,
+      "interest_amount": 1669.8090161746347,
+      "remaining_balance": 516868.0088731274
+    },
+    {
+      "date": "2026-01-01",
+      "payment_amount": 2855.2399074110567,
+      "principal_amount": 1304.334580577836,
+      "interest_amount": 1550.9053268332207,
+      "remaining_balance": 515563.67429254955
+    }
+  ],
+  "current_balance": 515563.67429254955
+}

@@ -1,0 +1,218 @@
+{
+  "account_holder": "Jim Johnson",
+  "account_number": "4291447919",
+  "bsb": "013-000",
+  "bank_name": "ANZ",
+  "statement_period": {
+    "start": "2025-11-07",
+    "end": "2026-02-05"
+  },
+  "transactions": [
+    {
+      "date": "2025-11-14",
+      "description": "EFTPOS Purchase - Spotify",
+      "debit": 138.24930383321018,
+      "credit": null,
+      "balance": 2355.8488190370927
+    },
+    {
+      "date": "2025-11-16",
+      "description": "EFTPOS Purchase - Stan",
+      "debit": 175.29549544255113,
+      "credit": null,
+      "balance": 2180.5533235945413
+    },
+    {
+      "date": "2025-11-17",
+      "description": "EFTPOS Purchase - Vodafone",
+      "debit": 74.88209331147081,
+      "credit": null,
+      "balance": 2105.6712302830706
+    },
+    {
+      "date": "2025-11-17",
+      "description": "EFTPOS Purchase - Stan",
+      "debit": 118.41454710792145,
+      "credit": null,
+      "balance": 1987.2566831751492
+    },
+    {
+      "date": "2025-11-21",
+      "description": "EFTPOS Purchase - eBay",
+      "debit": 78.7747667446942,
+      "credit": null,
+      "balance": 1908.481916430455
+    },
+    {
+      "date": "2025-11-26",
+      "description": "EFTPOS Purchase - Origin Energy",
+      "debit": 109.6037839925797,
+      "credit": null,
+      "balance": 1798.8781324378751
+    },
+    {
+      "date": "2025-11-28",
+      "description": "Salary Credit - Payne-Gomez",
+      "debit": null,
+      "credit": 10000.0,
+      "balance": 11798.878132437876
+    },
+    {
+      "date": "2025-12-01",
+      "description": "EFTPOS Purchase - JB Hi-Fi",
+      "debit": 58.621649211630555,
+      "credit": null,
+      "balance": 11740.256483226245
+    },
+    {
+      "date": "2025-12-03",
+      "description": "EFTPOS Purchase - IGA",
+      "debit": 163.73605486700316,
+      "credit": null,
+      "balance": 11576.520428359241
+    },
+    {
+      "date": "2025-12-04",
+      "description": "EFTPOS Purchase - Subway",
+      "debit": 166.60319323494704,
+      "credit": null,
+      "balance": 11409.917235124294
+    },
+    {
+      "date": "2025-12-08",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 188.94293951726667,
+      "credit": null,
+      "balance": 11220.974295607028
+    },
+    {
+      "date": "2025-12-10",
+      "description": "EFTPOS Purchase - eBay",
+      "debit": 153.22551299770683,
+      "credit": null,
+      "balance": 11067.74878260932
+    },
+    {
+      "date": "2025-12-17",
+      "description": "EFTPOS Purchase - BP",
+      "debit": 156.074069931145,
+      "credit": null,
+      "balance": 10911.674712678176
+    },
+    {
+      "date": "2025-12-18",
+      "description": "EFTPOS Purchase - Shell",
+      "debit": 22.95470390803167,
+      "credit": null,
+      "balance": 10888.720008770144
+    },
+    {
+      "date": "2025-12-21",
+      "description": "EFTPOS Purchase - Uber",
+      "debit": 115.91262344980582,
+      "credit": null,
+      "balance": 10772.807385320339
+    },
+    {
+      "date": "2025-12-22",
+      "description": "EFTPOS Purchase - Harvey Norman",
+      "debit": 53.347442054199405,
+      "credit": null,
+      "balance": 10719.45994326614
+    },
+    {
+      "date": "2025-12-23",
+      "description": "EFTPOS Purchase - Coles",
+      "debit": 123.27636682813763,
+      "credit": null,
+      "balance": 10596.183576438003
+    },
+    {
+      "date": "2025-12-28",
+      "description": "Salary Credit - Donaldson, Lopez and Sanchez",
+      "debit": null,
+      "credit": 10000.0,
+      "balance": 20596.183576438
+    },
+    {
+      "date": "2025-12-31",
+      "description": "EFTPOS Purchase - Vodafone",
+      "debit": 80.26000468129732,
+      "credit": null,
+      "balance": 20515.923571756703
+    },
+    {
+      "date": "2026-01-01",
+      "description": "EFTPOS Purchase - Woolworths",
+      "debit": 119.59873572769379,
+      "credit": null,
+      "balance": 20396.32483602901
+    },
+    {
+      "date": "2026-01-02",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 123.7677457413193,
+      "credit": null,
+      "balance": 20272.55709028769
+    },
+    {
+      "date": "2026-01-17",
+      "description": "EFTPOS Purchase - Spotify",
+      "debit": 24.359298760468125,
+      "credit": null,
+      "balance": 20248.197791527222
+    },
+    {
+      "date": "2026-01-18",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 63.52656390797277,
+      "credit": null,
+      "balance": 20184.67122761925
+    },
+    {
+      "date": "2026-01-18",
+      "description": "EFTPOS Purchase - eBay",
+      "debit": 176.709359218337,
+      "credit": null,
+      "balance": 20007.96186840091
+    },
+    {
+      "date": "2026-01-24",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 22.358223121163665,
+      "credit": null,
+      "balance": 19985.60364527975
+    },
+    {
+      "date": "2026-01-25",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 88.55687135636808,
+      "credit": null,
+      "balance": 19897.04677392338
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Salary Credit - Brooks Group",
+      "debit": null,
+      "credit": 10000.0,
+      "balance": 29897.04677392338
+    },
+    {
+      "date": "2026-01-30",
+      "description": "EFTPOS Purchase - AGL Energy",
+      "debit": 91.29077997613906,
+      "credit": null,
+      "balance": 29805.75599394724
+    },
+    {
+      "date": "2026-02-05",
+      "description": "EFTPOS Purchase - Harvey Norman",
+      "debit": 97.67330628591083,
+      "credit": null,
+      "balance": 29708.082687661332
+    }
+  ],
+  "opening_balance": 2494.0981228703026,
+  "closing_balance": 29708.082687661332,
+  "monthly_salary": 10000.0
+}

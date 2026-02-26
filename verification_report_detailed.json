@@ -1,0 +1,285 @@
+{
+  "applicants": {
+    "James Volt": {
+      "personal_info": [
+        {
+          "applicant": "James Volt",
+          "field": "First Name",
+          "generated_value": "James",
+          "found_in_source": true,
+          "source_documents": [
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "path": "first_name"
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "path": "first_name"
+            },
+            {
+              "document": "medicare_james_volt_001_20260205_125150_4285",
+              "path": "first_name"
+            }
+          ],
+          "status": "\u2713 PASS"
+        },
+        {
+          "applicant": "James Volt",
+          "field": "Last Name",
+          "generated_value": "Volt",
+          "found_in_source": true,
+          "source_documents": [
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "path": "last_name"
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "path": "last_name"
+            },
+            {
+              "document": "medicare_james_volt_001_20260205_125150_4285",
+              "path": "last_name"
+            }
+          ],
+          "status": "\u2713 PASS"
+        },
+        {
+          "applicant": "James Volt",
+          "field": "Date of Birth",
+          "generated_value": "1978-11-22",
+          "found_in_source": true,
+          "source_documents": [
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "path": "date_of_birth"
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "path": "date_of_birth"
+            },
+            {
+              "document": "medicare_james_volt_001_20260205_125150_4285",
+              "path": "dob"
+            }
+          ],
+          "status": "\u2713 PASS"
+        },
+        {
+          "applicant": "James Volt",
+          "field": "Gender",
+          "generated_value": "Male",
+          "found_in_source": true,
+          "source_documents": [
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "path": "sex"
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "path": "sex"
+            }
+          ],
+          "status": "\u2713 PASS"
+        },
+        {
+          "applicant": "James Volt",
+          "field": "Phone",
+          "generated_value": "0439 782 786",
+          "found_in_source": true,
+          "source_documents": [
+            {
+              "document": "phone_transcript_james_volt_001_20260205_125154_9393",
+              "path": "customer_phone"
+            }
+          ],
+          "status": "\u2713 PASS"
+        },
+        {
+          "applicant": "James Volt",
+          "field": "Current Address",
+          "generated_value": "7 Samantha Circus, New Mistyland SA 2080",
+          "found_in_source": true,
+          "source_documents": [
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "path": "address, suburb, state, postcode"
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "path": "address, suburb, state, postcode"
+            }
+          ],
+          "status": "\u2713 PASS"
+        },
+        {
+          "applicant": "James Volt",
+          "field": "Email",
+          "generated_value": "david.smit@afgonline.com.au",
+          "found_in_source": false,
+          "source_documents": [],
+          "status": "\u26a0 NOT VERIFIED"
+        }
+      ],
+      "identification": [
+        {
+          "applicant": "James Volt",
+          "id_type": "Drivers Licence",
+          "generated_value": "57744203",
+          "found_in_source": true,
+          "source_documents": [
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "path": "license_number"
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "path": "license_number"
+            }
+          ],
+          "status": "\u2713 PASS"
+        },
+        {
+          "applicant": "James Volt",
+          "id_type": "Medicare",
+          "generated_value": "770 564 712 / 9",
+          "found_in_source": true,
+          "source_documents": [
+            {
+              "document": "medicare_james_volt_001_20260205_125150_4285",
+              "path": "medicare_number, individual_number"
+            }
+          ],
+          "status": "\u2713 PASS"
+        }
+      ]
+    }
+  },
+  "employment": [
+    {
+      "applicant": "James",
+      "employer": "TechCorp Pty Ltd",
+      "income": "gross: $12,500.00 monthly",
+      "found_in_source": true,
+      "source_documents": [
+        {
+          "document": "payslip_james_volt_001_20260205_131039_1619",
+          "path": "employer_name, gross_pay"
+        },
+        {
+          "document": "payslip_james_volt_002_20260205_131040_9204",
+          "path": "employer_name, gross_pay"
+        }
+      ],
+      "status": "\u2713 PASS"
+    }
+  ],
+  "assets": [
+    {
+      "owner": "James Volt",
+      "type": "bank_account",
+      "account": "BSB: 013-000 | Account: 0814188963",
+      "value": "$21,771.79",
+      "found_in_source": true,
+      "source_documents": [
+        {
+          "document": "bank_statement_james_volt_003_20260205_131044_9088",
+          "path": "bsb, account_number, closing_balance"
+        }
+      ],
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "James Volt",
+      "type": "bank_account",
+      "account": "BSB: 062-000 | Account: 1490571423",
+      "value": "$18,479.64",
+      "found_in_source": true,
+      "source_documents": [
+        {
+          "document": "bank_statement_james_volt_001_20260205_131042_5348",
+          "path": "bsb, account_number, closing_balance"
+        }
+      ],
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "James Volt",
+      "type": "bank_account",
+      "account": "BSB: 032-000 | Account: 0863665821",
+      "value": "$36,405.80",
+      "found_in_source": true,
+      "source_documents": [
+        {
+          "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+          "path": "bsb, account_number, closing_balance"
+        }
+      ],
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "James Volt",
+      "type": "bank_account",
+      "account": "BSB: 062-000 | Account: 4829740942",
+      "value": "$10,762.57",
+      "found_in_source": false,
+      "source_documents": [],
+      "status": "\u26a0 WARNING"
+    }
+  ],
+  "liabilities": [
+    {
+      "type": "mortgage",
+      "lender": "Westpac Bank",
+      "account": "2924805213",
+      "balance": "$565,730.85",
+      "payment": "$3,004.20",
+      "found_in_source": true,
+      "source_documents": [
+        {
+          "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+          "path": "loan_account_number, current_balance"
+        }
+      ],
+      "status": "\u2713 PASS"
+    }
+  ],
+  "summary": {
+    "total_checks": 15,
+    "passed": 13,
+    "failed": 1,
+    "warnings": 1
+  },
+  "field_type_confidence": {
+    "personal_info": {
+      "passed": 6,
+      "failed": 1,
+      "warnings": 0,
+      "total": 7
+    },
+    "identification": {
+      "passed": 2,
+      "failed": 0,
+      "warnings": 0,
+      "total": 2
+    },
+    "employment": {
+      "passed": 1,
+      "failed": 0,
+      "warnings": 0,
+      "total": 1
+    },
+    "assets": {
+      "passed": 3,
+      "failed": 0,
+      "warnings": 1,
+      "total": 4
+    },
+    "liabilities": {
+      "passed": 1,
+      "failed": 0,
+      "warnings": 0,
+      "total": 1
+    }
+  }
+}

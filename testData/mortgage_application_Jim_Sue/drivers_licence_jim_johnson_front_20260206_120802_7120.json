@@ -1,0 +1,22 @@
+{
+  "side": "front",
+  "card_type": "Driver License",
+  "state": "NSW",
+  "state_full": "New South Wales",
+  "license_number": "35942428",
+  "card_number": "7524 3382 2372 8651",
+  "first_name": "Jim",
+  "last_name": "Johnson",
+  "full_name": "Jim Johnson",
+  "date_of_birth": "1980-05-20T00:00:00",
+  "address": "0 Benjamin Esplanade",
+  "suburb": "Stephanieton",
+  "postcode": "2209",
+  "issue_date": "2022-12-28",
+  "expiry_date": "2027-12-27",
+  "license_class": "HC",
+  "sex": "F",
+  "height": 152,
+  "eye_color": "BRN",
+  "conditions": "NONE"
+}

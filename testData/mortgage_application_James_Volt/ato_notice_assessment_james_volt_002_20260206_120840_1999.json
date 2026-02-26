@@ -1,0 +1,16 @@
+{
+  "taxpayer_name": "James Volt",
+  "tfn": "892 441 677",
+  "tax_year": 2025,
+  "assessment_date": "2026-01-09T12:08:40.228808",
+  "lodgement_date": "2025-11-16T12:08:40.228808",
+  "taxable_income": 154004.6947224972,
+  "income_tax": 42048.737047323964,
+  "medicare_levy": 3080.093894449944,
+  "total_tax": 45128.83094177391,
+  "credits": 0,
+  "refund": 0,
+  "owing": 45128.83094177391,
+  "notice_number": "ATO6050095529",
+  "amended": false
+}

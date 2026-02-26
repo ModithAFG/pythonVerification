@@ -1,0 +1,735 @@
+{
+  "bank_name": "ANZ",
+  "bsb": "013-000",
+  "account_number": "3051119966",
+  "account_name": "Sue Smith",
+  "account_type": "Complete Access",
+  "address": "123 Main Street, Sydney NSW 2000",
+  "statement_period_start": "2026-01-06",
+  "statement_period_end": "2026-02-05",
+  "opening_balance": 2653.8531363142847,
+  "closing_balance": -10162.13367036497,
+  "transactions": [
+    {
+      "date": "2026-01-06",
+      "description": "EFTPOS Purchase - Stan",
+      "debit": 28.741678417829984,
+      "credit": null,
+      "balance": 2625.111457896455
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Direct Debit",
+      "debit": 408.77200363883026,
+      "credit": null,
+      "balance": 2216.3394542576243
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Transfer Out",
+      "debit": 595.4172797951909,
+      "credit": null,
+      "balance": 1620.9221744624333
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Bill Payment - AGL",
+      "debit": 346.62796138296557,
+      "credit": null,
+      "balance": 1274.2942130794677
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 131.95856945774557,
+      "balance": 1406.2527825372133
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Direct Debit",
+      "debit": 201.3726451904618,
+      "credit": null,
+      "balance": 1204.8801373467516
+    },
+    {
+      "date": "2026-01-08",
+      "description": "ATM Withdrawal - Mays Basin ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 1184.8801373467516
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Direct Debit",
+      "debit": 739.2984060442561,
+      "credit": null,
+      "balance": 445.5817313024954
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Transfer In - Sue Smith",
+      "debit": null,
+      "credit": 419.531445811887,
+      "balance": 865.1131771143824
+    },
+    {
+      "date": "2026-01-09",
+      "description": "ATM Withdrawal - Robinson Part ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": 765.1131771143824
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 1.3007712236184918,
+      "balance": 766.413948338001
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Bill Payment - Origin",
+      "debit": 482.1051258981278,
+      "credit": null,
+      "balance": 284.30882243987315
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Transfer Out",
+      "debit": 656.7271307186531,
+      "credit": null,
+      "balance": -372.41830827878
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Refund - Sue Smith",
+      "debit": null,
+      "credit": 301.1161172530263,
+      "balance": -71.3021910257537
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Direct Debit",
+      "debit": 185.9968008685363,
+      "credit": null,
+      "balance": -257.29899189429
+    },
+    {
+      "date": "2026-01-13",
+      "description": "EFTPOS Purchase - Spotify",
+      "debit": 275.1982901332818,
+      "credit": null,
+      "balance": -532.4972820275718
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 157.88198147572518,
+      "balance": -374.61530055184664
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Bill Payment - Telstra",
+      "debit": 377.6680088300236,
+      "credit": null,
+      "balance": -752.2833093818703
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Bill Payment - Optus",
+      "debit": 446.3200146020809,
+      "credit": null,
+      "balance": -1198.6033239839512
+    },
+    {
+      "date": "2026-01-14",
+      "description": "EFTPOS Purchase - IGA",
+      "debit": 283.8454557015613,
+      "credit": null,
+      "balance": -1482.4487796855126
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Online Purchase - AGL Energy",
+      "debit": 150.11406265674344,
+      "credit": null,
+      "balance": -1632.562842342256
+    },
+    {
+      "date": "2026-01-15",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 97.16014919477536,
+      "credit": null,
+      "balance": -1729.7229915370315
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Bill Payment - Origin",
+      "debit": 68.74600259954134,
+      "credit": null,
+      "balance": -1798.4689941365727
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Direct Debit",
+      "debit": 301.61338136539445,
+      "credit": null,
+      "balance": -2100.0823755019674
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Salary Credit - Glover Group",
+      "debit": null,
+      "credit": 4196.632862197378,
+      "balance": 2096.5504866954107
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Online Purchase - Amazon",
+      "debit": 264.07915482652993,
+      "credit": null,
+      "balance": 1832.4713318688807
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Transfer Out",
+      "debit": 220.3382682124723,
+      "credit": null,
+      "balance": 1612.1330636564085
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Online Purchase - Shell",
+      "debit": 157.97787088391834,
+      "credit": null,
+      "balance": 1454.1551927724902
+    },
+    {
+      "date": "2026-01-16",
+      "description": "ATM Withdrawal - Carl Nook ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 1404.1551927724902
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Bill Payment - AGL",
+      "debit": 311.42694479469355,
+      "credit": null,
+      "balance": 1092.7282479777966
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Online Purchase - Origin Energy",
+      "debit": 252.25905295772085,
+      "credit": null,
+      "balance": 840.4691950200757
+    },
+    {
+      "date": "2026-01-16",
+      "description": "ATM Withdrawal - Ross Colonnade ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 640.4691950200757
+    },
+    {
+      "date": "2026-01-17",
+      "description": "EFTPOS Purchase - Amazon",
+      "debit": 12.190293514071104,
+      "credit": null,
+      "balance": 628.2789015060047
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Direct Debit",
+      "debit": 65.98555414528366,
+      "credit": null,
+      "balance": 562.293347360721
+    },
+    {
+      "date": "2026-01-17",
+      "description": "ATM Withdrawal - Hayes Centre ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 512.293347360721
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Direct Debit",
+      "debit": 530.8917496507084,
+      "credit": null,
+      "balance": -18.59840228998746
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Transfer Out",
+      "debit": 475.5582450727288,
+      "credit": null,
+      "balance": -494.1566473627163
+    },
+    {
+      "date": "2026-01-19",
+      "description": "EFTPOS Purchase - Sportsbet",
+      "debit": 10.937311063629533,
+      "credit": null,
+      "balance": -505.0939584263458
+    },
+    {
+      "date": "2026-01-20",
+      "description": "ATM Withdrawal - Kristie Route ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": -555.0939584263458
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Refund - Sue Smith",
+      "debit": null,
+      "credit": 315.4215966322517,
+      "balance": -239.67236179409412
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Direct Debit",
+      "debit": 479.0829753716506,
+      "credit": null,
+      "balance": -718.7553371657448
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Direct Debit",
+      "debit": 569.5133359523554,
+      "credit": null,
+      "balance": -1288.2686731181002
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 16.76397927284735,
+      "balance": -1271.5046938452529
+    },
+    {
+      "date": "2026-01-20",
+      "description": "EFTPOS Purchase - JB Hi-Fi",
+      "debit": 280.695526226029,
+      "credit": null,
+      "balance": -1552.2002200712818
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Transfer Out",
+      "debit": 103.43412752169546,
+      "credit": null,
+      "balance": -1655.6343475929773
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Transfer In - Sue Smith",
+      "debit": null,
+      "credit": 90.4406110393405,
+      "balance": -1565.1937365536369
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Online Purchase - Gloria Jeans",
+      "debit": 71.7856697064645,
+      "credit": null,
+      "balance": -1636.9794062601013
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Bill Payment - AGL",
+      "debit": 457.0922920884484,
+      "credit": null,
+      "balance": -2094.07169834855
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Bill Payment - Origin",
+      "debit": 276.7101792486379,
+      "credit": null,
+      "balance": -2370.7818775971878
+    },
+    {
+      "date": "2026-01-22",
+      "description": "EFTPOS Purchase - Aldi",
+      "debit": 249.3897922661513,
+      "credit": null,
+      "balance": -2620.171669863339
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 410.7621452340777,
+      "balance": -2209.4095246292613
+    },
+    {
+      "date": "2026-01-23",
+      "description": "EFTPOS Purchase - The Golden Sheaf",
+      "debit": 218.5943283610244,
+      "credit": null,
+      "balance": -2428.003852990286
+    },
+    {
+      "date": "2026-01-23",
+      "description": "ATM Withdrawal - Martinez Rise ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": -2528.003852990286
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Direct Debit",
+      "debit": 579.9394654090606,
+      "credit": null,
+      "balance": -3107.9433183993465
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Transfer Out",
+      "debit": 341.06655819828103,
+      "credit": null,
+      "balance": -3449.0098765976277
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Online Purchase - Shell",
+      "debit": 138.53374821993043,
+      "credit": null,
+      "balance": -3587.5436248175583
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Online Purchase - Crown Casino",
+      "debit": 58.79759744229825,
+      "credit": null,
+      "balance": -3646.3412222598567
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Direct Debit",
+      "debit": 833.6931194416006,
+      "credit": null,
+      "balance": -4480.034341701457
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Online Purchase - Gloria Jeans",
+      "debit": 212.28744640735297,
+      "credit": null,
+      "balance": -4692.32178810881
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Transfer Out",
+      "debit": 191.7799822453156,
+      "credit": null,
+      "balance": -4884.101770354126
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Bill Payment - Optus",
+      "debit": 459.95555254984157,
+      "credit": null,
+      "balance": -5344.057322903967
+    },
+    {
+      "date": "2026-01-26",
+      "description": "ATM Withdrawal - Megan Turn ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": -5394.057322903967
+    },
+    {
+      "date": "2026-01-27",
+      "description": "EFTPOS Purchase - Vodafone",
+      "debit": 72.9554875246552,
+      "credit": null,
+      "balance": -5467.012810428622
+    },
+    {
+      "date": "2026-01-27",
+      "description": "ATM Withdrawal - Burns Heights ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": -5667.012810428622
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Online Purchase - Priceline",
+      "debit": 85.33910746923966,
+      "credit": null,
+      "balance": -5752.351917897862
+    },
+    {
+      "date": "2026-01-27",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 194.12811863588576,
+      "credit": null,
+      "balance": -5946.480036533748
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Online Purchase - Shell",
+      "debit": 214.7894634715979,
+      "credit": null,
+      "balance": -6161.269500005345
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Salary Credit - Williams, Gonzalez and Reynolds",
+      "debit": null,
+      "credit": 2761.185635825072,
+      "balance": -3400.0838641802734
+    },
+    {
+      "date": "2026-01-27",
+      "description": "ATM Withdrawal - Thomas Edge ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": -3450.0838641802734
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Direct Debit",
+      "debit": 699.9420609179783,
+      "credit": null,
+      "balance": -4150.025925098252
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Transfer Out",
+      "debit": 950.6913022510643,
+      "credit": null,
+      "balance": -5100.717227349316
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 35.74250619619078,
+      "balance": -5064.974721153126
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Direct Debit",
+      "debit": 11.732108984816836,
+      "credit": null,
+      "balance": -5076.706830137942
+    },
+    {
+      "date": "2026-01-28",
+      "description": "EFTPOS Purchase - The Clock Hotel",
+      "debit": 88.68571422107233,
+      "credit": null,
+      "balance": -5165.392544359014
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 49.373642790954946,
+      "balance": -5116.018901568059
+    },
+    {
+      "date": "2026-01-29",
+      "description": "ATM Withdrawal - Wright Extension ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": -5136.018901568059
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 304.11974894862215,
+      "balance": -4831.899152619437
+    },
+    {
+      "date": "2026-01-30",
+      "description": "ATM Withdrawal - Roberta Parkway ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": -4931.899152619437
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Bill Payment - AGL",
+      "debit": 205.1754511048911,
+      "credit": null,
+      "balance": -5137.074603724328
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 19.415604879943402,
+      "balance": -5117.658998844385
+    },
+    {
+      "date": "2026-01-31",
+      "description": "EFTPOS Purchase - The Golden Sheaf",
+      "debit": 260.8956018944984,
+      "credit": null,
+      "balance": -5378.554600738883
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Transfer In - Sue Smith",
+      "debit": null,
+      "credit": 179.93703264957475,
+      "balance": -5198.617568089308
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Bill Payment - Origin",
+      "debit": 276.06765299525085,
+      "credit": null,
+      "balance": -5474.685221084559
+    },
+    {
+      "date": "2026-02-01",
+      "description": "EFTPOS Purchase - Origin Energy",
+      "debit": 266.94115084644943,
+      "credit": null,
+      "balance": -5741.626371931008
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Transfer In - Sue Smith",
+      "debit": null,
+      "credit": 488.60009389224973,
+      "balance": -5253.026278038758
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Online Purchase - 7-Eleven",
+      "debit": 96.93653693234626,
+      "credit": null,
+      "balance": -5349.962814971104
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Refund - Sue Smith",
+      "debit": null,
+      "credit": 278.2285548363929,
+      "balance": -5071.734260134712
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Transfer Out",
+      "debit": 387.9047661737303,
+      "credit": null,
+      "balance": -5459.639026308442
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Transfer Out",
+      "debit": 720.9971313438848,
+      "credit": null,
+      "balance": -6180.636157652327
+    },
+    {
+      "date": "2026-02-02",
+      "description": "ATM Withdrawal - Steven Thoroughfare ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": -6230.636157652327
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Bill Payment - AGL",
+      "debit": 233.85392224850375,
+      "credit": null,
+      "balance": -6464.49007990083
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Transfer Out",
+      "debit": 889.2142206996377,
+      "credit": null,
+      "balance": -7353.704300600468
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Bill Payment - AGL",
+      "debit": 223.9951172433033,
+      "credit": null,
+      "balance": -7577.699417843771
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Transfer Out",
+      "debit": 867.1063291986419,
+      "credit": null,
+      "balance": -8444.805747042412
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 26.07473936047443,
+      "balance": -8418.731007681938
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Transfer Out",
+      "debit": 662.9240788712397,
+      "credit": null,
+      "balance": -9081.655086553177
+    },
+    {
+      "date": "2026-02-04",
+      "description": "ATM Withdrawal - Erica Lees ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": -9181.655086553177
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 350.9105996739697,
+      "balance": -8830.744486879208
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Direct Debit",
+      "debit": 855.3532463251628,
+      "credit": null,
+      "balance": -9686.097733204371
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Transfer Out",
+      "debit": 306.7076325014665,
+      "credit": null,
+      "balance": -9992.805365705837
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 12.292798999637284,
+      "balance": -9980.5125667062
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Online Purchase - 7-Eleven",
+      "debit": 191.68156411456496,
+      "credit": null,
+      "balance": -10172.194130820766
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 10.060460455795099,
+      "balance": -10162.13367036497
+    }
+  ]
+}

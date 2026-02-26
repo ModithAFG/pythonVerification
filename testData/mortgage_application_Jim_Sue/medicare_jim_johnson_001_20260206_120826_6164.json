@@ -1,0 +1,13 @@
+{
+  "first_name": "Jim",
+  "last_name": "Johnson",
+  "full_name": "Jim Johnson",
+  "medicare_number": "5640868607",
+  "individual_number": "7",
+  "card_number": "564086860",
+  "dob": "1980-05-20T00:00:00",
+  "card_type": "Green",
+  "issue_date": "2022-12-29",
+  "expiry_date": "2027-12-28",
+  "card_color": "Green"
+}

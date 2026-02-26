@@ -1,0 +1,17 @@
+{
+  "taxpayer_name": "Jim Johnson",
+  "tfn": "333 316 414",
+  "tax_year": "2022-23",
+  "assessment_date": "2026-01-12T12:08:05.690647",
+  "lodgement_date": "2026-01-05T12:08:05.690647",
+  "taxable_income": 120000,
+  "income_tax": 29467.0,
+  "medicare_levy": 2400.0,
+  "total_tax": 31867.0,
+  "credits": 1393.1478433602888,
+  "refund": 0,
+  "owing": 30473.85215663971,
+  "notice_number": "ATO2490389973",
+  "amended": false,
+  "financial_year": "2022-23"
+}

@@ -1,0 +1,889 @@
+{
+  "bank_name": "NAB",
+  "bsb": "083-000",
+  "account_number": "0502381041",
+  "account_name": "John Lender",
+  "account_type": "Everyday Account",
+  "address": "456 Oak Avenue, Melbourne VIC 3000",
+  "statement_period_start": "2026-01-06",
+  "statement_period_end": "2026-02-05",
+  "opening_balance": 6003.439183928488,
+  "closing_balance": 29789.394587128838,
+  "transactions": [
+    {
+      "date": "2026-01-06",
+      "description": "Online Purchase - Spotify",
+      "debit": 230.4758987065471,
+      "credit": null,
+      "balance": 5772.963285221941
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Refund - John Lender",
+      "debit": null,
+      "credit": 368.16110284921604,
+      "balance": 6141.124388071157
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Online Purchase - TAB",
+      "debit": 252.21515493582103,
+      "credit": null,
+      "balance": 5888.909233135336
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Salary Credit - Armstrong, Rubio and Murphy",
+      "debit": null,
+      "credit": 3418.5511701828746,
+      "balance": 9307.460403318211
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 485.7450433214283,
+      "balance": 9793.20544663964
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 339.4284784754609,
+      "balance": 10132.6339251151
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 140.10046657337736,
+      "balance": 10272.734391688478
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Bill Payment - Optus",
+      "debit": 147.04515522320088,
+      "credit": null,
+      "balance": 10125.689236465278
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Direct Debit",
+      "debit": 76.84220453447475,
+      "credit": null,
+      "balance": 10048.847031930803
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Refund - John Lender",
+      "debit": null,
+      "credit": 78.32510987147698,
+      "balance": 10127.17214180228
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 486.7103624840174,
+      "balance": 10613.882504286299
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Direct Debit",
+      "debit": 397.5581496099438,
+      "credit": null,
+      "balance": 10216.324354676355
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Transfer Out",
+      "debit": 535.8199677685893,
+      "credit": null,
+      "balance": 9680.504386907765
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 43.88319723459468,
+      "balance": 9724.38758414236
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Deposit - John Lender",
+      "debit": null,
+      "credit": 361.8744576623136,
+      "balance": 10086.262041804674
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Transfer Out",
+      "debit": 605.7540290817594,
+      "credit": null,
+      "balance": 9480.508012722914
+    },
+    {
+      "date": "2026-01-11",
+      "description": "ATM Withdrawal - Olson Tarn ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 9280.508012722914
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Direct Debit",
+      "debit": 301.8687207342626,
+      "credit": null,
+      "balance": 8978.639291988651
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Bill Payment - Optus",
+      "debit": 407.67633097354326,
+      "credit": null,
+      "balance": 8570.962961015108
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Direct Debit",
+      "debit": 579.9236391146677,
+      "credit": null,
+      "balance": 7991.03932190044
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Refund - John Lender",
+      "debit": null,
+      "credit": 406.42892161073473,
+      "balance": 8397.468243511175
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Transfer Out",
+      "debit": 567.7325859999327,
+      "credit": null,
+      "balance": 7829.735657511243
+    },
+    {
+      "date": "2026-01-12",
+      "description": "EFTPOS Purchase - Aldi",
+      "debit": 190.80416802371533,
+      "credit": null,
+      "balance": 7638.931489487527
+    },
+    {
+      "date": "2026-01-13",
+      "description": "EFTPOS Purchase - The Golden Sheaf",
+      "debit": 257.5927751212787,
+      "credit": null,
+      "balance": 7381.3387143662485
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Salary Credit - Stephenson Group",
+      "debit": null,
+      "credit": 4343.4301151655245,
+      "balance": 11724.768829531773
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Refund - John Lender",
+      "debit": null,
+      "credit": 291.38145346942315,
+      "balance": 12016.150283001196
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Bill Payment - Origin",
+      "debit": 119.98092147785809,
+      "credit": null,
+      "balance": 11896.169361523338
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Transfer Out",
+      "debit": 987.0340575983907,
+      "credit": null,
+      "balance": 10909.135303924948
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Direct Debit",
+      "debit": 370.727942801827,
+      "credit": null,
+      "balance": 10538.407361123122
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 326.4151496561217,
+      "balance": 10864.822510779242
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Deposit - John Lender",
+      "debit": null,
+      "credit": 317.36291086484505,
+      "balance": 11182.185421644088
+    },
+    {
+      "date": "2026-01-14",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 225.96120369481758,
+      "credit": null,
+      "balance": 10956.22421794927
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Online Purchase - Menulog",
+      "debit": 182.45911726613875,
+      "credit": null,
+      "balance": 10773.765100683131
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Direct Debit",
+      "debit": 361.6419525902169,
+      "credit": null,
+      "balance": 10412.123148092915
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Salary Credit - Whitehead, Harris and Chen",
+      "debit": null,
+      "credit": 2257.1929855330745,
+      "balance": 12669.31613362599
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Bill Payment - Telstra",
+      "debit": 412.3551767905724,
+      "credit": null,
+      "balance": 12256.960956835417
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 0.8214369148295468,
+      "balance": 12257.782393750247
+    },
+    {
+      "date": "2026-01-15",
+      "description": "EFTPOS Purchase - Vodafone",
+      "debit": 115.97216085658535,
+      "credit": null,
+      "balance": 12141.810232893662
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Salary Credit - Walker and Sons",
+      "debit": null,
+      "credit": 3602.4114660505343,
+      "balance": 15744.221698944197
+    },
+    {
+      "date": "2026-01-16",
+      "description": "ATM Withdrawal - Catherine Pathway ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": 15644.221698944197
+    },
+    {
+      "date": "2026-01-16",
+      "description": "EFTPOS Purchase - Sportsbet",
+      "debit": 60.93147860149985,
+      "credit": null,
+      "balance": 15583.290220342697
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Direct Debit",
+      "debit": 104.4184012156117,
+      "credit": null,
+      "balance": 15478.871819127085
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Bill Payment - Telstra",
+      "debit": 364.20935874161523,
+      "credit": null,
+      "balance": 15114.66246038547
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Transfer Out",
+      "debit": 763.5209043787933,
+      "credit": null,
+      "balance": 14351.141556006678
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Bill Payment - Origin",
+      "debit": 356.7408423236318,
+      "credit": null,
+      "balance": 13994.400713683046
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Bill Payment - Origin",
+      "debit": 443.53483958536947,
+      "credit": null,
+      "balance": 13550.865874097677
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Online Purchase - Chemist Warehouse",
+      "debit": 143.26021298666575,
+      "credit": null,
+      "balance": 13407.60566111101
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Direct Debit",
+      "debit": 100.96975179738075,
+      "credit": null,
+      "balance": 13306.63590931363
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Transfer Out",
+      "debit": 927.0622614834081,
+      "credit": null,
+      "balance": 12379.573647830222
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 217.2986737319634,
+      "balance": 12596.872321562187
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Online Purchase - Chemist Warehouse",
+      "debit": 60.17137212485269,
+      "credit": null,
+      "balance": 12536.700949437334
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 21.53718927057862,
+      "balance": 12558.238138707913
+    },
+    {
+      "date": "2026-01-20",
+      "description": "ATM Withdrawal - Peter Alley ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 12508.238138707913
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Bill Payment - Optus",
+      "debit": 382.3228325038939,
+      "credit": null,
+      "balance": 12125.915306204019
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Transfer Out",
+      "debit": 181.51159693967477,
+      "credit": null,
+      "balance": 11944.403709264343
+    },
+    {
+      "date": "2026-01-20",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 9.456908833867857,
+      "credit": null,
+      "balance": 11934.946800430474
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Refund - John Lender",
+      "debit": null,
+      "credit": 252.28074306244588,
+      "balance": 12187.22754349292
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Online Purchase - Woolloomooloo Poker Machine",
+      "debit": 106.15529907873757,
+      "credit": null,
+      "balance": 12081.072244414183
+    },
+    {
+      "date": "2026-01-21",
+      "description": "ATM Withdrawal - Ellis Stairs ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 12031.072244414183
+    },
+    {
+      "date": "2026-01-21",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 159.51721135137177,
+      "credit": null,
+      "balance": 11871.55503306281
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 69.81197462870136,
+      "balance": 11941.367007691511
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Refund - John Lender",
+      "debit": null,
+      "credit": 366.67405348200555,
+      "balance": 12308.041061173517
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Salary Credit - Collier, Howard and Lopez",
+      "debit": null,
+      "credit": 2847.647164178593,
+      "balance": 15155.68822535211
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Salary Credit - Murillo-Thomas",
+      "debit": null,
+      "credit": 3473.8802062963114,
+      "balance": 18629.568431648422
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Transfer Out",
+      "debit": 108.33441211953806,
+      "credit": null,
+      "balance": 18521.234019528885
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Deposit - John Lender",
+      "debit": null,
+      "credit": 17.50051705427085,
+      "balance": 18538.734536583157
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Online Purchase - Priceline",
+      "debit": 297.8671465098384,
+      "credit": null,
+      "balance": 18240.86739007332
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Salary Credit - Glass Ltd",
+      "debit": null,
+      "credit": 4365.798552662164,
+      "balance": 22606.665942735483
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Online Purchase - Starbucks",
+      "debit": 168.35828641005307,
+      "credit": null,
+      "balance": 22438.30765632543
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Transfer Out",
+      "debit": 598.0519654884479,
+      "credit": null,
+      "balance": 21840.25569083698
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 443.1181134548096,
+      "balance": 22283.37380429179
+    },
+    {
+      "date": "2026-01-24",
+      "description": "ATM Withdrawal - Sexton Gully ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": 22183.37380429179
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 9.78671588482904,
+      "balance": 22193.160520176618
+    },
+    {
+      "date": "2026-01-24",
+      "description": "EFTPOS Purchase - Woolloomooloo Poker Machine",
+      "debit": 207.07517104772123,
+      "credit": null,
+      "balance": 21986.085349128898
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Online Purchase - 7-Eleven",
+      "debit": 253.57371058952256,
+      "credit": null,
+      "balance": 21732.511638539374
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Direct Debit",
+      "debit": 778.1083887927213,
+      "credit": null,
+      "balance": 20954.403249746654
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Direct Debit",
+      "debit": 813.9928416338199,
+      "credit": null,
+      "balance": 20140.410408112835
+    },
+    {
+      "date": "2026-01-25",
+      "description": "EFTPOS Purchase - Caltex",
+      "debit": 36.39310813211969,
+      "credit": null,
+      "balance": 20104.017299980715
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Direct Debit",
+      "debit": 986.5796096018688,
+      "credit": null,
+      "balance": 19117.437690378847
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Refund - John Lender",
+      "debit": null,
+      "credit": 166.52871629501374,
+      "balance": 19283.966406673862
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Transfer Out",
+      "debit": 458.08851242578874,
+      "credit": null,
+      "balance": 18825.877894248075
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Deposit - John Lender",
+      "debit": null,
+      "credit": 324.1730066445239,
+      "balance": 19150.0509008926
+    },
+    {
+      "date": "2026-01-26",
+      "description": "ATM Withdrawal - Andrew Mall ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 19130.0509008926
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Transfer Out",
+      "debit": 169.2154239998107,
+      "credit": null,
+      "balance": 18960.83547689279
+    },
+    {
+      "date": "2026-01-26",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 11.836021847521543,
+      "credit": null,
+      "balance": 18948.99945504527
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Bill Payment - AGL",
+      "debit": 471.22644073189235,
+      "credit": null,
+      "balance": 18477.773014313378
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Direct Debit",
+      "debit": 546.4530909057439,
+      "credit": null,
+      "balance": 17931.319923407635
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Bill Payment - Telstra",
+      "debit": 491.095211013203,
+      "credit": null,
+      "balance": 17440.224712394433
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Online Purchase - Aldi",
+      "debit": 282.3435880091585,
+      "credit": null,
+      "balance": 17157.881124385272
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 17.055498398692524,
+      "balance": 17174.936622783964
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Transfer Out",
+      "debit": 46.28945711421108,
+      "credit": null,
+      "balance": 17128.647165669754
+    },
+    {
+      "date": "2026-01-27",
+      "description": "EFTPOS Purchase - Starbucks",
+      "debit": 199.10457777417201,
+      "credit": null,
+      "balance": 16929.542587895583
+    },
+    {
+      "date": "2026-01-28",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 9.42170620581387,
+      "credit": null,
+      "balance": 16920.12088168977
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Bill Payment - AGL",
+      "debit": 60.35489409767293,
+      "credit": null,
+      "balance": 16859.765987592098
+    },
+    {
+      "date": "2026-01-29",
+      "description": "ATM Withdrawal - Kenneth Pass ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 16839.765987592098
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Transfer Out",
+      "debit": 329.0002010566712,
+      "credit": null,
+      "balance": 16510.765786535427
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 328.58695655470456,
+      "balance": 16839.35274309013
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Deposit - John Lender",
+      "debit": null,
+      "credit": 170.96541964234495,
+      "balance": 17010.318162732474
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Transfer Out",
+      "debit": 750.2338457542278,
+      "credit": null,
+      "balance": 16260.084316978246
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Salary Credit - Jensen-Rhodes",
+      "debit": null,
+      "credit": 5979.424744041028,
+      "balance": 22239.509061019275
+    },
+    {
+      "date": "2026-01-30",
+      "description": "ATM Withdrawal - Meghan Colonnade ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 22189.509061019275
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Transfer Out",
+      "debit": 903.4447050478288,
+      "credit": null,
+      "balance": 21286.064355971444
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Salary Credit - Luna, Green and White",
+      "debit": null,
+      "credit": 5774.277834273942,
+      "balance": 27060.342190245385
+    },
+    {
+      "date": "2026-01-31",
+      "description": "EFTPOS Purchase - Gloria Jeans",
+      "debit": 208.78519968207544,
+      "credit": null,
+      "balance": 26851.55699056331
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Direct Debit",
+      "debit": 968.775454292097,
+      "credit": null,
+      "balance": 25882.781536271214
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Direct Debit",
+      "debit": 423.63542228136646,
+      "credit": null,
+      "balance": 25459.146113989846
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Online Purchase - TAB",
+      "debit": 293.75271800612603,
+      "credit": null,
+      "balance": 25165.39339598372
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Direct Debit",
+      "debit": 320.59025373899163,
+      "credit": null,
+      "balance": 24844.803142244727
+    },
+    {
+      "date": "2026-02-01",
+      "description": "EFTPOS Purchase - Caltex",
+      "debit": 201.96597659189285,
+      "credit": null,
+      "balance": 24642.837165652836
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Direct Debit",
+      "debit": 196.60252555873518,
+      "credit": null,
+      "balance": 24446.234640094102
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Transfer Out",
+      "debit": 277.57894361981505,
+      "credit": null,
+      "balance": 24168.65569647429
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Online Purchase - Sportsbet",
+      "debit": 189.5806584991945,
+      "credit": null,
+      "balance": 23979.075037975093
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 135.34342933092466,
+      "balance": 24114.41846730602
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Deposit - John Lender",
+      "debit": null,
+      "credit": 257.7176736040075,
+      "balance": 24372.13614091003
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 13.519088622855422,
+      "balance": 24385.655229532884
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Online Purchase - The Golden Sheaf",
+      "debit": 226.78639278754173,
+      "credit": null,
+      "balance": 24158.868836745343
+    },
+    {
+      "date": "2026-02-04",
+      "description": "EFTPOS Purchase - Officeworks",
+      "debit": 27.452081828221452,
+      "credit": null,
+      "balance": 24131.41675491712
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Salary Credit - Griffith PLC",
+      "debit": null,
+      "credit": 5020.236462884626,
+      "balance": 29151.653217801748
+    },
+    {
+      "date": "2026-02-04",
+      "description": "ATM Withdrawal - Key Line ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": 29051.653217801748
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 12.296682763265506,
+      "balance": 29063.949900565014
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 306.8054973931491,
+      "balance": 29370.755397958164
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 475.1582699099698,
+      "balance": 29845.913667868135
+    },
+    {
+      "date": "2026-02-05",
+      "description": "ATM Withdrawal - Laura Flat ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": 29745.913667868135
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Bill Payment - AGL",
+      "debit": 146.9759795376567,
+      "credit": null,
+      "balance": 29598.93768833048
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Transfer In - John Lender",
+      "debit": null,
+      "credit": 190.45689879835666,
+      "balance": 29789.394587128838
+    }
+  ]
+}

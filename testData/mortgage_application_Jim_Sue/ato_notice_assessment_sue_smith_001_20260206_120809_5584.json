@@ -1,0 +1,17 @@
+{
+  "taxpayer_name": "Sue Smith",
+  "tfn": "032 043 793",
+  "tax_year": "2022-23",
+  "assessment_date": "2026-01-23T12:08:09.271839",
+  "lodgement_date": "2026-01-02T12:08:09.271839",
+  "taxable_income": 95000,
+  "income_tax": 21342.0,
+  "medicare_levy": 1900.0,
+  "total_tax": 23242.0,
+  "credits": 0,
+  "refund": 0,
+  "owing": 23242.0,
+  "notice_number": "ATO9403010282",
+  "amended": false,
+  "financial_year": "2022-23"
+}

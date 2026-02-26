@@ -1,0 +1,58 @@
+{
+  "account_holder": "Sue Smith",
+  "loan_account_number": "7780424337",
+  "bank_name": "NAB",
+  "loan_amount": 672112.3751756586,
+  "interest_rate": 4.41849570768102,
+  "term_years": 25,
+  "monthly_payment": 3704.7937073655266,
+  "statement_period": {
+    "start": "2025-08-09",
+    "end": "2026-02-05"
+  },
+  "payments": [
+    {
+      "date": "2025-08-01",
+      "payment_amount": 3704.7937073655266,
+      "principal_amount": 1193.1385006132368,
+      "interest_amount": 2511.65520675229,
+      "remaining_balance": 670919.2366750453
+    },
+    {
+      "date": "2025-09-01",
+      "payment_amount": 3704.7937073655266,
+      "principal_amount": 964.0227354540298,
+      "interest_amount": 2740.770971911497,
+      "remaining_balance": 669955.2139395913
+    },
+    {
+      "date": "2025-10-01",
+      "payment_amount": 3704.7937073655266,
+      "principal_amount": 1088.1815400545793,
+      "interest_amount": 2616.6121673109474,
+      "remaining_balance": 668867.0323995367
+    },
+    {
+      "date": "2025-11-01",
+      "payment_amount": 3704.7937073655266,
+      "principal_amount": 1279.310336033237,
+      "interest_amount": 2425.4833713322896,
+      "remaining_balance": 667587.7220635035
+    },
+    {
+      "date": "2025-12-01",
+      "payment_amount": 3704.7937073655266,
+      "principal_amount": 1309.9884711192717,
+      "interest_amount": 2394.805236246255,
+      "remaining_balance": 666277.7335923841
+    },
+    {
+      "date": "2026-01-01",
+      "payment_amount": 3704.7937073655266,
+      "principal_amount": 1781.966610959436,
+      "interest_amount": 1922.8270964060907,
+      "remaining_balance": 664495.7669814248
+    }
+  ],
+  "current_balance": 664495.7669814248
+}

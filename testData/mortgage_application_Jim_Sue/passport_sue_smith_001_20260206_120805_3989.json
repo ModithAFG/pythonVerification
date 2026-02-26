@@ -1,0 +1,13 @@
+{
+  "first_name": "Sue",
+  "last_name": "Smith",
+  "full_name": "Sue Smith",
+  "passport_number": "X7114734",
+  "dob": "1982-08-15T00:00:00",
+  "issue_date": "2020-05-20",
+  "expiry_date": "2030-05-18",
+  "place_of_birth": "Adelaide",
+  "authority": "Department of Foreign Affairs and Trade",
+  "mrz_line1": "P<AUSSMITH<<SUE<<<<<<<<<<<<<<<<<<<<<<<<<<<<<",
+  "mrz_line2": "X7114734<AUS820815M300518WB3XAOPIPQ35ZM5VQ"
+}

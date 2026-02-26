@@ -1,0 +1,357 @@
+{
+  "bank_name": "ANZ",
+  "bsb": "013-000",
+  "account_number": "3364216414",
+  "account_name": "Jim Johnson",
+  "account_type": "Everyday Account",
+  "address": "123 Main Street, Sydney NSW 2000",
+  "statement_period_start": "2026-01-06",
+  "statement_period_end": "2026-02-05",
+  "opening_balance": 2060.382587786761,
+  "closing_balance": -5743.036197342542,
+  "transactions": [
+    {
+      "date": "2026-01-06",
+      "description": "ATM Withdrawal - Willis Trailer ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 1860.3825877867612
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Bill Payment - Telstra",
+      "debit": 473.36934658931096,
+      "credit": null,
+      "balance": 1387.0132411974503
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Deposit - Jim Johnson",
+      "debit": null,
+      "credit": 191.79670790490204,
+      "balance": 1578.8099491023522
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Transfer In - Jim Johnson",
+      "debit": null,
+      "credit": 78.92567807072459,
+      "balance": 1657.7356271730769
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Bill Payment - Optus",
+      "debit": 461.56424185261955,
+      "credit": null,
+      "balance": 1196.1713853204574
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Direct Debit",
+      "debit": 210.60274859476286,
+      "credit": null,
+      "balance": 985.5686367256945
+    },
+    {
+      "date": "2026-01-08",
+      "description": "ATM Withdrawal - Wilson Crossroad ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 965.5686367256945
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Direct Debit",
+      "debit": 208.8259398427476,
+      "credit": null,
+      "balance": 756.7426968829469
+    },
+    {
+      "date": "2026-01-09",
+      "description": "ATM Withdrawal - Amy Ridgeway ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": 656.7426968829469
+    },
+    {
+      "date": "2026-01-09",
+      "description": "ATM Withdrawal - Wilkerson Grange ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 606.7426968829469
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Transfer Out",
+      "debit": 663.4365494278411,
+      "credit": null,
+      "balance": -56.693852544894185
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Online Purchase - Amazon",
+      "debit": 87.06953947621889,
+      "credit": null,
+      "balance": -143.76339202111308
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Bill Payment - Origin",
+      "debit": 422.1947989216939,
+      "credit": null,
+      "balance": -565.958190942807
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Bill Payment - Telstra",
+      "debit": 322.242269455289,
+      "credit": null,
+      "balance": -888.2004603980961
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Bill Payment - Optus",
+      "debit": 104.5961903208922,
+      "credit": null,
+      "balance": -992.7966507189883
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Refund - Jim Johnson",
+      "debit": null,
+      "credit": 331.8357723882609,
+      "balance": -660.9608783307274
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Transfer Out",
+      "debit": 953.1615901493915,
+      "credit": null,
+      "balance": -1614.1224684801189
+    },
+    {
+      "date": "2026-01-14",
+      "description": "EFTPOS Purchase - Chemist Warehouse",
+      "debit": 112.17213410662342,
+      "credit": null,
+      "balance": -1726.2946025867423
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Transfer Out",
+      "debit": 672.6192205533557,
+      "credit": null,
+      "balance": -2398.913823140098
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Transfer Out",
+      "debit": 593.8533153220307,
+      "credit": null,
+      "balance": -2992.7671384621285
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Transfer In - Jim Johnson",
+      "debit": null,
+      "credit": 123.67580943453018,
+      "balance": -2869.0913290275985
+    },
+    {
+      "date": "2026-01-16",
+      "description": "Bill Payment - Optus",
+      "debit": 190.39128236172917,
+      "credit": null,
+      "balance": -3059.4826113893278
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 14.157033793719203,
+      "balance": -3045.3255775956086
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Direct Debit",
+      "debit": 803.240971774107,
+      "credit": null,
+      "balance": -3848.5665493697156
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Deposit - Jim Johnson",
+      "debit": null,
+      "credit": 240.07116775246345,
+      "balance": -3608.495381617252
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 34.2755776827647,
+      "balance": -3574.219803934487
+    },
+    {
+      "date": "2026-01-25",
+      "description": "EFTPOS Purchase - Coles",
+      "debit": 17.583262404662342,
+      "credit": null,
+      "balance": -3591.8030663391496
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Online Purchase - Coles",
+      "debit": 253.43479766111383,
+      "credit": null,
+      "balance": -3845.2378640002635
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Online Purchase - Hungry Jacks",
+      "debit": 293.2726604892051,
+      "credit": null,
+      "balance": -4138.5105244894685
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Online Purchase - Origin Energy",
+      "debit": 278.67249306114167,
+      "credit": null,
+      "balance": -4417.18301755061
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 26.545032345072773,
+      "balance": -4390.637985205537
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Bill Payment - Optus",
+      "debit": 432.9310930299385,
+      "credit": null,
+      "balance": -4823.569078235476
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Transfer Out",
+      "debit": 292.2329488707111,
+      "credit": null,
+      "balance": -5115.802027106187
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Online Purchase - Spotify",
+      "debit": 245.01868290566557,
+      "credit": null,
+      "balance": -5360.8207100118525
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Direct Debit",
+      "debit": 182.4204504734089,
+      "credit": null,
+      "balance": -5543.241160485261
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 25.025310273902583,
+      "balance": -5518.215850211359
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Bill Payment - AGL",
+      "debit": 232.80302014603154,
+      "credit": null,
+      "balance": -5751.01887035739
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Deposit - Jim Johnson",
+      "debit": null,
+      "credit": 463.3810302363163,
+      "balance": -5287.637840121074
+    },
+    {
+      "date": "2026-02-02",
+      "description": "ATM Withdrawal - Ward Drive ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": -5487.637840121074
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Online Purchase - Origin Energy",
+      "debit": 105.64299365628011,
+      "credit": null,
+      "balance": -5593.280833777354
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Direct Debit",
+      "debit": 397.3374619124334,
+      "credit": null,
+      "balance": -5990.618295689787
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Online Purchase - The Golden Sheaf",
+      "debit": 89.1562415037866,
+      "credit": null,
+      "balance": -6079.774537193574
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Bill Payment - Telstra",
+      "debit": 142.82065890712553,
+      "credit": null,
+      "balance": -6222.5951961006995
+    },
+    {
+      "date": "2026-02-03",
+      "description": "ATM Withdrawal - David Corner ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": -6242.5951961006995
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Refund - Jim Johnson",
+      "debit": null,
+      "credit": 499.99919600883504,
+      "balance": -5742.596000091864
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Transfer In - Jim Johnson",
+      "debit": null,
+      "credit": 78.9867899539881,
+      "balance": -5663.609210137876
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Refund - Jim Johnson",
+      "debit": null,
+      "credit": 123.50742503418591,
+      "balance": -5540.10178510369
+    },
+    {
+      "date": "2026-02-05",
+      "description": "EFTPOS Purchase - Shell",
+      "debit": 152.9344122388517,
+      "credit": null,
+      "balance": -5693.036197342542
+    },
+    {
+      "date": "2026-02-05",
+      "description": "ATM Withdrawal - Peter Track ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": -5743.036197342542
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "account_holder": "Jim Johnson",
+  "account_number": "8564512055",
+  "bsb": "032-000",
+  "bank_name": "Westpac",
+  "statement_period": {
+    "start": "2025-11-07",
+    "end": "2026-02-05"
+  },
+  "transactions": [
+    {
+      "date": "2025-11-08",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 59.661565757091054,
+      "credit": null,
+      "balance": 3884.3280876391914
+    },
+    {
+      "date": "2025-11-09",
+      "description": "EFTPOS Purchase - Shell",
+      "debit": 62.5467627020647,
+      "credit": null,
+      "balance": 3821.7813249371266
+    },
+    {
+      "date": "2025-11-12",
+      "description": "EFTPOS Purchase - Uber Eats",
+      "debit": 183.76601939817144,
+      "credit": null,
+      "balance": 3638.015305538955
+    },
+    {
+      "date": "2025-11-13",
+      "description": "EFTPOS Purchase - Spotify",
+      "debit": 142.66008265976217,
+      "credit": null,
+      "balance": 3495.3552228791928
+    },
+    {
+      "date": "2025-11-13",
+      "description": "EFTPOS Purchase - Coles",
+      "debit": 63.04170444308338,
+      "credit": null,
+      "balance": 3432.3135184361095
+    },
+    {
+      "date": "2025-11-13",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 177.99040349918977,
+      "credit": null,
+      "balance": 3254.32311493692
+    },
+    {
+      "date": "2025-11-15",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 142.7677421076021,
+      "credit": null,
+      "balance": 3111.555372829318
+    },
+    {
+      "date": "2025-11-23",
+      "description": "EFTPOS Purchase - Hungry Jacks",
+      "debit": 67.6794315605104,
+      "credit": null,
+      "balance": 3043.8759412688078
+    },
+    {
+      "date": "2025-11-26",
+      "description": "EFTPOS Purchase - IGA",
+      "debit": 129.57129197434836,
+      "credit": null,
+      "balance": 2914.3046492944595
+    },
+    {
+      "date": "2025-11-28",
+      "description": "Salary Credit - Silva-Rios",
+      "debit": null,
+      "credit": 10000.0,
+      "balance": 12914.30464929446
+    },
+    {
+      "date": "2025-12-05",
+      "description": "EFTPOS Purchase - Shell",
+      "debit": 41.51161627488768,
+      "credit": null,
+      "balance": 12872.793033019572
+    },
+    {
+      "date": "2025-12-11",
+      "description": "EFTPOS Purchase - Optus",
+      "debit": 109.00679810083021,
+      "credit": null,
+      "balance": 12763.786234918742
+    },
+    {
+      "date": "2025-12-12",
+      "description": "EFTPOS Purchase - Optus",
+      "debit": 150.24223507245821,
+      "credit": null,
+      "balance": 12613.543999846284
+    },
+    {
+      "date": "2025-12-14",
+      "description": "EFTPOS Purchase - Uber Eats",
+      "debit": 37.64530217865399,
+      "credit": null,
+      "balance": 12575.89869766763
+    },
+    {
+      "date": "2025-12-15",
+      "description": "EFTPOS Purchase - IGA",
+      "debit": 168.872016046047,
+      "credit": null,
+      "balance": 12407.026681621583
+    },
+    {
+      "date": "2025-12-22",
+      "description": "EFTPOS Purchase - AGL Energy",
+      "debit": 57.6146204506909,
+      "credit": null,
+      "balance": 12349.412061170891
+    },
+    {
+      "date": "2025-12-28",
+      "description": "Salary Credit - Green, Bailey and Evans",
+      "debit": null,
+      "credit": 10000.0,
+      "balance": 22349.412061170893
+    },
+    {
+      "date": "2026-01-01",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 59.32581738832264,
+      "credit": null,
+      "balance": 22290.08624378257
+    },
+    {
+      "date": "2026-01-01",
+      "description": "EFTPOS Purchase - Stan",
+      "debit": 90.35120645105343,
+      "credit": null,
+      "balance": 22199.735037331517
+    },
+    {
+      "date": "2026-01-06",
+      "description": "EFTPOS Purchase - Spotify",
+      "debit": 165.4599524946762,
+      "credit": null,
+      "balance": 22034.27508483684
+    },
+    {
+      "date": "2026-01-10",
+      "description": "EFTPOS Purchase - Uber",
+      "debit": 76.11112860639517,
+      "credit": null,
+      "balance": 21958.163956230444
+    },
+    {
+      "date": "2026-01-10",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 179.30991486692398,
+      "credit": null,
+      "balance": 21778.85404136352
+    },
+    {
+      "date": "2026-01-11",
+      "description": "EFTPOS Purchase - Chemist Warehouse",
+      "debit": 135.9192135219109,
+      "credit": null,
+      "balance": 21642.93482784161
+    },
+    {
+      "date": "2026-01-14",
+      "description": "EFTPOS Purchase - Optus",
+      "debit": 153.11184628414577,
+      "credit": null,
+      "balance": 21489.822981557467
+    },
+    {
+      "date": "2026-01-15",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 139.7887076392532,
+      "credit": null,
+      "balance": 21350.034273918212
+    },
+    {
+      "date": "2026-01-22",
+      "description": "EFTPOS Purchase - Bunnings",
+      "debit": 55.70812708307988,
+      "credit": null,
+      "balance": 21294.326146835134
+    },
+    {
+      "date": "2026-01-24",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 65.49891406659674,
+      "credit": null,
+      "balance": 21228.827232768537
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Salary Credit - Tran-Hamilton",
+      "debit": null,
+      "credit": 10000.0,
+      "balance": 31228.827232768537
+    },
+    {
+      "date": "2026-02-01",
+      "description": "EFTPOS Purchase - McDonalds",
+      "debit": 152.95390639053997,
+      "credit": null,
+      "balance": 31075.873326377998
+    },
+    {
+      "date": "2026-02-04",
+      "description": "EFTPOS Purchase - Gloria Jeans",
+      "debit": 28.849088925287372,
+      "credit": null,
+      "balance": 31047.02423745271
+    },
+    {
+      "date": "2026-02-05",
+      "description": "EFTPOS Purchase - Coles",
+      "debit": 84.65199668473464,
+      "credit": null,
+      "balance": 30962.372240767978
+    }
+  ],
+  "opening_balance": 3943.9896533962824,
+  "closing_balance": 30962.372240767978,
+  "monthly_salary": 10000.0
+}

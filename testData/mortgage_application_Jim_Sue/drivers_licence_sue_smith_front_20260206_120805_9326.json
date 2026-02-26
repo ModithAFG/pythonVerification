@@ -1,0 +1,22 @@
+{
+  "side": "front",
+  "card_type": "Driver License",
+  "state": "NT",
+  "state_full": "Northern Territory",
+  "license_number": "61286857",
+  "card_number": "4915 0975 0933 2347",
+  "first_name": "Sue",
+  "last_name": "Smith",
+  "full_name": "Sue Smith",
+  "date_of_birth": "1982-08-15T00:00:00",
+  "address": "37/5 Hayden Corso",
+  "suburb": "Brownbury",
+  "postcode": "2963",
+  "issue_date": "2024-01-10",
+  "expiry_date": "2029-01-08",
+  "license_class": "HR",
+  "sex": "M",
+  "height": 172,
+  "eye_color": "BLU",
+  "conditions": "B - Corrective Lenses"
+}

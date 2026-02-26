@@ -1,0 +1,20 @@
+{
+  "taxpayer_name": "James Volt",
+  "tfn": "229 154 704",
+  "tax_year": 2025,
+  "business_name": "James Volt Professional Services",
+  "abn": "20 528 763 985",
+  "business_income": 140956.93653285972,
+  "business_expenses": 48967.53399637027,
+  "net_business_income": 91989.40253648945,
+  "other_income": 9043.06346714028,
+  "total_income": 101032.46600362973,
+  "tax_payable": 23302.55145117966,
+  "medicare_levy": 2020.6493200725947,
+  "total_tax": 25323.200771252257,
+  "credits": 0,
+  "refund": 0,
+  "owing": 25323.200771252257,
+  "lodgement_date": "2026-02-06T12:08:39.517799",
+  "return_type": "Individual with business"
+}

@@ -1,0 +1,351 @@
+{
+  "applicants": [
+    {
+      "applicant": "Jim Johnson",
+      "field": "First Name",
+      "generated_value": "Jim",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Jim Johnson",
+      "field": "Last Name",
+      "generated_value": "Johnson",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Jim Johnson",
+      "field": "Date of Birth",
+      "generated_value": "1980-05-20",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Jim Johnson",
+      "field": "Gender",
+      "generated_value": "Female",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Jim Johnson",
+      "field": "Phone",
+      "generated_value": "0437 504 708",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Jim Johnson",
+      "field": "Current Address",
+      "generated_value": "0 Benjamin Esplanade, Stephanieton NSW 2209",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue Smith",
+      "field": "First Name",
+      "generated_value": "Sue",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue Smith",
+      "field": "Last Name",
+      "generated_value": "Smith",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue Smith",
+      "field": "Date of Birth",
+      "generated_value": "1982-08-15",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue Smith",
+      "field": "Gender",
+      "generated_value": "Female",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue Smith",
+      "field": "Phone",
+      "generated_value": "0464 182 071",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue Smith",
+      "field": "Current Address",
+      "generated_value": "61 Heather Vista, Lake Samantha TAS 6519",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    }
+  ],
+  "employment": [
+    {
+      "applicant": "Jim",
+      "employer": "TechCorp Pty Ltd",
+      "income": "gross: $10,000.00 fortnightly",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Jim",
+      "employer": "Macquarie Group Limited",
+      "income": "gross: $120,000.00 yearly",
+      "found_in_source": false,
+      "status": "\u26a0 WARNING"
+    },
+    {
+      "applicant": "Jim",
+      "employer": "Telstra Corporation",
+      "income": "gross: $120,000.00 yearly",
+      "found_in_source": false,
+      "status": "\u26a0 WARNING"
+    },
+    {
+      "applicant": "Sue",
+      "employer": "TechCorp Pty Ltd",
+      "income": "gross: $7,916.67 fortnightly",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue",
+      "employer": "Westpac Banking Corporation",
+      "income": "gross: $95,000.00 yearly",
+      "found_in_source": false,
+      "status": "\u26a0 WARNING"
+    },
+    {
+      "applicant": "Sue",
+      "employer": "Telstra Corporation",
+      "income": "gross: $95,000.00 yearly",
+      "found_in_source": false,
+      "status": "\u26a0 WARNING"
+    }
+  ],
+  "assets": [
+    {
+      "owner": "Sue Smith",
+      "type": "bank_account",
+      "account": "BSB: 032-000 | Account: 4502085291",
+      "value": "$30,508.81",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Jim Johnson",
+      "type": "bank_account",
+      "account": "BSB: 013-000 | Account: 4291447919",
+      "value": "$29,708.08",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Sue Smith",
+      "type": "bank_account",
+      "account": "BSB: 013-000 | Account: 3522174503",
+      "value": "$22,568.32",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Jim Johnson",
+      "type": "bank_account",
+      "account": "BSB: 032-000 | Account: 8564512055",
+      "value": "$30,962.37",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Sue Smith",
+      "type": "bank_account",
+      "account": "BSB: 083-000 | Account: 4883353440",
+      "value": "$7,747.49",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Jim Johnson",
+      "type": "bank_account",
+      "account": "BSB: 083-000 | Account: 9259244968",
+      "value": "$23,457.42",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Jim Johnson",
+      "type": "bank_account",
+      "account": "BSB: 062-000 | Account: 4381404317",
+      "value": "$13,283.13",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Jim Johnson",
+      "type": "bank_account",
+      "account": "BSB: 633-000 | Account: 3669030497",
+      "value": "$24,674.10",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Jim Johnson",
+      "type": "bank_account",
+      "account": "BSB: 013-000 | Account: 7775457022",
+      "value": "$13,725.87",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Sue Smith",
+      "type": "bank_account",
+      "account": "BSB: 633-000 | Account: 4579796119",
+      "value": "$16,806.86",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Sue Smith",
+      "type": "bank_account",
+      "account": "BSB: 062-000 | Account: 3660632768",
+      "value": "$1,921.47",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Jim Johnson",
+      "type": "bank_account",
+      "account": "BSB: 013-000 | Account: 3364216414",
+      "value": "$5,743.04",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Jim Johnson",
+      "type": "bank_account",
+      "account": "BSB: 032-000 | Account: 0170043191",
+      "value": "$4,562.15",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Sue Smith",
+      "type": "bank_account",
+      "account": "BSB: 013-000 | Account: 2668705542",
+      "value": "$24,142.12",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "owner": "Sue Smith",
+      "type": "bank_account",
+      "account": "BSB: 062-000 | Account: 5216389184",
+      "value": "$2,263.39",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    }
+  ],
+  "liabilities": [
+    {
+      "type": "mortgage",
+      "lender": "Commonwealth Bank",
+      "account": "4176681846",
+      "balance": "$585,765.68",
+      "payment": "$3,236.81",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "type": "mortgage",
+      "lender": "NAB",
+      "account": "7780424337",
+      "balance": "$664,495.77",
+      "payment": "$3,704.79",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "type": "mortgage",
+      "lender": "Bendigo Bank",
+      "account": "4709183641",
+      "balance": "$515,563.67",
+      "payment": "$2,855.24",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "type": "mortgage",
+      "lender": "Bendigo Bank",
+      "account": "1584918376",
+      "balance": "$751,045.86",
+      "payment": "$4,287.07",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "type": "credit_card",
+      "lender": "ANZ Bank",
+      "account": "3051119966",
+      "balance": "$10,162.13",
+      "payment": "$0.00",
+      "found_in_source": false,
+      "status": "\u26a0 WARNING"
+    }
+  ],
+  "identification": [
+    {
+      "applicant": "Jim Johnson",
+      "id_type": "Drivers Licence",
+      "generated_value": "35942428",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Jim Johnson",
+      "id_type": "Passport",
+      "generated_value": "H8868125",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Jim Johnson",
+      "id_type": "Medicare",
+      "generated_value": "564 086 860 / 7",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue Smith",
+      "id_type": "Drivers Licence",
+      "generated_value": "64783315",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue Smith",
+      "id_type": "Passport",
+      "generated_value": "N8499030",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    },
+    {
+      "applicant": "Sue Smith",
+      "id_type": "Medicare",
+      "generated_value": "894 178 980 / 6",
+      "found_in_source": true,
+      "status": "\u2713 PASS"
+    }
+  ],
+  "summary": {
+    "total_checks": 44,
+    "passed": 39,
+    "failed": 0,
+    "warnings": 5
+  }
+}

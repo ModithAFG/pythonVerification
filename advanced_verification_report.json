@@ -1,0 +1,66 @@
+{
+  "personal_consistency": {
+    "consistent": true,
+    "inconsistencies": [],
+    "verified_fields": [
+      {
+        "applicant": "James Volt",
+        "field": "first_name",
+        "value": "James",
+        "occurrences": 4,
+        "status": "consistent"
+      },
+      {
+        "applicant": "James Volt",
+        "field": "last_name",
+        "value": "Volt",
+        "occurrences": 3,
+        "status": "consistent"
+      },
+      {
+        "applicant": "James Volt",
+        "field": "date_of_birth",
+        "value": "1978-11-22",
+        "occurrences": 3,
+        "status": "consistent"
+      }
+    ]
+  },
+  "employment_validation": {
+    "matched": true,
+    "mismatches": [],
+    "matches": [
+      {
+        "employee": "James Volt",
+        "employer": "TechCorp Pty Ltd",
+        "document": "payslip_james_volt_001_20260205_131039_1619",
+        "employer_match": "TechCorp Pty Ltd",
+        "salary_match": 150000
+      }
+    ]
+  },
+  "asset_validation": {
+    "matched": false,
+    "matches": [
+      {
+        "asset": "CBA Complete Access Transaction Account",
+        "account": "1490571423",
+        "document": "bank_statement_james_volt_001_20260205_131042_5348",
+        "balance_match": true
+      },
+      {
+        "asset": "ANZ Savings Account",
+        "account": "0814188963",
+        "document": "bank_statement_james_volt_003_20260205_131044_9088",
+        "balance_match": true
+      }
+    ],
+    "mismatches": [
+      {
+        "asset": "Westpac Salary Credit Account (0863665821)",
+        "account": "0863665821",
+        "issue": "No matching source document found"
+      }
+    ]
+  }
+}

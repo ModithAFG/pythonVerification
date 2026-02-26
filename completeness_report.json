@@ -1,0 +1,143 @@
+{
+  "expected_fields": [],
+  "missing_fields": [],
+  "extracted_fields": [
+    {
+      "category": "personal_info",
+      "person": "james volt",
+      "field": "first_name",
+      "expected_value": "James",
+      "found": true
+    },
+    {
+      "category": "personal_info",
+      "person": "james volt",
+      "field": "last_name",
+      "expected_value": "Volt",
+      "found": true
+    },
+    {
+      "category": "personal_info",
+      "person": "james volt",
+      "field": "dob",
+      "expected_value": "1978-11-22T00:00:00",
+      "found": true
+    },
+    {
+      "category": "personal_info",
+      "person": "james volt",
+      "field": "gender",
+      "expected_value": "M",
+      "found": true
+    },
+    {
+      "category": "personal_info",
+      "person": "james volt",
+      "field": "address",
+      "expected_value": "7 Samantha Circus",
+      "found": true
+    },
+    {
+      "category": "personal_info",
+      "person": "james volt",
+      "field": "phone",
+      "expected_value": "0439 782 786",
+      "found": true
+    },
+    {
+      "category": "identification",
+      "person": "james volt",
+      "field": "drivers_licence",
+      "expected_value": "57744203",
+      "found": true
+    },
+    {
+      "category": "identification",
+      "person": "james volt",
+      "field": "drivers_licence",
+      "expected_value": "57744203",
+      "found": true
+    },
+    {
+      "category": "identification",
+      "person": "james volt",
+      "field": "medicare",
+      "expected_value": "7705647129 / 9",
+      "found": true
+    },
+    {
+      "category": "employment",
+      "person": "james volt",
+      "field": "employment",
+      "expected_value": "TechCorp Pty Ltd: $12,500.00",
+      "found": true
+    },
+    {
+      "category": "employment",
+      "person": "james volt",
+      "field": "employment",
+      "expected_value": "TechCorp Pty Ltd: $12,500.00",
+      "found": true
+    },
+    {
+      "category": "assets",
+      "person": "james volt",
+      "field": "bank_account",
+      "expected_value": "BSB: 062-000 | Account: 1490571423 | Balance: $18,479.64",
+      "found": true
+    },
+    {
+      "category": "assets",
+      "person": "james volt",
+      "field": "bank_account",
+      "expected_value": "BSB: 013-000 | Account: 0814188963 | Balance: $21,771.79",
+      "found": true
+    },
+    {
+      "category": "assets",
+      "person": "account james",
+      "field": "bank_account",
+      "expected_value": "BSB: 032-000 | Account: 0863665821 | Balance: $36,405.80",
+      "found": true
+    },
+    {
+      "category": "liabilities",
+      "person": "james volt",
+      "field": "liability",
+      "expected_value": "Westpac: Account 2924805213 | Balance: $565,730.85",
+      "found": true
+    }
+  ],
+  "summary": {
+    "total_expected": 15,
+    "extracted": 15,
+    "missing": 0
+  },
+  "by_category": {
+    "personal_info": {
+      "expected": 6,
+      "extracted": 6,
+      "missing": 0
+    },
+    "identification": {
+      "expected": 3,
+      "extracted": 3,
+      "missing": 0
+    },
+    "employment": {
+      "expected": 2,
+      "extracted": 2,
+      "missing": 0
+    },
+    "assets": {
+      "expected": 3,
+      "extracted": 3,
+      "missing": 0
+    },
+    "liabilities": {
+      "expected": 1,
+      "extracted": 1,
+      "missing": 0
+    }
+  }
+}

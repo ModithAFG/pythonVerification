@@ -1,0 +1,13 @@
+{
+  "first_name": "Jim",
+  "last_name": "Johnson",
+  "full_name": "Jim Johnson",
+  "passport_number": "H8868125",
+  "dob": "1980-05-20T00:00:00",
+  "issue_date": "2021-11-26",
+  "expiry_date": "2031-11-24",
+  "place_of_birth": "Brisbane",
+  "authority": "Department of Foreign Affairs and Trade",
+  "mrz_line1": "P<AUSJOHNSON<<JIM<<<<<<<<<<<<<<<<<<<<<<<<<<<",
+  "mrz_line2": "H8868125<AUS800520F311124LRNP6JIO5I71UGA<B"
+}

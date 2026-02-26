@@ -1,0 +1,58 @@
+{
+  "account_holder": "James Volt",
+  "loan_account_number": "2924805213",
+  "bank_name": "Westpac",
+  "loan_amount": 572788.7892580437,
+  "interest_rate": 3.9392077559682575,
+  "term_years": 25,
+  "monthly_payment": 3004.196779142752,
+  "statement_period": {
+    "start": "2025-08-08",
+    "end": "2026-02-04"
+  },
+  "payments": [
+    {
+      "date": "2025-08-01",
+      "payment_amount": 3004.196779142752,
+      "principal_amount": 904.2340040723288,
+      "interest_amount": 2099.962775070423,
+      "remaining_balance": 571884.5552539714
+    },
+    {
+      "date": "2025-09-01",
+      "payment_amount": 3004.196779142752,
+      "principal_amount": 1008.3657619885219,
+      "interest_amount": 1995.83101715423,
+      "remaining_balance": 570876.1894919828
+    },
+    {
+      "date": "2025-10-01",
+      "payment_amount": 3004.196779142752,
+      "principal_amount": 987.2995862323194,
+      "interest_amount": 2016.8971929104325,
+      "remaining_balance": 569888.8899057505
+    },
+    {
+      "date": "2025-11-01",
+      "payment_amount": 3004.196779142752,
+      "principal_amount": 1366.6403354237705,
+      "interest_amount": 1637.5564437189814,
+      "remaining_balance": 568522.2495703268
+    },
+    {
+      "date": "2025-12-01",
+      "payment_amount": 3004.196779142752,
+      "principal_amount": 1567.188601657724,
+      "interest_amount": 1437.008177485028,
+      "remaining_balance": 566955.060968669
+    },
+    {
+      "date": "2026-01-01",
+      "payment_amount": 3004.196779142752,
+      "principal_amount": 1224.20953548307,
+      "interest_amount": 1779.9872436596818,
+      "remaining_balance": 565730.851433186
+    }
+  ],
+  "current_balance": 565730.851433186
+}

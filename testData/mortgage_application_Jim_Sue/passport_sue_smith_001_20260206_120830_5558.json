@@ -1,0 +1,13 @@
+{
+  "first_name": "Sue",
+  "last_name": "Smith",
+  "full_name": "Sue Smith",
+  "passport_number": "N8499030",
+  "dob": "1982-08-15T00:00:00",
+  "issue_date": "2024-10-07",
+  "expiry_date": "2034-10-05",
+  "place_of_birth": "Perth",
+  "authority": "Department of Foreign Affairs and Trade",
+  "mrz_line1": "P<AUSSMITH<<SUE<<<<<<<<<<<<<<<<<<<<<<<<<<<<<",
+  "mrz_line2": "N8499030<AUS820815F341005M56JY6758<0OU0GF5"
+}

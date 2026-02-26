@@ -1,0 +1,16 @@
+{
+  "employee_name": "Jim Johnson",
+  "employee_tfn": "231 258 509",
+  "employer_name": "Telstra Corporation",
+  "employer_abn": "96 826 510 247",
+  "period_start": "2024-07-01T00:00:00",
+  "period_end": "2025-06-30T00:00:00",
+  "gross_income": 120000,
+  "tax_withheld": 31867.0,
+  "super_contribution": 13200.0,
+  "lump_sum_a": 0,
+  "lump_sum_b": 0,
+  "total_tax_withheld": 31867.0,
+  "income_code": "01",
+  "employment_type": "FULL TIME"
+}

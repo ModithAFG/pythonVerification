@@ -1,0 +1,1523 @@
+{
+  "timestamp": "2026-02-23T13:38:04.543794",
+  "aggregated_file": "toolResults\\test4.json",
+  "source_files": 12,
+  "summary": {
+    "passed": 25,
+    "failed": 1,
+    "warnings": 0
+  },
+  "details": {
+    "passed": [
+      {
+        "field": "First Name",
+        "value": "James",
+        "unique_documents": 12,
+        "total_occurrences": 56,
+        "documents": [
+          {
+            "document": "ato_notice_assessment_james_volt_001_20260205_131044_2109",
+            "paths": [
+              "taxpayer_name"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "bank_statement_james_volt_001_20260205_131042_5348",
+            "paths": [
+              "account_name",
+              "transactions",
+              "transactions.[5].description",
+              "transactions.[13].description",
+              "transactions.[21].description",
+              "transactions.[22].description",
+              "transactions.[23].description",
+              "transactions.[26].description",
+              "transactions.[29].description",
+              "transactions.[30].description",
+              "transactions.[34].description",
+              "transactions.[36].description",
+              "transactions.[38].description",
+              "transactions.[42].description",
+              "transactions.[48].description",
+              "transactions.[50].description",
+              "transactions.[69].description",
+              "transactions.[75].description",
+              "transactions.[78].description",
+              "transactions.[89].description",
+              "transactions.[97].description",
+              "transactions.[114].description",
+              "transactions.[116].description",
+              "transactions.[117].description",
+              "transactions.[123].description",
+              "transactions.[126].description",
+              "transactions.[127].description",
+              "transactions.[130].description"
+            ],
+            "path_count": 28
+          },
+          {
+            "document": "bank_statement_james_volt_003_20260205_131044_9088",
+            "paths": [
+              "account_name",
+              "transactions",
+              "transactions.[1].description",
+              "transactions.[3].description",
+              "transactions.[14].description",
+              "transactions.[17].description",
+              "transactions.[26].description",
+              "transactions.[30].description",
+              "transactions.[43].description",
+              "transactions.[45].description",
+              "transactions.[49].description",
+              "transactions.[66].description",
+              "transactions.[73].description"
+            ],
+            "path_count": 13
+          },
+          {
+            "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+            "paths": [
+              "first_name",
+              "full_name"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+            "paths": [
+              "first_name",
+              "full_name"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+            "paths": [
+              "account_holder"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "medicare_james_volt_001_20260205_125150_4285",
+            "paths": [
+              "first_name",
+              "full_name"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "payslip_james_volt_001_20260205_131039_1619",
+            "paths": [
+              "employee_name"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "payslip_james_volt_002_20260205_131040_9204",
+            "paths": [
+              "employee_name"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "phone_transcript_james_volt_001_20260205_125154_9393",
+            "paths": [
+              "agent_name",
+              "customer_name"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+            "paths": [
+              "account_holder"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "tax_return_james_volt_001_20260205_131040_7407",
+            "paths": [
+              "taxpayer_name",
+              "business_name"
+            ],
+            "path_count": 2
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Last Name",
+        "value": "Volt",
+        "unique_documents": 12,
+        "total_occurrences": 54,
+        "documents": [
+          {
+            "document": "ato_notice_assessment_james_volt_001_20260205_131044_2109",
+            "paths": [
+              "taxpayer_name"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "bank_statement_james_volt_001_20260205_131042_5348",
+            "paths": [
+              "account_name",
+              "transactions",
+              "transactions.[5].description",
+              "transactions.[13].description",
+              "transactions.[21].description",
+              "transactions.[22].description",
+              "transactions.[23].description",
+              "transactions.[26].description",
+              "transactions.[29].description",
+              "transactions.[30].description",
+              "transactions.[34].description",
+              "transactions.[36].description",
+              "transactions.[38].description",
+              "transactions.[42].description",
+              "transactions.[48].description",
+              "transactions.[50].description",
+              "transactions.[69].description",
+              "transactions.[75].description",
+              "transactions.[78].description",
+              "transactions.[89].description",
+              "transactions.[97].description",
+              "transactions.[114].description",
+              "transactions.[116].description",
+              "transactions.[117].description",
+              "transactions.[123].description",
+              "transactions.[126].description",
+              "transactions.[127].description",
+              "transactions.[130].description"
+            ],
+            "path_count": 28
+          },
+          {
+            "document": "bank_statement_james_volt_003_20260205_131044_9088",
+            "paths": [
+              "account_name",
+              "transactions",
+              "transactions.[1].description",
+              "transactions.[3].description",
+              "transactions.[14].description",
+              "transactions.[17].description",
+              "transactions.[26].description",
+              "transactions.[30].description",
+              "transactions.[45].description",
+              "transactions.[49].description",
+              "transactions.[66].description",
+              "transactions.[73].description"
+            ],
+            "path_count": 12
+          },
+          {
+            "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+            "paths": [
+              "last_name",
+              "full_name"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+            "paths": [
+              "last_name",
+              "full_name"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+            "paths": [
+              "account_holder"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "medicare_james_volt_001_20260205_125150_4285",
+            "paths": [
+              "last_name",
+              "full_name"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "payslip_james_volt_001_20260205_131039_1619",
+            "paths": [
+              "employee_name"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "payslip_james_volt_002_20260205_131040_9204",
+            "paths": [
+              "employee_name"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "phone_transcript_james_volt_001_20260205_125154_9393",
+            "paths": [
+              "customer_name"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+            "paths": [
+              "account_holder"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "tax_return_james_volt_001_20260205_131040_7407",
+            "paths": [
+              "taxpayer_name",
+              "business_name"
+            ],
+            "path_count": 2
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Date of Birth",
+        "value": "1978-11-22",
+        "unique_documents": 3,
+        "total_occurrences": 3,
+        "documents": [
+          {
+            "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+            "paths": [
+              "date_of_birth"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+            "paths": [
+              "date_of_birth"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "medicare_james_volt_001_20260205_125150_4285",
+            "paths": [
+              "dob"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Driver License (SA)",
+        "value": "57744203",
+        "unique_documents": 2,
+        "total_occurrences": 2,
+        "documents": [
+          {
+            "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+            "paths": [
+              "license_number"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+            "paths": [
+              "license_number"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Medicare Number",
+        "value": "770 564 712 / 9",
+        "unique_documents": 1,
+        "total_occurrences": 2,
+        "documents": [
+          {
+            "document": "medicare_james_volt_001_20260205_125150_4285",
+            "paths": [
+              "medicare_number",
+              "card_number"
+            ],
+            "path_count": 2
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Employer Name",
+        "value": "TechCorp Pty Ltd",
+        "unique_documents": 2,
+        "total_occurrences": 4,
+        "documents": [
+          {
+            "document": "payslip_james_volt_001_20260205_131039_1619",
+            "paths": [
+              "company_name",
+              "employer_name"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "payslip_james_volt_002_20260205_131040_9204",
+            "paths": [
+              "company_name",
+              "employer_name"
+            ],
+            "path_count": 2
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Employer ABN",
+        "value": "12 345 678 901",
+        "unique_documents": 2,
+        "total_occurrences": 4,
+        "documents": [
+          {
+            "document": "payslip_james_volt_001_20260205_131039_1619",
+            "paths": [
+              "company_abn",
+              "employer_abn"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "payslip_james_volt_002_20260205_131040_9204",
+            "paths": [
+              "company_abn",
+              "employer_abn"
+            ],
+            "path_count": 2
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Annual Salary",
+        "value": 150000.0,
+        "unique_documents": 3,
+        "total_occurrences": 4,
+        "documents": [
+          {
+            "document": "ato_notice_assessment_james_volt_001_20260205_131044_2109",
+            "paths": [
+              "taxable_income"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "payslip_james_volt_001_20260205_131039_1619",
+            "paths": [
+              "annual_salary",
+              "ytd_gross"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "payslip_james_volt_002_20260205_131040_9204",
+            "paths": [
+              "annual_salary"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Account Number",
+        "value": "1490571423",
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "bank_statement_james_volt_001_20260205_131042_5348",
+            "paths": [
+              "account_number"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "BSB",
+        "value": "062-000",
+        "unique_documents": 2,
+        "total_occurrences": 5,
+        "documents": [
+          {
+            "document": "bank_statement_james_volt_001_20260205_131042_5348",
+            "paths": [
+              "bsb",
+              "transactions.[11].debit",
+              "transactions.[63].debit"
+            ],
+            "path_count": 3
+          },
+          {
+            "document": "bank_statement_james_volt_003_20260205_131044_9088",
+            "paths": [
+              "transactions.[10].debit",
+              "transactions.[19].debit"
+            ],
+            "path_count": 2
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Balance",
+        "value": 18479.64,
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "bank_statement_james_volt_001_20260205_131042_5348",
+            "paths": [
+              "closing_balance"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Financial Institution",
+        "value": "Commonwealth Bank",
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "bank_statement_james_volt_001_20260205_131042_5348",
+            "paths": [
+              "bank_name"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Account Number",
+        "value": "0814188963",
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "bank_statement_james_volt_003_20260205_131044_9088",
+            "paths": [
+              "account_number"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "BSB",
+        "value": "013-000",
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "bank_statement_james_volt_003_20260205_131044_9088",
+            "paths": [
+              "bsb"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Balance",
+        "value": 21771.79,
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "bank_statement_james_volt_003_20260205_131044_9088",
+            "paths": [
+              "closing_balance"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Financial Institution",
+        "value": "ANZ Bank",
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "bank_statement_james_volt_003_20260205_131044_9088",
+            "paths": [
+              "bank_name"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Account Number",
+        "value": "0863665821",
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+            "paths": [
+              "account_number"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "BSB",
+        "value": "032-000",
+        "unique_documents": 3,
+        "total_occurrences": 5,
+        "documents": [
+          {
+            "document": "bank_statement_james_volt_001_20260205_131042_5348",
+            "paths": [
+              "transactions.[11].debit",
+              "transactions.[63].debit"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "bank_statement_james_volt_003_20260205_131044_9088",
+            "paths": [
+              "transactions.[10].debit",
+              "transactions.[19].debit"
+            ],
+            "path_count": 2
+          },
+          {
+            "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+            "paths": [
+              "bsb"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Balance",
+        "value": 36405.8,
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+            "paths": [
+              "closing_balance"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Financial Institution",
+        "value": "Westpac Bank",
+        "unique_documents": 2,
+        "total_occurrences": 2,
+        "documents": [
+          {
+            "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+            "paths": [
+              "bank_name"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+            "paths": [
+              "bank_name"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Creditor",
+        "value": "Westpac Bank",
+        "unique_documents": 2,
+        "total_occurrences": 2,
+        "documents": [
+          {
+            "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+            "paths": [
+              "bank_name"
+            ],
+            "path_count": 1
+          },
+          {
+            "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+            "paths": [
+              "bank_name"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Account Number",
+        "value": "2924805213",
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+            "paths": [
+              "loan_account_number"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Current Balance",
+        "value": 565730.85,
+        "unique_documents": 1,
+        "total_occurrences": 2,
+        "documents": [
+          {
+            "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+            "paths": [
+              "payments.[5].remaining_balance",
+              "current_balance"
+            ],
+            "path_count": 2
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Payment Amount",
+        "value": 3004.2,
+        "unique_documents": 1,
+        "total_occurrences": 7,
+        "documents": [
+          {
+            "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+            "paths": [
+              "monthly_payment",
+              "payments.[0].payment_amount",
+              "payments.[1].payment_amount",
+              "payments.[2].payment_amount",
+              "payments.[3].payment_amount",
+              "payments.[4].payment_amount",
+              "payments.[5].payment_amount"
+            ],
+            "path_count": 7
+          }
+        ],
+        "status": "passed"
+      },
+      {
+        "field": "Interest Rate",
+        "value": 3.94,
+        "unique_documents": 1,
+        "total_occurrences": 1,
+        "documents": [
+          {
+            "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+            "paths": [
+              "interest_rate"
+            ],
+            "path_count": 1
+          }
+        ],
+        "status": "passed"
+      }
+    ],
+    "failed": [
+      {
+        "field": "Email",
+        "value": "david.smit@afgonline.com.au",
+        "status": "failed"
+      }
+    ],
+    "warnings": [],
+    "grouped": {
+      "Personal: James Volt": [
+        {
+          "field": "First Name",
+          "value": "James",
+          "unique_documents": 12,
+          "total_occurrences": 56,
+          "documents": [
+            {
+              "document": "ato_notice_assessment_james_volt_001_20260205_131044_2109",
+              "paths": [
+                "taxpayer_name"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "bank_statement_james_volt_001_20260205_131042_5348",
+              "paths": [
+                "account_name",
+                "transactions",
+                "transactions.[5].description",
+                "transactions.[13].description",
+                "transactions.[21].description",
+                "transactions.[22].description",
+                "transactions.[23].description",
+                "transactions.[26].description",
+                "transactions.[29].description",
+                "transactions.[30].description",
+                "transactions.[34].description",
+                "transactions.[36].description",
+                "transactions.[38].description",
+                "transactions.[42].description",
+                "transactions.[48].description",
+                "transactions.[50].description",
+                "transactions.[69].description",
+                "transactions.[75].description",
+                "transactions.[78].description",
+                "transactions.[89].description",
+                "transactions.[97].description",
+                "transactions.[114].description",
+                "transactions.[116].description",
+                "transactions.[117].description",
+                "transactions.[123].description",
+                "transactions.[126].description",
+                "transactions.[127].description",
+                "transactions.[130].description"
+              ],
+              "path_count": 28
+            },
+            {
+              "document": "bank_statement_james_volt_003_20260205_131044_9088",
+              "paths": [
+                "account_name",
+                "transactions",
+                "transactions.[1].description",
+                "transactions.[3].description",
+                "transactions.[14].description",
+                "transactions.[17].description",
+                "transactions.[26].description",
+                "transactions.[30].description",
+                "transactions.[43].description",
+                "transactions.[45].description",
+                "transactions.[49].description",
+                "transactions.[66].description",
+                "transactions.[73].description"
+              ],
+              "path_count": 13
+            },
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "paths": [
+                "first_name",
+                "full_name"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "paths": [
+                "first_name",
+                "full_name"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+              "paths": [
+                "account_holder"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "medicare_james_volt_001_20260205_125150_4285",
+              "paths": [
+                "first_name",
+                "full_name"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "payslip_james_volt_001_20260205_131039_1619",
+              "paths": [
+                "employee_name"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "payslip_james_volt_002_20260205_131040_9204",
+              "paths": [
+                "employee_name"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "phone_transcript_james_volt_001_20260205_125154_9393",
+              "paths": [
+                "agent_name",
+                "customer_name"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+              "paths": [
+                "account_holder"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "tax_return_james_volt_001_20260205_131040_7407",
+              "paths": [
+                "taxpayer_name",
+                "business_name"
+              ],
+              "path_count": 2
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Last Name",
+          "value": "Volt",
+          "unique_documents": 12,
+          "total_occurrences": 54,
+          "documents": [
+            {
+              "document": "ato_notice_assessment_james_volt_001_20260205_131044_2109",
+              "paths": [
+                "taxpayer_name"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "bank_statement_james_volt_001_20260205_131042_5348",
+              "paths": [
+                "account_name",
+                "transactions",
+                "transactions.[5].description",
+                "transactions.[13].description",
+                "transactions.[21].description",
+                "transactions.[22].description",
+                "transactions.[23].description",
+                "transactions.[26].description",
+                "transactions.[29].description",
+                "transactions.[30].description",
+                "transactions.[34].description",
+                "transactions.[36].description",
+                "transactions.[38].description",
+                "transactions.[42].description",
+                "transactions.[48].description",
+                "transactions.[50].description",
+                "transactions.[69].description",
+                "transactions.[75].description",
+                "transactions.[78].description",
+                "transactions.[89].description",
+                "transactions.[97].description",
+                "transactions.[114].description",
+                "transactions.[116].description",
+                "transactions.[117].description",
+                "transactions.[123].description",
+                "transactions.[126].description",
+                "transactions.[127].description",
+                "transactions.[130].description"
+              ],
+              "path_count": 28
+            },
+            {
+              "document": "bank_statement_james_volt_003_20260205_131044_9088",
+              "paths": [
+                "account_name",
+                "transactions",
+                "transactions.[1].description",
+                "transactions.[3].description",
+                "transactions.[14].description",
+                "transactions.[17].description",
+                "transactions.[26].description",
+                "transactions.[30].description",
+                "transactions.[45].description",
+                "transactions.[49].description",
+                "transactions.[66].description",
+                "transactions.[73].description"
+              ],
+              "path_count": 12
+            },
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "paths": [
+                "last_name",
+                "full_name"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "paths": [
+                "last_name",
+                "full_name"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+              "paths": [
+                "account_holder"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "medicare_james_volt_001_20260205_125150_4285",
+              "paths": [
+                "last_name",
+                "full_name"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "payslip_james_volt_001_20260205_131039_1619",
+              "paths": [
+                "employee_name"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "payslip_james_volt_002_20260205_131040_9204",
+              "paths": [
+                "employee_name"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "phone_transcript_james_volt_001_20260205_125154_9393",
+              "paths": [
+                "customer_name"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+              "paths": [
+                "account_holder"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "tax_return_james_volt_001_20260205_131040_7407",
+              "paths": [
+                "taxpayer_name",
+                "business_name"
+              ],
+              "path_count": 2
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Date of Birth",
+          "value": "1978-11-22",
+          "unique_documents": 3,
+          "total_occurrences": 3,
+          "documents": [
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "paths": [
+                "date_of_birth"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "paths": [
+                "date_of_birth"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "medicare_james_volt_001_20260205_125150_4285",
+              "paths": [
+                "dob"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Driver License (SA)",
+          "value": "57744203",
+          "unique_documents": 2,
+          "total_occurrences": 2,
+          "documents": [
+            {
+              "document": "drivers_licence_james_volt_back_20260205_131038_5611",
+              "paths": [
+                "license_number"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "drivers_licence_james_volt_front_20260205_131038_5115",
+              "paths": [
+                "license_number"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Medicare Number",
+          "value": "770 564 712 / 9",
+          "unique_documents": 1,
+          "total_occurrences": 2,
+          "documents": [
+            {
+              "document": "medicare_james_volt_001_20260205_125150_4285",
+              "paths": [
+                "medicare_number",
+                "card_number"
+              ],
+              "path_count": 2
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Email",
+          "value": "david.smit@afgonline.com.au",
+          "status": "failed"
+        }
+      ],
+      "Employment: TechCorp Pty Ltd": [
+        {
+          "field": "Employer Name",
+          "value": "TechCorp Pty Ltd",
+          "unique_documents": 2,
+          "total_occurrences": 4,
+          "documents": [
+            {
+              "document": "payslip_james_volt_001_20260205_131039_1619",
+              "paths": [
+                "company_name",
+                "employer_name"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "payslip_james_volt_002_20260205_131040_9204",
+              "paths": [
+                "company_name",
+                "employer_name"
+              ],
+              "path_count": 2
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Employer ABN",
+          "value": "12 345 678 901",
+          "unique_documents": 2,
+          "total_occurrences": 4,
+          "documents": [
+            {
+              "document": "payslip_james_volt_001_20260205_131039_1619",
+              "paths": [
+                "company_abn",
+                "employer_abn"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "payslip_james_volt_002_20260205_131040_9204",
+              "paths": [
+                "company_abn",
+                "employer_abn"
+              ],
+              "path_count": 2
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Annual Salary",
+          "value": 150000.0,
+          "unique_documents": 3,
+          "total_occurrences": 4,
+          "documents": [
+            {
+              "document": "ato_notice_assessment_james_volt_001_20260205_131044_2109",
+              "paths": [
+                "taxable_income"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "payslip_james_volt_001_20260205_131039_1619",
+              "paths": [
+                "annual_salary",
+                "ytd_gross"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "payslip_james_volt_002_20260205_131040_9204",
+              "paths": [
+                "annual_salary"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        }
+      ],
+      "Asset: CBA Complete Access Transaction Account": [
+        {
+          "field": "Account Number",
+          "value": "1490571423",
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "bank_statement_james_volt_001_20260205_131042_5348",
+              "paths": [
+                "account_number"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "BSB",
+          "value": "062-000",
+          "unique_documents": 2,
+          "total_occurrences": 5,
+          "documents": [
+            {
+              "document": "bank_statement_james_volt_001_20260205_131042_5348",
+              "paths": [
+                "bsb",
+                "transactions.[11].debit",
+                "transactions.[63].debit"
+              ],
+              "path_count": 3
+            },
+            {
+              "document": "bank_statement_james_volt_003_20260205_131044_9088",
+              "paths": [
+                "transactions.[10].debit",
+                "transactions.[19].debit"
+              ],
+              "path_count": 2
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Balance",
+          "value": 18479.64,
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "bank_statement_james_volt_001_20260205_131042_5348",
+              "paths": [
+                "closing_balance"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Financial Institution",
+          "value": "Commonwealth Bank",
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "bank_statement_james_volt_001_20260205_131042_5348",
+              "paths": [
+                "bank_name"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        }
+      ],
+      "Asset: ANZ Savings Account": [
+        {
+          "field": "Account Number",
+          "value": "0814188963",
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "bank_statement_james_volt_003_20260205_131044_9088",
+              "paths": [
+                "account_number"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "BSB",
+          "value": "013-000",
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "bank_statement_james_volt_003_20260205_131044_9088",
+              "paths": [
+                "bsb"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Balance",
+          "value": 21771.79,
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "bank_statement_james_volt_003_20260205_131044_9088",
+              "paths": [
+                "closing_balance"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Financial Institution",
+          "value": "ANZ Bank",
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "bank_statement_james_volt_003_20260205_131044_9088",
+              "paths": [
+                "bank_name"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        }
+      ],
+      "Asset: Westpac Salary Credit Account": [
+        {
+          "field": "Account Number",
+          "value": "0863665821",
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+              "paths": [
+                "account_number"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "BSB",
+          "value": "032-000",
+          "unique_documents": 3,
+          "total_occurrences": 5,
+          "documents": [
+            {
+              "document": "bank_statement_james_volt_001_20260205_131042_5348",
+              "paths": [
+                "transactions.[11].debit",
+                "transactions.[63].debit"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "bank_statement_james_volt_003_20260205_131044_9088",
+              "paths": [
+                "transactions.[10].debit",
+                "transactions.[19].debit"
+              ],
+              "path_count": 2
+            },
+            {
+              "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+              "paths": [
+                "bsb"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Balance",
+          "value": 36405.8,
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+              "paths": [
+                "closing_balance"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Financial Institution",
+          "value": "Westpac Bank",
+          "unique_documents": 2,
+          "total_occurrences": 2,
+          "documents": [
+            {
+              "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+              "paths": [
+                "bank_name"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+              "paths": [
+                "bank_name"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Creditor",
+          "value": "Westpac Bank",
+          "unique_documents": 2,
+          "total_occurrences": 2,
+          "documents": [
+            {
+              "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+              "paths": [
+                "bank_name"
+              ],
+              "path_count": 1
+            },
+            {
+              "document": "salary_credit_account_james_volt_001_20260205_125151_6148",
+              "paths": [
+                "bank_name"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Account Number",
+          "value": "2924805213",
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+              "paths": [
+                "loan_account_number"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Current Balance",
+          "value": 565730.85,
+          "unique_documents": 1,
+          "total_occurrences": 2,
+          "documents": [
+            {
+              "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+              "paths": [
+                "payments.[5].remaining_balance",
+                "current_balance"
+              ],
+              "path_count": 2
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Payment Amount",
+          "value": 3004.2,
+          "unique_documents": 1,
+          "total_occurrences": 7,
+          "documents": [
+            {
+              "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+              "paths": [
+                "monthly_payment",
+                "payments.[0].payment_amount",
+                "payments.[1].payment_amount",
+                "payments.[2].payment_amount",
+                "payments.[3].payment_amount",
+                "payments.[4].payment_amount",
+                "payments.[5].payment_amount"
+              ],
+              "path_count": 7
+            }
+          ],
+          "status": "passed"
+        },
+        {
+          "field": "Interest Rate",
+          "value": 3.94,
+          "unique_documents": 1,
+          "total_occurrences": 1,
+          "documents": [
+            {
+              "document": "home_loan_statement_james_volt_001_20260205_131042_7353",
+              "paths": [
+                "interest_rate"
+              ],
+              "path_count": 1
+            }
+          ],
+          "status": "passed"
+        }
+      ]
+    }
+  }
+}

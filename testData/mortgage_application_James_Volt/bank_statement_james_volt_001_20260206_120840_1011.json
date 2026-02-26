@@ -1,0 +1,294 @@
+{
+  "bank_name": "ANZ",
+  "bsb": "013-000",
+  "account_number": "6024971560",
+  "account_name": "James Volt",
+  "account_type": "Complete Access",
+  "address": "789 Pine Road, Brisbane QLD 4000",
+  "statement_period_start": "2026-01-06",
+  "statement_period_end": "2026-02-05",
+  "opening_balance": 8785.210840534375,
+  "closing_balance": 25987.874772061452,
+  "transactions": [
+    {
+      "date": "2026-01-06",
+      "description": "EFTPOS Purchase - The Unicorn Hotel",
+      "debit": 162.00199455906204,
+      "credit": null,
+      "balance": 8623.208845975314
+    },
+    {
+      "date": "2026-01-07",
+      "description": "EFTPOS Purchase - Uber Eats",
+      "debit": 121.41193950520336,
+      "credit": null,
+      "balance": 8501.79690647011
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Salary Credit - Benson Ltd",
+      "debit": null,
+      "credit": 4703.4315342303635,
+      "balance": 13205.228440700474
+    },
+    {
+      "date": "2026-01-07",
+      "description": "Transfer Out",
+      "debit": 95.20950924909475,
+      "credit": null,
+      "balance": 13110.01893145138
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Deposit - James Volt",
+      "debit": null,
+      "credit": 149.9052898397166,
+      "balance": 13259.924221291096
+    },
+    {
+      "date": "2026-01-12",
+      "description": "ATM Withdrawal - Roger Gully ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 13239.924221291096
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Direct Debit",
+      "debit": 67.08093633578432,
+      "credit": null,
+      "balance": 13172.843284955312
+    },
+    {
+      "date": "2026-01-13",
+      "description": "ATM Withdrawal - Samantha Slope ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 13122.843284955312
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Deposit - James Volt",
+      "debit": null,
+      "credit": 297.1844578810301,
+      "balance": 13420.027742836342
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Transfer Out",
+      "debit": 279.6257911422655,
+      "credit": null,
+      "balance": 13140.401951694077
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Salary Credit - Foster-Collins",
+      "debit": null,
+      "credit": 5320.730838643606,
+      "balance": 18461.132790337684
+    },
+    {
+      "date": "2026-01-15",
+      "description": "ATM Withdrawal - Sanchez Subway ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 18441.132790337684
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Transfer Out",
+      "debit": 210.39159063708698,
+      "credit": null,
+      "balance": 18230.7411997006
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Salary Credit - Bond, Gonzalez and Hardy",
+      "debit": null,
+      "credit": 3854.2719273859175,
+      "balance": 22085.013127086517
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Online Purchase - Uber Eats",
+      "debit": 283.6658688571619,
+      "credit": null,
+      "balance": 21801.347258229354
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Transfer Out",
+      "debit": 887.0305967881327,
+      "credit": null,
+      "balance": 20914.316661441222
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 10.265813331154607,
+      "balance": 20924.58247477238
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Bill Payment - AGL",
+      "debit": 487.8943730119438,
+      "credit": null,
+      "balance": 20436.688101760436
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Salary Credit - Shaw LLC",
+      "debit": null,
+      "credit": 5746.936031509457,
+      "balance": 26183.624133269892
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Direct Debit",
+      "debit": 943.505364635464,
+      "credit": null,
+      "balance": 25240.118768634427
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Direct Debit",
+      "debit": 584.6328678358178,
+      "credit": null,
+      "balance": 24655.48590079861
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Deposit - James Volt",
+      "debit": null,
+      "credit": 249.89717469383987,
+      "balance": 24905.38307549245
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Transfer In - James Volt",
+      "debit": null,
+      "credit": 116.74739308111168,
+      "balance": 25022.13046857356
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Deposit - James Volt",
+      "debit": null,
+      "credit": 169.78563842974697,
+      "balance": 25191.916107003308
+    },
+    {
+      "date": "2026-01-28",
+      "description": "EFTPOS Purchase - eBay",
+      "debit": 46.3731610819315,
+      "credit": null,
+      "balance": 25145.542945921377
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Transfer Out",
+      "debit": 150.74010715533413,
+      "credit": null,
+      "balance": 24994.80283876604
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Salary Credit - Gutierrez Inc",
+      "debit": null,
+      "credit": 3896.1833893853363,
+      "balance": 28890.986228151378
+    },
+    {
+      "date": "2026-01-30",
+      "description": "ATM Withdrawal - Wilson Villas ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 28690.986228151378
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Direct Debit",
+      "debit": 908.2040244139042,
+      "credit": null,
+      "balance": 27782.782203737475
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Online Purchase - 7-Eleven",
+      "debit": 111.47845529516722,
+      "credit": null,
+      "balance": 27671.303748442308
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Transfer Out",
+      "debit": 407.8601702035714,
+      "credit": null,
+      "balance": 27263.443578238737
+    },
+    {
+      "date": "2026-01-31",
+      "description": "EFTPOS Purchase - Netflix",
+      "debit": 63.03302830427292,
+      "credit": null,
+      "balance": 27200.410549934466
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Transfer Out",
+      "debit": 221.67729929302928,
+      "credit": null,
+      "balance": 26978.733250641435
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Refund - James Volt",
+      "debit": null,
+      "credit": 52.48274621354405,
+      "balance": 27031.21599685498
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Refund - James Volt",
+      "debit": null,
+      "credit": 114.00088570694254,
+      "balance": 27145.216882561923
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Refund - James Volt",
+      "debit": null,
+      "credit": 255.60885493203602,
+      "balance": 27400.82573749396
+    },
+    {
+      "date": "2026-02-04",
+      "description": "EFTPOS Purchase - Officeworks",
+      "debit": 238.49863188641882,
+      "credit": null,
+      "balance": 27162.327105607543
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Transfer Out",
+      "debit": 457.9239350028514,
+      "credit": null,
+      "balance": 26704.40317060469
+    },
+    {
+      "date": "2026-02-04",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 121.36568800600514,
+      "credit": null,
+      "balance": 26583.037482598687
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Transfer Out",
+      "debit": 595.1627105372348,
+      "credit": null,
+      "balance": 25987.874772061452
+    }
+  ]
+}

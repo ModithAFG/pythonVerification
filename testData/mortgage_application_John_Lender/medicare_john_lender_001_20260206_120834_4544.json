@@ -1,0 +1,13 @@
+{
+  "first_name": "John",
+  "last_name": "Lender",
+  "full_name": "John Lender",
+  "medicare_number": "5499083145",
+  "individual_number": "5",
+  "card_number": "549908314",
+  "dob": "1975-03-10T00:00:00",
+  "card_type": "Green",
+  "issue_date": "2024-10-21",
+  "expiry_date": "2029-10-20",
+  "card_color": "Green"
+}

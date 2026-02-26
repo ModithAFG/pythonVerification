@@ -1,0 +1,868 @@
+{
+  "bank_name": "Westpac",
+  "bsb": "032-000",
+  "account_number": "4502085291",
+  "account_name": "Sue Smith",
+  "account_type": "Savings Account",
+  "address": "123 Main Street, Sydney NSW 2000",
+  "statement_period_start": "2026-01-06",
+  "statement_period_end": "2026-02-05",
+  "opening_balance": 8485.455091414537,
+  "closing_balance": 30508.808215908575,
+  "transactions": [
+    {
+      "date": "2026-01-06",
+      "description": "Transfer In - Sue Smith",
+      "debit": null,
+      "credit": 300.5399803941476,
+      "balance": 8785.995071808684
+    },
+    {
+      "date": "2026-01-06",
+      "description": "EFTPOS Purchase - The Golden Sheaf",
+      "debit": 210.45676432987878,
+      "credit": null,
+      "balance": 8575.538307478804
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Refund - Sue Smith",
+      "debit": null,
+      "credit": 496.3070767903594,
+      "balance": 9071.845384269163
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Transfer Out",
+      "debit": 789.0538444866982,
+      "credit": null,
+      "balance": 8282.791539782465
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Bill Payment - Telstra",
+      "debit": 435.9997231061765,
+      "credit": null,
+      "balance": 7846.791816676289
+    },
+    {
+      "date": "2026-01-06",
+      "description": "Salary Credit - Jenkins-Estes",
+      "debit": null,
+      "credit": 4236.150643907156,
+      "balance": 12082.942460583447
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Refund - Sue Smith",
+      "debit": null,
+      "credit": 89.97016631388477,
+      "balance": 12172.91262689733
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 343.53268744529754,
+      "balance": 12516.445314342627
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Bill Payment - Optus",
+      "debit": 116.30308497853432,
+      "credit": null,
+      "balance": 12400.142229364094
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Refund - Sue Smith",
+      "debit": null,
+      "credit": 228.42919330895336,
+      "balance": 12628.571422673047
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Bill Payment - Optus",
+      "debit": 363.34089691364653,
+      "credit": null,
+      "balance": 12265.2305257594
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Salary Credit - French LLC",
+      "debit": null,
+      "credit": 3027.78471818498,
+      "balance": 15293.015243944381
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Direct Debit",
+      "debit": 49.97504642786676,
+      "credit": null,
+      "balance": 15243.040197516515
+    },
+    {
+      "date": "2026-01-09",
+      "description": "ATM Withdrawal - Justin Circle ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": 15143.040197516515
+    },
+    {
+      "date": "2026-01-09",
+      "description": "Refund - Sue Smith",
+      "debit": null,
+      "credit": 18.03189096166837,
+      "balance": 15161.072088478184
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Direct Debit",
+      "debit": 770.1450429561422,
+      "credit": null,
+      "balance": 14390.927045522041
+    },
+    {
+      "date": "2026-01-10",
+      "description": "ATM Withdrawal - Greer Wade ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 14370.927045522041
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Bill Payment - Optus",
+      "debit": 254.46683180814023,
+      "credit": null,
+      "balance": 14116.4602137139
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Transfer Out",
+      "debit": 568.0242478154215,
+      "credit": null,
+      "balance": 13548.43596589848
+    },
+    {
+      "date": "2026-01-11",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 41.86109340124113,
+      "balance": 13590.29705929972
+    },
+    {
+      "date": "2026-01-11",
+      "description": "ATM Withdrawal - Marcus Break ATM",
+      "debit": 100,
+      "credit": null,
+      "balance": 13490.29705929972
+    },
+    {
+      "date": "2026-01-11",
+      "description": "EFTPOS Purchase - Stan",
+      "debit": 206.2797135966103,
+      "credit": null,
+      "balance": 13284.01734570311
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 11.015600813496972,
+      "balance": 13295.032946516607
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Online Purchase - The Unicorn Hotel",
+      "debit": 152.1583733674707,
+      "credit": null,
+      "balance": 13142.874573149136
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 195.80223677096558,
+      "balance": 13338.676809920102
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Bill Payment - Telstra",
+      "debit": 427.36176681949803,
+      "credit": null,
+      "balance": 12911.315043100603
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Transfer Out",
+      "debit": 125.87165194005165,
+      "credit": null,
+      "balance": 12785.443391160552
+    },
+    {
+      "date": "2026-01-14",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 98.04234608608012,
+      "credit": null,
+      "balance": 12687.401045074472
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Bill Payment - Optus",
+      "debit": 54.28984225110173,
+      "credit": null,
+      "balance": 12633.11120282337
+    },
+    {
+      "date": "2026-01-14",
+      "description": "ATM Withdrawal - Stewart Alleyway ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 12433.11120282337
+    },
+    {
+      "date": "2026-01-14",
+      "description": "ATM Withdrawal - Victor Gardens ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 12233.11120282337
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Online Purchase - Netflix",
+      "debit": 147.530634607973,
+      "credit": null,
+      "balance": 12085.580568215397
+    },
+    {
+      "date": "2026-01-14",
+      "description": "ATM Withdrawal - Susan Junction ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 11885.580568215397
+    },
+    {
+      "date": "2026-01-14",
+      "description": "Direct Debit",
+      "debit": 306.0412120922954,
+      "credit": null,
+      "balance": 11579.539356123101
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Refund - Sue Smith",
+      "debit": null,
+      "credit": 222.52366504215274,
+      "balance": 11802.063021165253
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Online Purchase - Netflix",
+      "debit": 190.09013406885668,
+      "credit": null,
+      "balance": 11611.972887096397
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Salary Credit - Walter-Costa",
+      "debit": null,
+      "credit": 3870.4065620851393,
+      "balance": 15482.379449181537
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Salary Credit - Hunt, Solomon and Young",
+      "debit": null,
+      "credit": 2285.253708458203,
+      "balance": 17767.63315763974
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Bill Payment - AGL",
+      "debit": 289.08432455470154,
+      "credit": null,
+      "balance": 17478.54883308504
+    },
+    {
+      "date": "2026-01-15",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 214.99559695180002,
+      "credit": null,
+      "balance": 17263.553236133237
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Bill Payment - Optus",
+      "debit": 338.11635731753825,
+      "credit": null,
+      "balance": 16925.436878815697
+    },
+    {
+      "date": "2026-01-16",
+      "description": "EFTPOS Purchase - The Unicorn Hotel",
+      "debit": 106.19856652691239,
+      "credit": null,
+      "balance": 16819.238312288784
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Bill Payment - Optus",
+      "debit": 385.1656909738347,
+      "credit": null,
+      "balance": 16434.07262131495
+    },
+    {
+      "date": "2026-01-17",
+      "description": "EFTPOS Purchase - Woolworths",
+      "debit": 229.60373034380075,
+      "credit": null,
+      "balance": 16204.46889097115
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 371.0464877792957,
+      "balance": 16575.515378750446
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 59.6617866036216,
+      "balance": 16635.177165354067
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Online Purchase - eBay",
+      "debit": 40.79079506093934,
+      "credit": null,
+      "balance": 16594.386370293127
+    },
+    {
+      "date": "2026-01-18",
+      "description": "Salary Credit - Hopkins, Mitchell and Franco",
+      "debit": null,
+      "credit": 3143.726980997685,
+      "balance": 19738.113351290813
+    },
+    {
+      "date": "2026-01-19",
+      "description": "EFTPOS Purchase - AGL Energy",
+      "debit": 227.163528917577,
+      "credit": null,
+      "balance": 19510.949822373237
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Direct Debit",
+      "debit": 979.9172535057198,
+      "credit": null,
+      "balance": 18531.03256886752
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Online Purchase - Caltex",
+      "debit": 232.42222110048075,
+      "credit": null,
+      "balance": 18298.610347767037
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Bill Payment - Origin",
+      "debit": 218.48382555290564,
+      "credit": null,
+      "balance": 18080.12652221413
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Transfer Out",
+      "debit": 167.62014014140817,
+      "credit": null,
+      "balance": 17912.506382072723
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Online Purchase - Menulog",
+      "debit": 236.54169699691585,
+      "credit": null,
+      "balance": 17675.964685075807
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Bill Payment - Telstra",
+      "debit": 159.7219497899801,
+      "credit": null,
+      "balance": 17516.24273528583
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Direct Debit",
+      "debit": 889.3773408170555,
+      "credit": null,
+      "balance": 16626.865394468772
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 270.67776311258785,
+      "balance": 16897.54315758136
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Online Purchase - Amazon",
+      "debit": 262.51175119562953,
+      "credit": null,
+      "balance": 16635.03140638573
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Refund - Sue Smith",
+      "debit": null,
+      "credit": 291.0677765429193,
+      "balance": 16926.09918292865
+    },
+    {
+      "date": "2026-01-21",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 50.00064273666947,
+      "credit": null,
+      "balance": 16876.098540191982
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 16.648925110860674,
+      "balance": 16892.747465302844
+    },
+    {
+      "date": "2026-01-21",
+      "description": "Bill Payment - AGL",
+      "debit": 220.9155822459076,
+      "credit": null,
+      "balance": 16671.831883056937
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Bill Payment - AGL",
+      "debit": 453.5020992723498,
+      "credit": null,
+      "balance": 16218.329783784588
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Online Purchase - Coles",
+      "debit": 135.43310053367048,
+      "credit": null,
+      "balance": 16082.896683250918
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Direct Debit",
+      "debit": 229.82712464778717,
+      "credit": null,
+      "balance": 15853.06955860313
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 261.02282050569755,
+      "balance": 16114.092379108828
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Direct Debit",
+      "debit": 353.2396791663565,
+      "credit": null,
+      "balance": 15760.852699942472
+    },
+    {
+      "date": "2026-01-23",
+      "description": "EFTPOS Purchase - Stan",
+      "debit": 173.94370256325345,
+      "credit": null,
+      "balance": 15586.908997379218
+    },
+    {
+      "date": "2026-01-24",
+      "description": "ATM Withdrawal - Berry Formation ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 15536.908997379218
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Direct Debit",
+      "debit": 488.76416588108276,
+      "credit": null,
+      "balance": 15048.144831498135
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 367.25970801622464,
+      "balance": 15415.40453951436
+    },
+    {
+      "date": "2026-01-24",
+      "description": "Transfer Out",
+      "debit": 479.25122022734246,
+      "credit": null,
+      "balance": 14936.153319287017
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Online Purchase - Starbucks",
+      "debit": 148.7561083691076,
+      "credit": null,
+      "balance": 14787.39721091791
+    },
+    {
+      "date": "2026-01-25",
+      "description": "EFTPOS Purchase - Officeworks",
+      "debit": 142.5796102905207,
+      "credit": null,
+      "balance": 14644.81760062739
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Bill Payment - Origin",
+      "debit": 152.98384952936567,
+      "credit": null,
+      "balance": 14491.833751098024
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Bill Payment - AGL",
+      "debit": 458.71308949544243,
+      "credit": null,
+      "balance": 14033.120661602581
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Direct Debit",
+      "debit": 836.3147805366009,
+      "credit": null,
+      "balance": 13196.80588106598
+    },
+    {
+      "date": "2026-01-25",
+      "description": "Online Purchase - Netflix",
+      "debit": 288.8722578207939,
+      "credit": null,
+      "balance": 12907.933623245186
+    },
+    {
+      "date": "2026-01-25",
+      "description": "ATM Withdrawal - Zimmerman Sound ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 12857.933623245186
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Salary Credit - Roberts-Yang",
+      "debit": null,
+      "credit": 4974.5005628875615,
+      "balance": 17832.43418613275
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 261.8654456595234,
+      "balance": 18094.299631792273
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Online Purchase - Hungry Jacks",
+      "debit": 116.3062516501562,
+      "credit": null,
+      "balance": 17977.993380142118
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Bill Payment - Optus",
+      "debit": 90.84364767899046,
+      "credit": null,
+      "balance": 17887.149732463127
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Salary Credit - Dominguez, Pena and Hall",
+      "debit": null,
+      "credit": 3842.9493361422756,
+      "balance": 21730.099068605403
+    },
+    {
+      "date": "2026-01-26",
+      "description": "EFTPOS Purchase - Woolloomooloo Poker Machine",
+      "debit": 75.45539510112407,
+      "credit": null,
+      "balance": 21654.643673504277
+    },
+    {
+      "date": "2026-01-26",
+      "description": "EFTPOS Purchase - Coles",
+      "debit": 203.9746143460998,
+      "credit": null,
+      "balance": 21450.669059158176
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Direct Debit",
+      "debit": 706.548128068849,
+      "credit": null,
+      "balance": 20744.12093108933
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Bill Payment - Optus",
+      "debit": 369.3814820091889,
+      "credit": null,
+      "balance": 20374.739449080138
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 226.91836992472176,
+      "balance": 20601.65781900486
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Online Purchase - The Star",
+      "debit": 112.94887054017117,
+      "credit": null,
+      "balance": 20488.70894846469
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Online Purchase - TAB",
+      "debit": 9.857609616143097,
+      "credit": null,
+      "balance": 20478.851338848548
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 35.5503192327368,
+      "balance": 20514.401658081286
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Transfer Out",
+      "debit": 119.8064627324953,
+      "credit": null,
+      "balance": 20394.59519534879
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Transfer Out",
+      "debit": 323.6435699047114,
+      "credit": null,
+      "balance": 20070.95162544408
+    },
+    {
+      "date": "2026-01-29",
+      "description": "ATM Withdrawal - Lauren Brow ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 20050.95162544408
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Bill Payment - Optus",
+      "debit": 267.4708456675521,
+      "credit": null,
+      "balance": 19783.480779776528
+    },
+    {
+      "date": "2026-01-30",
+      "description": "Bill Payment - AGL",
+      "debit": 314.89572161417595,
+      "credit": null,
+      "balance": 19468.585058162353
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Salary Credit - Wagner, Hartman and Chen",
+      "debit": null,
+      "credit": 3277.984883680643,
+      "balance": 22746.569941842994
+    },
+    {
+      "date": "2026-01-31",
+      "description": "ATM Withdrawal - Wiley Nook ATM",
+      "debit": 50,
+      "credit": null,
+      "balance": 22696.569941842994
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Salary Credit - Williams, Horton and Yang",
+      "debit": null,
+      "credit": 2776.6864768685527,
+      "balance": 25473.256418711546
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Bill Payment - Telstra",
+      "debit": 470.3468184140607,
+      "credit": null,
+      "balance": 25002.909600297484
+    },
+    {
+      "date": "2026-01-31",
+      "description": "Transfer Out",
+      "debit": 187.47668401182187,
+      "credit": null,
+      "balance": 24815.432916285663
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 14.798412934508148,
+      "balance": 24830.231329220172
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Bill Payment - Telstra",
+      "debit": 145.64330490558086,
+      "credit": null,
+      "balance": 24684.58802431459
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Salary Credit - Kaufman, Ryan and Welch",
+      "debit": null,
+      "credit": 3997.336483433002,
+      "balance": 28681.924507747593
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Direct Debit",
+      "debit": 864.5918540269706,
+      "credit": null,
+      "balance": 27817.332653720623
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Direct Debit",
+      "debit": 592.2432837375733,
+      "credit": null,
+      "balance": 27225.08936998305
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Salary Credit - David-Garner",
+      "debit": null,
+      "credit": 3409.2029365473363,
+      "balance": 30634.292306530384
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Transfer In - Sue Smith",
+      "debit": null,
+      "credit": 180.07265249672915,
+      "balance": 30814.364959027112
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Direct Debit",
+      "debit": 757.3010150238024,
+      "credit": null,
+      "balance": 30057.063944003312
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Online Purchase - Woolworths",
+      "debit": 64.36734787569533,
+      "credit": null,
+      "balance": 29992.69659612762
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 348.0449733135013,
+      "balance": 30340.74156944112
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Bill Payment - Optus",
+      "debit": 485.1667122665727,
+      "credit": null,
+      "balance": 29855.57485717455
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Bill Payment - Origin",
+      "debit": 288.5961364338673,
+      "credit": null,
+      "balance": 29566.978720740684
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Transfer Out",
+      "debit": 674.7132556796183,
+      "credit": null,
+      "balance": 28892.265465061068
+    },
+    {
+      "date": "2026-02-04",
+      "description": "ATM Withdrawal - Timothy Drive ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 28692.265465061068
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Bill Payment - AGL",
+      "debit": 496.90668407587384,
+      "credit": null,
+      "balance": 28195.358780985192
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Direct Debit",
+      "debit": 936.6072205986783,
+      "credit": null,
+      "balance": 27258.751560386514
+    },
+    {
+      "date": "2026-02-04",
+      "description": "ATM Withdrawal - Brown Pass ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 27238.751560386514
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Deposit - Sue Smith",
+      "debit": null,
+      "credit": 352.0539993801289,
+      "balance": 27590.805559766643
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Online Purchase - Coles",
+      "debit": 239.50968891776827,
+      "credit": null,
+      "balance": 27351.295870848873
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Salary Credit - Allen and Sons",
+      "debit": null,
+      "credit": 3157.5123450597002,
+      "balance": 30508.808215908575
+    }
+  ]
+}

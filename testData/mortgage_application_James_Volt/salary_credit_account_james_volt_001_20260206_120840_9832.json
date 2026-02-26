@@ -1,0 +1,190 @@
+{
+  "account_holder": "James Volt",
+  "account_number": "8474042169",
+  "bsb": "633-000",
+  "bank_name": "Bendigo Bank",
+  "statement_period": {
+    "start": "2025-11-07",
+    "end": "2026-02-05"
+  },
+  "transactions": [
+    {
+      "date": "2025-11-07",
+      "description": "EFTPOS Purchase - Subway",
+      "debit": 59.99081334562494,
+      "credit": null,
+      "balance": 4419.269464584026
+    },
+    {
+      "date": "2025-11-08",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 43.21766193388281,
+      "credit": null,
+      "balance": 4376.051802650143
+    },
+    {
+      "date": "2025-11-09",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 76.78471342054985,
+      "credit": null,
+      "balance": 4299.267089229594
+    },
+    {
+      "date": "2025-11-10",
+      "description": "EFTPOS Purchase - Harvey Norman",
+      "debit": 184.87528530495058,
+      "credit": null,
+      "balance": 4114.391803924643
+    },
+    {
+      "date": "2025-11-11",
+      "description": "EFTPOS Purchase - Caltex",
+      "debit": 183.0567543665088,
+      "credit": null,
+      "balance": 3931.335049558134
+    },
+    {
+      "date": "2025-11-18",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 182.95687340485762,
+      "credit": null,
+      "balance": 3748.3781761532764
+    },
+    {
+      "date": "2025-11-21",
+      "description": "EFTPOS Purchase - BP",
+      "debit": 171.33152093503568,
+      "credit": null,
+      "balance": 3577.0466552182406
+    },
+    {
+      "date": "2025-11-21",
+      "description": "EFTPOS Purchase - Coles",
+      "debit": 85.22419720208754,
+      "credit": null,
+      "balance": 3491.822458016153
+    },
+    {
+      "date": "2025-11-28",
+      "description": "Salary Credit - Carter, Montoya and Thompson",
+      "debit": null,
+      "credit": 12500.0,
+      "balance": 15991.822458016153
+    },
+    {
+      "date": "2025-11-30",
+      "description": "EFTPOS Purchase - BP",
+      "debit": 187.5097809539104,
+      "credit": null,
+      "balance": 15804.312677062242
+    },
+    {
+      "date": "2025-12-15",
+      "description": "EFTPOS Purchase - Amazon",
+      "debit": 196.6182235349205,
+      "credit": null,
+      "balance": 15607.694453527321
+    },
+    {
+      "date": "2025-12-17",
+      "description": "EFTPOS Purchase - KFC",
+      "debit": 127.12221685768766,
+      "credit": null,
+      "balance": 15480.572236669634
+    },
+    {
+      "date": "2025-12-18",
+      "description": "EFTPOS Purchase - Optus",
+      "debit": 160.17853575007675,
+      "credit": null,
+      "balance": 15320.393700919556
+    },
+    {
+      "date": "2025-12-19",
+      "description": "EFTPOS Purchase - Origin Energy",
+      "debit": 107.3409451783564,
+      "credit": null,
+      "balance": 15213.052755741199
+    },
+    {
+      "date": "2025-12-19",
+      "description": "EFTPOS Purchase - Amazon",
+      "debit": 184.26605036977932,
+      "credit": null,
+      "balance": 15028.78670537142
+    },
+    {
+      "date": "2025-12-25",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 43.347382809982264,
+      "credit": null,
+      "balance": 14985.439322561437
+    },
+    {
+      "date": "2025-12-28",
+      "description": "Salary Credit - Gilbert, Miller and Clark",
+      "debit": null,
+      "credit": 12500.0,
+      "balance": 27485.439322561437
+    },
+    {
+      "date": "2026-01-03",
+      "description": "EFTPOS Purchase - Uber",
+      "debit": 95.31253325720915,
+      "credit": null,
+      "balance": 27390.126789304228
+    },
+    {
+      "date": "2026-01-07",
+      "description": "EFTPOS Purchase - Officeworks",
+      "debit": 61.44750255494964,
+      "credit": null,
+      "balance": 27328.679286749277
+    },
+    {
+      "date": "2026-01-10",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 114.86912796478511,
+      "credit": null,
+      "balance": 27213.81015878449
+    },
+    {
+      "date": "2026-01-11",
+      "description": "EFTPOS Purchase - Subway",
+      "debit": 115.36036579447442,
+      "credit": null,
+      "balance": 27098.449792990017
+    },
+    {
+      "date": "2026-01-16",
+      "description": "EFTPOS Purchase - Harvey Norman",
+      "debit": 88.98749375030796,
+      "credit": null,
+      "balance": 27009.46229923971
+    },
+    {
+      "date": "2026-01-24",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 67.00873239332054,
+      "credit": null,
+      "balance": 26942.453566846387
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Salary Credit - Villanueva-Duffy",
+      "debit": null,
+      "credit": 12500.0,
+      "balance": 39442.45356684639
+    },
+    {
+      "date": "2026-02-02",
+      "description": "EFTPOS Purchase - Aldi",
+      "debit": 60.108063992574806,
+      "credit": null,
+      "balance": 39382.345502853816
+    }
+  ],
+  "opening_balance": 4479.26027792965,
+  "closing_balance": 39382.345502853816,
+  "monthly_salary": 12500.0
+}

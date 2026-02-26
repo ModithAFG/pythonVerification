@@ -1,0 +1,832 @@
+{
+  "income": {
+    "structured": null,
+    "compliance": [
+      {
+        "analysis": "Ensure that the base pay is consistent across documents",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 08.12.25 - 07.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 24.11.25 - 08.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/ato_notice_assessment_john_lender_001_20260206_120837_2555.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John NOA FY22.23.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/processed/John NOA FY22.23.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 3,
+          "explanation": "Analysis of base pay consistency across all three documents reveals strong consistency with no material discrepancies. Both payslips (24.11.25-08.12.25 and 08.12.25-07.01.26) show identical stated annual salary of $85,000.00 AUD. The fortnightly gross income of $7,083.33 AUD is consistent across both payslips, which correctly calculates to the stated annual salary ($85,000 / 12 months = $7,083.33 monthly equivalent, or $85,000 / 26 fortnights = $3,269.23 per fortnight, though the payslips show monthly amounts). The YTD gross income in the second payslip ($85,000.00) aligns with the stated annual salary, confirming consistent application. The NOA for FY2022-23 shows taxable income of $85,000.00, which matches the stated annual salary in the payslips, indicating consistent income levels across the assessed period. No hourly rates or specific hours worked are documented in any of the payslips, so no discrepancies can be flagged on those metrics. The calculated base pay matches the stated annual salary across all documents with no inconsistencies identified."
+        }
+      },
+      {
+        "analysis": "Ensure that all payslips are from within the past 90 days",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 08.12.25 - 07.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 24.11.25 - 08.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 3,
+          "explanation": "Analyzed two payslips from John Lender at TechCorp Pty Ltd. The first payslip covers the period 24/11/2025 to 08/12/2025 with days_old of 60 days, which is less than 90 days and passes. The second payslip covers the period 08/12/2025 to 07/01/2026 with days_old of 30 days, which is also less than 90 days and passes. Since all payslips have days_old values less than 90 days, the overall analysis passes."
+        }
+      },
+      {
+        "analysis": "Ensure that the annualised YTD income is consistent across documents and matches the base pay",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 08.12.25 - 07.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 24.11.25 - 08.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/ato_notice_assessment_john_lender_001_20260206_120837_2555.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John NOA FY22.23.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/processed/John NOA FY22.23.pdf"
+          }
+        ],
+        "result": {
+          "passed": false,
+          "confidence": 2,
+          "explanation": "Analysis of annualised YTD income consistency across documents reveals significant discrepancies. The first payslip (08.12.25-07.01.26) shows annualised YTD income of $12,142.85 based on one month of employment. The second payslip (24.11.25-08.12.25) shows annualised YTD income of $184,166.67 based on YTD gross of $85,000. Both payslips state an annual salary of $85,000, but the YTD gross figures are inconsistent - one shows $7,083.33 (first month only) while the other shows $85,000 (full year). This inconsistency suggests either: (1) the employee IDs differ (EMP72771 vs EMP77009) indicating these may be different employment periods or records, (2) there is a data entry error in one of the payslips, or (3) the chronological ordering is unclear. The NOA for FY22-23 confirms taxable income of $85,000 for that year, which aligns with the stated annual salary but does not clarify the current employment status. Without clear documentation of employment start date and consistent YTD tracking, the annualised income cannot be reliably verified as consistent across all documents."
+        }
+      },
+      {
+        "analysis": "Ensure that the employer's ABN is still active",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 08.12.25 - 07.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 24.11.25 - 08.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/ato_notice_assessment_john_lender_001_20260206_120837_2555.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John NOA FY22.23.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/processed/John NOA FY22.23.pdf"
+          }
+        ],
+        "result": {
+          "passed": false,
+          "confidence": 1,
+          "explanation": "Unable to verify if the employer's ABN is still active. The documents show that TechCorp Pty Ltd has ABN 12 345 678 901, however the ABN lookup failed with an error message: \"Unable to fetch information for ABN 12 345 678 901: 'NoneType' object has no attribute 'find_all'\". This indicates that the ABN verification system could not retrieve information for this ABN. The ABN may be invalid, inactive, or there may be a technical issue preventing verification. Without successful ABN verification, compliance cannot be confirmed. Additional information needed: Confirmation that the ABN is valid and currently active with the Australian Business Register."
+        }
+      }
+    ]
+  },
+  "liability": {
+    "structured": {
+      "analysis": "Find and document all existing debts and financial obligations",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John Payslip 08.12.25 - 07.01.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John Payslip 24.11.25 - 08.12.25.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/ato_notice_assessment_john_lender_001_20260206_120837_2555.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John NOA FY22.23.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/processed/John NOA FY22.23.pdf"
+        }
+      ],
+      "result": {
+        "items": []
+      }
+    },
+    "compliance": []
+  },
+  "session_id": "65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f",
+  "personal": {
+    "structured": {
+      "analysis": "Find all basic personal information for each applicant",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John Payslip 08.12.25 - 07.01.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John Payslip 24.11.25 - 08.12.25.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/ato_notice_assessment_john_lender_001_20260206_120837_2555.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John NOA FY22.23.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/processed/John NOA FY22.23.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/drivers_licence_john_lender_front_20260206_120834_9746.pdf",
+          "classification": "Identification",
+          "new_file_name": "John Drivers License Front - 16.05.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/processed/John Drivers License Front - 16.05.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/drivers_licence_john_lender_back_20260206_120834_6807.pdf",
+          "classification": "Identification",
+          "new_file_name": "John Drivers License Back - 06.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/processed/John Drivers License Back - 06.02.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/medicare_john_lender_001_20260206_120834_4544.pdf",
+          "classification": "Identification",
+          "new_file_name": "John Medicare Card - 10.29.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/processed/John Medicare Card - 10.29.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 2,
+            "explanation": "The applicant information provided shows the username as 498e04e8-40a1-709b-12ae-d47f55d17b45 with first name James and last name Volt. However, the documents provided contain information for a different person named John Lender.\n\nFrom the documents, the following information was extracted for John Lender:\n\nIdentification Documents:\n- Driver License (Tasmanian): License number 66805759, issued 17/05/2021, expires 16/05/2026. Gender recorded as Female. Date of birth: 10/03/1975. Address: 13 Kyle Mews, Alanstad TAS 2984.\n- Medicare Card: ID number 549 908 314 / 5, expires October 2029. Citizenship: Australian. Date of birth: 10/03/1975.\n\nThe documents confirm John Lender's identity with high confidence (confidence level 3 for identification documents), but there is a mismatch between the applicant name (James Volt) and the person in the documents (John Lender). The email provided (david.smit@afgonline.com.au) does not appear in any of the documents.\n\nPersonal information extracted from documents:\n- First name: John (from documents, not James as provided)\n- Last name: Lender (from documents, not Volt as provided)\n- Gender: Female (from driver license)\n- Date of birth: 10/03/1975 (consistent across driver license and Medicare card)\n- Current address: 13 Kyle Mews, Alanstad TAS 2984 (from driver license)\n- Citizenship: Australian (from Medicare card)\n- Driver license number: 66805759\n- Medicare number: 549 908 314 / 5\n- Phone number: Not found in documents\n- Passport number: Not found in documents\n- Credit score: Not found in documents\n\nConfidence is set to 2 due to the significant discrepancy between the applicant name provided (James Volt) and the name on all identification documents (John Lender). This suggests either a data mismatch, identity verification issue, or the documents may not belong to the applicant in question.",
+            "id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+            "title": null,
+            "first_name": "James",
+            "middle_name": null,
+            "last_name": "Volt",
+            "date_of_birth": "1975-03-10",
+            "citizenship": "Australian",
+            "gender": "Female",
+            "email": "david.smit@afgonline.com.au",
+            "phone_number": null,
+            "current_address": "13 Kyle Mews, Alanstad TAS 2984",
+            "credit_score": null,
+            "drivers_licence_number": "66805759",
+            "passport_number": null,
+            "medicare_number": "549 908 314 / 5",
+            "provided_identification_documents": true,
+            "credit_score_source": null,
+            "full_name": "James Volt"
+          }
+        ]
+      }
+    },
+    "compliance": []
+  },
+  "employment": {
+    "structured": {
+      "analysis": "Build employment history for each applicant",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John Payslip 08.12.25 - 07.01.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John Payslip 24.11.25 - 08.12.25.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 2,
+            "explanation": "Employment data extracted from two payslips for John Lender at TechCorp Pty Ltd.\n\nApplicant Mismatch:\nThe payslips are issued to 'John Lender' (Employee ID: EMP72771 and EMP77009), but the applicant on file is 'James Volt'. This is a significant discrepancy that suggests either:\n- The wrong documents were uploaded for this applicant\n- The applicant has used a different name on employment documents\n- There is a data entry error\n\nEmployment Details Extracted:\nEmployer: TechCorp Pty Ltd\nABN: 12 345 678 901\nAddress: 456 Oak Avenue, Melbourne VIC 3000\nEmployment Basis: Full-time (inferred from regular fortnightly salary structure)\n\nIncome Analysis:\nFrom the most recent payslip (24/11/2025 - 08/12/2025):\n- Stated Annual Salary: $85,000.00 AUD\n- Fortnightly Gross: $7,083.33 AUD\n- YTD Gross: $85,000.00 AUD (indicating this is approximately the end of the financial year or employment period)\n\nStart Date:\nBased on the YTD gross of $85,000 matching the annual salary on the 24/11/2025 payslip, employment appears to have commenced around 24/11/2025 or shortly before.\n\nCurrent Status:\nMarked as current employment as there is no end date on the payslips and the most recent payslip is from January 2026.\n\nConfidence Level: 2 (Medium)\nThe employment details are clearly documented in the payslips, but the applicant name mismatch significantly reduces confidence in this being the correct applicant's employment history.",
+            "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+            "applicant_first_name": "James",
+            "employer_name": "TechCorp Pty Ltd",
+            "employer_address": "456 Oak Avenue, Melbourne VIC 3000",
+            "unit_level": null,
+            "street_number": "456",
+            "street_name": "Oak",
+            "street_type": "Avenue",
+            "suburb": "Melbourne",
+            "state": "VIC",
+            "postcode": "3000",
+            "country": "Australia",
+            "employer_abn": "12 345 678 901",
+            "annualised_ytd_income": 85000.0,
+            "annual_salary": 85000.0,
+            "start_date": "2025-11-24",
+            "end_date": null,
+            "job_title": null,
+            "employment_basis": "full_time",
+            "current": true,
+            "income": [
+              {
+                "type": "gross",
+                "amount": 7083.33,
+                "frequency": "fortnightly",
+                "hours": null,
+                "rate": null
+              }
+            ],
+            "years_at_employment": 0.2,
+            "employment_status": "PAYG"
+          }
+        ]
+      }
+    },
+    "compliance": []
+  },
+  "identification": {
+    "structured": {
+      "analysis": "Extract identification document details from Australian-issued ID cards and documents.\n    There may be duplicate documents. When you see this please include each document only once.",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/drivers_licence_john_lender_front_20260206_120834_9746.pdf",
+          "classification": "Identification",
+          "new_file_name": "John Drivers License Front - 16.05.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/processed/John Drivers License Front - 16.05.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/drivers_licence_john_lender_back_20260206_120834_6807.pdf",
+          "classification": "Identification",
+          "new_file_name": "John Drivers License Back - 06.02.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/processed/John Drivers License Back - 06.02.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/medicare_john_lender_001_20260206_120834_4544.pdf",
+          "classification": "Identification",
+          "new_file_name": "John Medicare Card - 10.29.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/processed/John Medicare Card - 10.29.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 3,
+            "explanation": "Tasmanian Driver License extracted from front and back documents. License number 66805759 is the primary identifier. All personal details including name (JOHN LENDER), date of birth (10/03/1975), gender (F), and address (13 Kyle Mews, Alanstad TAS 2984) are clearly visible on the front. Issue date (17/05/2021) and expiry date (16/05/2026) are shown on the front. Card number 3135 8589 0847 4993 appears on both documents. Issuing authority is Tasmania Government, issuing state is TAS. Document is currently valid and expires on 16/05/2026.",
+            "applicant_id": null,
+            "id_type": "Driver License",
+            "id_number": "66805759",
+            "expiry_date": "2026-05-16",
+            "date_of_issue": "2021-05-17",
+            "name_on_document": "JOHN LENDER",
+            "date_of_birth": "1975-03-10",
+            "gender": "F",
+            "citizenship": null,
+            "issuing_authority": "Tasmania",
+            "issuing_state": "TAS",
+            "card_number": "3135 8589 0847 4993",
+            "address": "13 Kyle Mews, Alanstad TAS 2984",
+            "days_until_expiry": 98,
+            "is_valid": "YES: This document expires in 98 days and IS valid."
+          },
+          {
+            "confidence": 3,
+            "explanation": "Australian Medicare Green Card. ID number is 549 908 314 / 5 in standard Medicare format. Name shown as John Lender. Date of birth 10/03/1975 matches the Driver License. Expiry date shown as 10/29 (October 2029). Citizenship is Australian as indicated by the Medicare card issued by the Department of Human Services (Commonwealth of Australia). Document is currently valid and expires in October 2029.",
+            "applicant_id": null,
+            "id_type": "Medicare Card",
+            "id_number": "549 908 314 / 5",
+            "expiry_date": "2029-10",
+            "date_of_issue": null,
+            "name_on_document": "John Lender",
+            "date_of_birth": "1975-03-10",
+            "gender": null,
+            "citizenship": "Australian",
+            "issuing_authority": "Department of Human Services (Medicare)",
+            "issuing_state": null,
+            "card_number": null,
+            "address": null,
+            "days_until_expiry": 1332,
+            "is_valid": "YES: This document expires in 1332 days and IS valid."
+          }
+        ]
+      }
+    },
+    "compliance": [
+      {
+        "analysis": "Ensure that all ID documents are valid and up to date, and that and DoB's are consistent",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/drivers_licence_john_lender_front_20260206_120834_9746.pdf",
+            "classification": "Identification",
+            "new_file_name": "John Drivers License Front - 16.05.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/processed/John Drivers License Front - 16.05.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/drivers_licence_john_lender_back_20260206_120834_6807.pdf",
+            "classification": "Identification",
+            "new_file_name": "John Drivers License Back - 06.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/processed/John Drivers License Back - 06.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/medicare_john_lender_001_20260206_120834_4544.pdf",
+            "classification": "Identification",
+            "new_file_name": "John Medicare Card - 10.29.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/processed/John Medicare Card - 10.29.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 3,
+          "explanation": "All ID documents have been verified for validity and consistency. Analysis results: 1) Driver License (Front) - Valid, expires 2026-05-16 (98 days remaining). 2) Driver License (Back) - Confirms same license number 66805759 and card number 3135 8589 0847 4993. 3) Medicare Card - Valid, expires 2029-10 (1332 days remaining). Date of Birth consistency check: All documents consistently show DOB as 1975-03-10 (10/03/1975). Name consistency: Driver License shows JOHN LENDER and Medicare Card shows John Lender - consistent. All documents are currently valid and up to date with no discrepancies found."
+        }
+      },
+      {
+        "analysis": "Ensure that the clients name on the ID matches the name of the payslips, income statements, tax returns and notice of assessments.",
+        "documents": [
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/drivers_licence_john_lender_front_20260206_120834_9746.pdf",
+            "classification": "Identification",
+            "new_file_name": "John Drivers License Front - 16.05.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/processed/John Drivers License Front - 16.05.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/drivers_licence_john_lender_back_20260206_120834_6807.pdf",
+            "classification": "Identification",
+            "new_file_name": "John Drivers License Back - 06.02.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/processed/John Drivers License Back - 06.02.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/medicare_john_lender_001_20260206_120834_4544.pdf",
+            "classification": "Identification",
+            "new_file_name": "John Medicare Card - 10.29.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/processed/John Medicare Card - 10.29.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 08.12.25 - 07.01.26.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John Payslip 24.11.25 - 08.12.25.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+          },
+          {
+            "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/ato_notice_assessment_john_lender_001_20260206_120837_2555.pdf",
+            "classification": "Employment Income",
+            "new_file_name": "John NOA FY22.23.pdf",
+            "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/processed/John NOA FY22.23.pdf"
+          }
+        ],
+        "result": {
+          "passed": true,
+          "confidence": 3,
+          "explanation": "Name verification across all documents has been completed. The applicant's name appears consistently across all provided documents: John Lender appears on the Tasmanian Driver License (front), Medicare Card, both payslips (24/11/25-08/12/25 and 08/12/25-07/01/26), and the Notice of Assessment for FY 2022-23. All identification documents and income-related documents show the same name with no discrepancies. The compliance check for name consistency across ID, payslips, income statements, and tax returns has passed."
+        }
+      }
+    ]
+  },
+  "residential": {
+    "structured": {
+      "analysis": "Build residential history for each applicant",
+      "documents": [
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/drivers_licence_john_lender_front_20260206_120834_9746.pdf",
+          "classification": "Identification",
+          "new_file_name": "John Drivers License Front - 16.05.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/processed/John Drivers License Front - 16.05.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John Payslip 08.12.25 - 07.01.26.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+        },
+        {
+          "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+          "classification": "Employment Income",
+          "new_file_name": "John Payslip 24.11.25 - 08.12.25.pdf",
+          "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+        }
+      ],
+      "result": {
+        "items": [
+          {
+            "confidence": 2,
+            "explanation": "Address extracted from the Tasmanian Driver License for John Lender. The driver's license shows the address as 13 Kyle Mews, Alanstad TAS 2984. However, there is a discrepancy: the applicant name provided is 'James Volt' but the driver's license is issued to 'John Lender'. This creates uncertainty about whether this address belongs to the applicant. The confidence is reduced to 2 due to this name mismatch. No start date, end date, or housing status information is available in the provided documents. The address is marked as current based on it being the address on the valid driver's license.",
+            "applicant_id": "498e04e8-40a1-709b-12ae-d47f55d17b45",
+            "applicant_first_name": "James",
+            "start_date": null,
+            "end_date": null,
+            "address": "13 Kyle Mews, Alanstad TAS 2984",
+            "unit_level": null,
+            "street_number": "13",
+            "street_name": "Kyle",
+            "street_type": "Mews",
+            "suburb": "Alanstad",
+            "state": "TAS",
+            "postcode": "2984",
+            "country": "Australia",
+            "housing_status": null,
+            "current": true,
+            "years_at_address": null
+          }
+        ]
+      }
+    },
+    "compliance": []
+  },
+  "files": [
+    {
+      "file_id": "49fe533d-c350-4a44-b1d4-d5ae0d0e9592",
+      "store_path": "s3://talos-uat-temporary/applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/fb94e992-c5b0-4dcb-abd4-f12aaab3f8ab/hello.py",
+      "classification": "Unsupported File Type",
+      "processed_key": "applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/fb94e992-c5b0-4dcb-abd4-f12aaab3f8ab/processed/hello.py"
+    },
+    {
+      "file_id": "32084fd8-296a-4e0a-b6a1-f028dd33c242:498e04e8-40a1-709b-12ae-d47f55d17b45_certificate",
+      "store_path": "s3://talos-uat-temporary/applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/8f09951b-1a55-4d99-96d3-b5cd14190374/James Volt (498e04) Signed consent.certificate.pdf",
+      "classification": "E-Signed",
+      "processed_key": "applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/8f09951b-1a55-4d99-96d3-b5cd14190374/James Volt (498e04) Signed consent.certificate.pdf"
+    },
+    {
+      "file_id": "e9ea60ae-d082-469d-ad17-de86b45d4739",
+      "store_path": "s3://talos-uat-temporary/applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/22882d57-fabc-4ec3-8320-ba9592c0523f/testfile.html",
+      "classification": "Unsupported File Type",
+      "processed_key": "applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/22882d57-fabc-4ec3-8320-ba9592c0523f/processed/testfile.html"
+    },
+    {
+      "file_id": "fa5e7da1-df55-414c-9a93-3c8c50ff82db",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/904bd074-301b-447f-bf73-b6608a1331dc/testfile3.html",
+      "classification": "Unsupported File Type",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/904bd074-301b-447f-bf73-b6608a1331dc/processed/testfile3.html"
+    },
+    {
+      "file_id": "c395feb9-598d-412d-8cff-ec7adc78be6b",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/payslip_john_lender_002_20260206_120835_8711.pdf",
+      "classification": "Employment Income",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/9a82eca3-6215-45f2-a23b-8da06db546d5/processed/John Payslip 08.12.25 - 07.01.26.pdf"
+    },
+    {
+      "file_id": "23caa883-bf3a-4c59-9353-b44972978004",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/drivers_licence_john_lender_front_20260206_120834_9746.pdf",
+      "classification": "Identification",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/753bd63a-29c3-4fa5-83b9-f761acff4575/processed/John Drivers License Front - 16.05.26.pdf"
+    },
+    {
+      "file_id": "12640459-0f60-4281-b595-8c05f1d9c0ff",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/payslip_john_lender_001_20260206_120835_1730.pdf",
+      "classification": "Employment Income",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/1071ff4a-e148-42db-86f7-832575e7a5ad/processed/John Payslip 24.11.25 - 08.12.25.pdf"
+    },
+    {
+      "file_id": "012a19c6-2636-46f6-97e3-ec44c6b5ccd6",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/drivers_licence_john_lender_back_20260206_120834_6807.pdf",
+      "classification": "Identification",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/0dc0ae87-6e3e-4f10-ba20-1db05d513278/processed/John Drivers License Back - 06.02.26.pdf"
+    },
+    {
+      "file_id": "d27a3aa1-59d6-4540-b4aa-6ba420966e37",
+      "store_path": "s3://talos-uat-temporary/applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/b349ca87-e1b6-4fa4-8cec-da29a1936ddb/poc.js",
+      "classification": "Unsupported File Type",
+      "processed_key": "applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/b349ca87-e1b6-4fa4-8cec-da29a1936ddb/processed/poc.js"
+    },
+    {
+      "file_id": "c9056d71-9830-48ec-ac70-e5f00cccf07d",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/ato_notice_assessment_john_lender_001_20260206_120837_2555.pdf",
+      "classification": "Employment Income",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/d02d397c-a41e-43ac-9570-bb5c12ff4bb0/processed/John NOA FY22.23.pdf"
+    },
+    {
+      "file_id": "5c745cca-c9ac-4e4b-9dae-dbc5c158b7e4",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c3bbdf89-0e80-4a89-ae6b-7d053374c2ae/aa.svg",
+      "classification": "Unsupported File Type",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/c3bbdf89-0e80-4a89-ae6b-7d053374c2ae/processed/aa.svg"
+    },
+    {
+      "file_id": "0dfa4a0e-f0d9-48bb-afb6-4392e8cc07f4",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/ce85cf19-d42f-4c03-b473-ad860314d86e/testfile3.html",
+      "classification": "Unsupported File Type",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/ce85cf19-d42f-4c03-b473-ad860314d86e/processed/testfile3.html"
+    },
+    {
+      "file_id": "120476c4-665e-4397-b1a0-5920343d9040",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/2a8efb1a-f23f-4f90-8f2e-8beb3bdcf698/redirect.html",
+      "classification": "Unsupported File Type",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/2a8efb1a-f23f-4f90-8f2e-8beb3bdcf698/processed/redirect.html"
+    },
+    {
+      "file_id": "41e7e06d-e568-4a77-8ee6-7327c402b9c8",
+      "store_path": "s3://talos-uat-temporary/applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/medicare_john_lender_001_20260206_120834_4544.pdf",
+      "classification": "Identification",
+      "processed_key": "applications/ap-southeast-2:a3a301f5-0669-ca0a-2c76-4a2f7b1c1d4b/bcf9e2a8-43ba-43e0-a35c-fa78017f5149/processed/John Medicare Card - 10.29.pdf"
+    },
+    {
+      "file_id": "32084fd8-296a-4e0a-b6a1-f028dd33c242:498e04e8-40a1-709b-12ae-d47f55d17b45_signed",
+      "store_path": "s3://talos-uat-temporary/applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/8f09951b-1a55-4d99-96d3-b5cd14190374/James Volt (498e04) Signed consent.pdf",
+      "classification": "E-Signed",
+      "processed_key": "applications/65c17cbd-aa8d-4ffc-a1dd-68ffee2c1d6f/8f09951b-1a55-4d99-96d3-b5cd14190374/James Volt (498e04) Signed consent.pdf"
+    }
+  ],
+  "self_employment": {
+    "structured": {
+      "analysis": "Find and document all self employed income. If the applicant does not have self employed income (i.e. only has PAYG) do not fill this. It should not be filled with payg income",
+      "documents": [],
+      "result": null
+    },
+    "compliance": []
+  },
+  "asset": {
+    "structured": {
+      "analysis": "Find and document all assets owned by the applicants",
+      "documents": [],
+      "result": null
+    },
+    "compliance": []
+  },
+  "transaction": {
+    "structured": {
+      "analysis": "Find and calculate all regular living expenses",
+      "documents": [],
+      "result": {
+        "child_maintenance": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Childcare & Maintenance"
+        },
+        "daycare": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Childcare & Maintenance"
+        },
+        "nannies_and_babysitters": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Childcare & Maintenance"
+        },
+        "clothing_and_footwear": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Clothing & Personal Care"
+        },
+        "cosmetics": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Clothing & Personal Care"
+        },
+        "personal_care": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Clothing & Personal Care"
+        },
+        "internet": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Communications"
+        },
+        "media_streaming": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Communications"
+        },
+        "telephone": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Communications"
+        },
+        "hecs_help": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Education"
+        },
+        "higher_education": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Education"
+        },
+        "private_schooling_and_tuition": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Education"
+        },
+        "public_primary_secondary_education": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Education"
+        },
+        "groceries": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Groceries"
+        },
+        "body_corp": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Housing Costs"
+        },
+        "council_rates": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Housing Costs"
+        },
+        "land_tax": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Housing Costs"
+        },
+        "repairs_and_maintenance": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Housing Costs"
+        },
+        "utilities": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Housing Costs"
+        },
+        "home_and_contents": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "life_insurance": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "private_health": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "sickness_and_accident": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "vehicle_insurance": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Insurance"
+        },
+        "doctor_dentist": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Medical"
+        },
+        "optical_and_pharmaceutical": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Medical"
+        },
+        "gambling": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Other"
+        },
+        "other": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Other"
+        },
+        "pet_care": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Other"
+        },
+        "alcohol_and_tobacco": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Recreation"
+        },
+        "dining_out": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Recreation"
+        },
+        "holidays": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Recreation"
+        },
+        "memberships": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Recreation"
+        },
+        "board": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Rent"
+        },
+        "rent": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Rent"
+        },
+        "motor_vehicle": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Transport"
+        },
+        "parking_and_tolls": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Transport"
+        },
+        "public_transport": {
+          "average_monthly_amount": 0,
+          "transactions": [],
+          "transaction_count": 0,
+          "group": "Transport"
+        }
+      }
+    },
+    "compliance": [
+      {
+        "analysis": "Ensure all bank account transactions cover at least 90 days",
+        "documents": [],
+        "result": null
+      },
+      {
+        "analysis": "Ensure that the all transaction files belong to the client.",
+        "documents": [],
+        "result": null
+      },
+      {
+        "analysis": "Cross reference all payments according to the payslips with the bank transactions and ensure they match.",
+        "documents": [],
+        "result": null
+      },
+      {
+        "analysis": "Ensure there is not excessive gambling or overdraft activity",
+        "documents": [],
+        "result": null
+      }
+    ]
+  },
+  "username": "498e04e8-40a1-709b-12ae-d47f55d17b45"
+}

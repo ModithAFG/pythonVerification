@@ -1,0 +1,16 @@
+{
+  "employee_name": "Jim Johnson",
+  "employee_tfn": "469 287 403",
+  "employer_name": "Macquarie Group Limited",
+  "employer_abn": "36 934 440 013",
+  "period_start": "2024-07-01T00:00:00",
+  "period_end": "2025-06-30T00:00:00",
+  "gross_income": 120000,
+  "tax_withheld": 31867.0,
+  "super_contribution": 13200.0,
+  "lump_sum_a": 13035.131962957803,
+  "lump_sum_b": 1955.2697944436704,
+  "total_tax_withheld": 33822.26979444367,
+  "income_code": "01",
+  "employment_type": "FULL TIME"
+}

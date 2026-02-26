@@ -1,0 +1,58 @@
+{
+  "account_holder": "Jim Johnson",
+  "loan_account_number": "4176681846",
+  "bank_name": "Commonwealth Bank",
+  "loan_amount": 593602.9671043725,
+  "interest_rate": 4.313171109261606,
+  "term_years": 25,
+  "monthly_payment": 3236.8065590700767,
+  "statement_period": {
+    "start": "2025-08-09",
+    "end": "2026-02-05"
+  },
+  "payments": [
+    {
+      "date": "2025-08-01",
+      "payment_amount": 3236.8065590700767,
+      "principal_amount": 1236.9236843677047,
+      "interest_amount": 1999.882874702372,
+      "remaining_balance": 592366.0434200048
+    },
+    {
+      "date": "2025-09-01",
+      "payment_amount": 3236.8065590700767,
+      "principal_amount": 1471.5760978589967,
+      "interest_amount": 1765.23046121108,
+      "remaining_balance": 590894.4673221458
+    },
+    {
+      "date": "2025-10-01",
+      "payment_amount": 3236.8065590700767,
+      "principal_amount": 1364.9050067330977,
+      "interest_amount": 1871.901552336979,
+      "remaining_balance": 589529.5623154127
+    },
+    {
+      "date": "2025-11-01",
+      "payment_amount": 3236.8065590700767,
+      "principal_amount": 1552.0002253560208,
+      "interest_amount": 1684.8063337140559,
+      "remaining_balance": 587977.5620900567
+    },
+    {
+      "date": "2025-12-01",
+      "payment_amount": 3236.8065590700767,
+      "principal_amount": 1354.9666424199636,
+      "interest_amount": 1881.839916650113,
+      "remaining_balance": 586622.5954476368
+    },
+    {
+      "date": "2026-01-01",
+      "payment_amount": 3236.8065590700767,
+      "principal_amount": 856.9119891391342,
+      "interest_amount": 2379.8945699309425,
+      "remaining_balance": 585765.6834584976
+    }
+  ],
+  "current_balance": 585765.6834584976
+}

@@ -1,0 +1,20 @@
+{
+  "taxpayer_name": "James Volt",
+  "tfn": "461 188 867",
+  "tax_year": 2025,
+  "business_name": "James Volt Transport Services",
+  "abn": "56 052 587 936",
+  "business_income": 177089.9479374473,
+  "business_expenses": 59609.8576877166,
+  "net_business_income": 117480.09024973068,
+  "other_income": 0,
+  "total_income": 117480.09024973068,
+  "tax_payable": 28648.029331162474,
+  "medicare_levy": 2349.6018049946138,
+  "total_tax": 30997.631136157088,
+  "credits": 1322.0965962483247,
+  "refund": 0,
+  "owing": 29675.534539908764,
+  "lodgement_date": "2026-02-06T12:08:39.760597",
+  "return_type": "Individual with business"
+}

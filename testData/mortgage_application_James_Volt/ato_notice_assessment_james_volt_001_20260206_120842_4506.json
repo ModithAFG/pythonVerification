@@ -1,0 +1,17 @@
+{
+  "taxpayer_name": "James Volt",
+  "tfn": "116 993 241",
+  "tax_year": "2022-23",
+  "assessment_date": "2026-02-03T12:08:42.042435",
+  "lodgement_date": "2025-12-22T12:08:42.042435",
+  "taxable_income": 150000,
+  "income_tax": 40567.0,
+  "medicare_levy": 3000.0,
+  "total_tax": 43567.0,
+  "credits": 0,
+  "refund": 0,
+  "owing": 43567.0,
+  "notice_number": "ATO1210909867",
+  "amended": false,
+  "financial_year": "2022-23"
+}

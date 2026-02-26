@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Verification Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px 40px;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+        }
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .stat-label {
+            color: #6c757d;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .stat-passed { color: #28a745; }
+        .stat-failed { color: #dc3545; }
+        .stat-warnings { color: #ffc107; }
+        .stat-rate { color: #17a2b8; }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section-title {
+            font-size: 1.8em;
+            font-weight: 600;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            color: #2d3748;
+        }
+        .verification-item {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            margin-bottom: 10px;
+            border-radius: 6px;
+            border-left: 4px solid #ccc;
+            transition: all 0.3s ease;
+        }
+        .verification-item:hover {
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+            transform: translateX(5px);
+        }
+        .verification-item.passed {
+            border-left-color: #28a745;
+            background: #d4edda;
+        }
+        .verification-item.failed {
+            border-left-color: #dc3545;
+            background: #f8d7da;
+        }
+        .field-name {
+            font-weight: 600;
+            font-size: 1.1em;
+            margin-bottom: 5px;
+        }
+        .field-value {
+            color: #495057;
+            font-family: 'Courier New', monospace;
+            background: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            display: inline-block;
+            margin: 8px 0;
+        }
+        .field-meta {
+            color: #6c757d;
+            font-size: 0.9em;
+            margin-top: 8px;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+        .badge-success {
+            background: #28a745;
+            color: white;
+        }
+        .badge-danger {
+            background: #dc3545;
+            color: white;
+        }
+        .meta-info {
+            background: #e9ecef;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .meta-info p {
+            margin: 8px 0;
+            color: #495057;
+        }
+        .meta-info strong {
+            color: #2d3748;
+        }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+        .progress-bar {
+            height: 30px;
+            background: #e9ecef;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #28a745 0%, #20c997 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            transition: width 1s ease;
+        }
+        .empty-state {
+            text-align: center;
+            padding: 40px;
+            color: #6c757d;
+            font-style: italic;
+        }
+        .document-list {
+            margin-top: 12px;
+            padding-left: 0;
+        }
+        .document-item {
+            background: white;
+            padding: 10px 15px;
+            margin: 6px 0;
+            border-radius: 4px;
+            border-left: 3px solid #667eea;
+            font-size: 0.9em;
+        }
+        .document-name {
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 4px;
+        }
+        .document-paths {
+            color: #6c757d;
+            font-family: 'Courier New', monospace;
+            font-size: 0.85em;
+            margin-left: 15px;
+        }
+        .path-item {
+            padding: 2px 0;
+        }
+        .path-badge {
+            background: #e9ecef;
+            padding: 2px 8px;
+            border-radius: 4px;
+            font-size: 0.8em;
+            color: #495057;
+            margin-left: 8px;
+        }
+        .group-section {
+            margin-bottom: 20px;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .group-header {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            cursor: pointer;
+            user-select: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s;
+        }
+        .group-header:hover {
+            background: #e9ecef;
+        }
+        .group-title {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #2d3748;
+        }
+        .group-toggle {
+            font-size: 1.5em;
+            color: #6c757d;
+            transition: transform 0.3s;
+        }
+        .group-toggle.open {
+            transform: rotate(180deg);
+        }
+        .group-content {
+            padding: 20px;
+            display: none;
+        }
+        .group-content.open {
+            display: block;
+        }
+        .field-item {
+            padding: 12px 0;
+            border-bottom: 1px solid #f1f3f5;
+        }
+        .field-item:last-child {
+            border-bottom: none;
+        }
+        .field-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .field-label {
+            font-weight: 600;
+            color: #2d3748;
+        }
+        .show-more-btn {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 6px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 0.85em;
+            margin: 8px 0;
+            transition: background 0.2s;
+        }
+        .show-more-btn:hover {
+            background: #5568d3;
+        }
+        .extra-docs {
+            display: none;
+        }
+        .extra-docs.show {
+            display: block;
+        }
+    </style>
+    <script>
+        function toggleGroup(id) {
+            const content = document.getElementById('group-' + id);
+            const toggle = document.getElementById('toggle-' + id);
+            content.classList.toggle('open');
+            toggle.classList.toggle('open');
+        }
+        
+        function toggleDocs(id) {
+            const extraDocs = document.getElementById('extra-docs-' + id);
+            const btn = document.getElementById('btn-' + id);
+            extraDocs.classList.toggle('show');
+            if (extraDocs.classList.contains('show')) {
+                btn.textContent = 'Show Less';
+            } else {
+                btn.textContent = 'Show ' + btn.getAttribute('data-count') + ' More Documents';
+            }
+        }
+        
+        // Expand all groups on load
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.group-content').forEach(function(el) {
+                el.classList.add('open');
+            });
+            document.querySelectorAll('.group-toggle').forEach(function(el) {
+                el.classList.add('open');
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Data Verification Report</h1>
+            <p>February 23, 2026 at 01:38 PM</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value stat-passed">✓ 25</div>
+                <div class="stat-label">Passed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value stat-failed">✗ 1</div>
+                <div class="stat-label">Failed</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value stat-warnings">⚠ 0</div>
+                <div class="stat-label">Warnings</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value stat-rate">96.2%</div>
+                <div class="stat-label">Success Rate</div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="meta-info">
+                <p><strong>📁 Aggregated File:</strong> toolResults\test4.json</p>
+                <p><strong>📂 Source Directory:</strong> testData\jameVolt2</p>
+                <p><strong>📄 Source Files Loaded:</strong> 12</p>
+                <p><strong>🔍 Total Checks:</strong> 26</p>
+            </div>
+            
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 96.15384615384616%">96.2%</div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">📋 Verification Results by Entity</h2>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(1)">
+                        <div class="group-title">Personal: James Volt</div>
+                        <div>
+                            <span style="color: #28a745; margin-right: 15px;">✓ 5</span>
+                            <span style="color: #dc3545; margin-right: 15px;">✗ 1</span>
+                            <span class="group-toggle open" id="toggle-1">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-1">
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ First Name:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">James</div>
+                            <div class="field-meta">Found in 12 source document(s) (56 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 ato_notice_assessment_james_volt_001_20260205_131044_2109</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ taxpayer_name</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_001_20260205_131042_5348</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_name, transactions (+26 more)</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_003_20260205_131044_9088</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_name, transactions (+11 more)</div>
+                                </div>
+
+                                <div id="extra-docs-1_First_Name" class="extra-docs">
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ first_name, full_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ first_name, full_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 home_loan_statement_james_volt_001_20260205_131042_7353</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_holder</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 medicare_james_volt_001_20260205_125150_4285</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ first_name, full_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_001_20260205_131039_1619</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ employee_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_002_20260205_131040_9204</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ employee_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 phone_transcript_james_volt_001_20260205_125154_9393</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ agent_name, customer_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 salary_credit_account_james_volt_001_20260205_125151_6148</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_holder</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 tax_return_james_volt_001_20260205_131040_7407</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ taxpayer_name, business_name</div>
+                                    </div>
+
+                                </div>
+
+                                <button class="show-more-btn" id="btn-1_First_Name" data-count="9" onclick="toggleDocs('1_First_Name')">
+                                    Show 9 More Documents
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Last Name:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">Volt</div>
+                            <div class="field-meta">Found in 12 source document(s) (54 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 ato_notice_assessment_james_volt_001_20260205_131044_2109</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ taxpayer_name</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_001_20260205_131042_5348</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_name, transactions (+26 more)</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_003_20260205_131044_9088</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_name, transactions (+10 more)</div>
+                                </div>
+
+                                <div id="extra-docs-1_Last_Name" class="extra-docs">
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ last_name, full_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ last_name, full_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 home_loan_statement_james_volt_001_20260205_131042_7353</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_holder</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 medicare_james_volt_001_20260205_125150_4285</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ last_name, full_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_001_20260205_131039_1619</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ employee_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_002_20260205_131040_9204</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ employee_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 phone_transcript_james_volt_001_20260205_125154_9393</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ customer_name</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 salary_credit_account_james_volt_001_20260205_125151_6148</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_holder</div>
+                                    </div>
+
+                                    <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                        <div class="document-name" style="margin-bottom: 2px;">📄 tax_return_james_volt_001_20260205_131040_7407</div>
+                                        <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ taxpayer_name, business_name</div>
+                                    </div>
+
+                                </div>
+
+                                <button class="show-more-btn" id="btn-1_Last_Name" data-count="9" onclick="toggleDocs('1_Last_Name')">
+                                    Show 9 More Documents
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Date of Birth:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">1978-11-22</div>
+                            <div class="field-meta">Found in 3 source document(s) (3 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ date_of_birth</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ date_of_birth</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 medicare_james_volt_001_20260205_125150_4285</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ dob</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Driver License (SA):</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">57744203</div>
+                            <div class="field-meta">Found in 2 source document(s) (2 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_back_20260205_131038_5611</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ license_number</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 drivers_licence_james_volt_front_20260205_131038_5115</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ license_number</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Medicare Number:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">770 564 712 / 9</div>
+                            <div class="field-meta">Found in 1 source document(s) (2 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 medicare_james_volt_001_20260205_125150_4285</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ medicare_number, card_number</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label" style="color: #dc3545;">✗ Email:</span>
+                                <span class="badge badge-danger">NOT FOUND</span>
+                            </div>
+                            <div class="field-value">david.smit@afgonline.com.au</div>
+                            <div class="field-meta">This value was not found in any source documents</div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(2)">
+                        <div class="group-title">Employment: TechCorp Pty Ltd</div>
+                        <div>
+                            <span style="color: #28a745; margin-right: 15px;">✓ 3</span>
+                            <span style="color: #dc3545; margin-right: 15px;">✗ 0</span>
+                            <span class="group-toggle open" id="toggle-2">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-2">
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Employer Name:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">TechCorp Pty Ltd</div>
+                            <div class="field-meta">Found in 2 source document(s) (4 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_001_20260205_131039_1619</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ company_name, employer_name</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_002_20260205_131040_9204</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ company_name, employer_name</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Employer ABN:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">12 345 678 901</div>
+                            <div class="field-meta">Found in 2 source document(s) (4 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_001_20260205_131039_1619</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ company_abn, employer_abn</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_002_20260205_131040_9204</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ company_abn, employer_abn</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Annual Salary:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">150000.0</div>
+                            <div class="field-meta">Found in 3 source document(s) (4 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 ato_notice_assessment_james_volt_001_20260205_131044_2109</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ taxable_income</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_001_20260205_131039_1619</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ annual_salary, ytd_gross</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 payslip_james_volt_002_20260205_131040_9204</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ annual_salary</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(3)">
+                        <div class="group-title">Asset: CBA Complete Access Transaction Account</div>
+                        <div>
+                            <span style="color: #28a745; margin-right: 15px;">✓ 4</span>
+                            <span style="color: #dc3545; margin-right: 15px;">✗ 0</span>
+                            <span class="group-toggle open" id="toggle-3">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-3">
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Account Number:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">1490571423</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_001_20260205_131042_5348</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_number</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ BSB:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">062-000</div>
+                            <div class="field-meta">Found in 2 source document(s) (5 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_001_20260205_131042_5348</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bsb, transactions.[11].debit (+1 more)</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_003_20260205_131044_9088</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ transactions.[10].debit, transactions.[19].debit</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Balance:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">18479.64</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_001_20260205_131042_5348</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ closing_balance</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Financial Institution:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">Commonwealth Bank</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_001_20260205_131042_5348</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bank_name</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(4)">
+                        <div class="group-title">Asset: ANZ Savings Account</div>
+                        <div>
+                            <span style="color: #28a745; margin-right: 15px;">✓ 4</span>
+                            <span style="color: #dc3545; margin-right: 15px;">✗ 0</span>
+                            <span class="group-toggle open" id="toggle-4">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-4">
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Account Number:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">0814188963</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_003_20260205_131044_9088</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_number</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ BSB:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">013-000</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_003_20260205_131044_9088</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bsb</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Balance:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">21771.79</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_003_20260205_131044_9088</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ closing_balance</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Financial Institution:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">ANZ Bank</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_003_20260205_131044_9088</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bank_name</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(5)">
+                        <div class="group-title">Asset: Westpac Salary Credit Account</div>
+                        <div>
+                            <span style="color: #28a745; margin-right: 15px;">✓ 9</span>
+                            <span style="color: #dc3545; margin-right: 15px;">✗ 0</span>
+                            <span class="group-toggle open" id="toggle-5">▼</span>
+                        </div>
+                    </div>
+                    <div class="group-content open" id="group-5">
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Account Number:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">0863665821</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 salary_credit_account_james_volt_001_20260205_125151_6148</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ account_number</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ BSB:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">032-000</div>
+                            <div class="field-meta">Found in 3 source document(s) (5 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_001_20260205_131042_5348</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ transactions.[11].debit, transactions.[63].debit</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 bank_statement_james_volt_003_20260205_131044_9088</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ transactions.[10].debit, transactions.[19].debit</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 salary_credit_account_james_volt_001_20260205_125151_6148</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bsb</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Balance:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">36405.8</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 salary_credit_account_james_volt_001_20260205_125151_6148</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ closing_balance</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Financial Institution:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">Westpac Bank</div>
+                            <div class="field-meta">Found in 2 source document(s) (2 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 home_loan_statement_james_volt_001_20260205_131042_7353</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bank_name</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 salary_credit_account_james_volt_001_20260205_125151_6148</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bank_name</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Creditor:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">Westpac Bank</div>
+                            <div class="field-meta">Found in 2 source document(s) (2 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 home_loan_statement_james_volt_001_20260205_131042_7353</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bank_name</div>
+                                </div>
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 salary_credit_account_james_volt_001_20260205_125151_6148</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ bank_name</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Account Number:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">2924805213</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 home_loan_statement_james_volt_001_20260205_131042_7353</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ loan_account_number</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Current Balance:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">565730.85</div>
+                            <div class="field-meta">Found in 1 source document(s) (2 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 home_loan_statement_james_volt_001_20260205_131042_7353</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ payments.[5].remaining_balance, current_balance</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Payment Amount:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">3004.2</div>
+                            <div class="field-meta">Found in 1 source document(s) (7 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 home_loan_statement_james_volt_001_20260205_131042_7353</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ monthly_payment, payments.[0].payment_amount (+5 more)</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="field-item">
+                            <div class="field-header">
+                                <span class="field-label">✓ Interest Rate:</span>
+                                <span class="badge badge-success">VERIFIED</span>
+                            </div>
+                            <div class="field-value">3.94</div>
+                            <div class="field-meta">Found in 1 source document(s) (1 occurrences)</div>
+
+                            <div class="document-list">
+
+                                <div class="document-item" style="padding: 6px 12px; margin: 4px 0;">
+                                    <div class="document-name" style="margin-bottom: 2px;">📄 home_loan_statement_james_volt_001_20260205_131042_7353</div>
+                                    <div class="document-paths" style="margin-left: 20px; font-size: 0.85em;">→ interest_rate</div>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+        
+        <div class="footer">
+            Generated by Data Verification System | 2026-02-23 13:38:04
+        </div>
+    </div>
+</body>
+</html>

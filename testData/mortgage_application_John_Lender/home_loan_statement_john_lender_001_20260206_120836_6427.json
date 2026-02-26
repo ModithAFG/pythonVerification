@@ -1,0 +1,58 @@
+{
+  "account_holder": "John Lender",
+  "loan_account_number": "2227705084",
+  "bank_name": "Bendigo Bank",
+  "loan_amount": 642711.4798802851,
+  "interest_rate": 5.38610288929655,
+  "term_years": 30,
+  "monthly_payment": 3603.449403380428,
+  "statement_period": {
+    "start": "2025-08-09",
+    "end": "2026-02-05"
+  },
+  "payments": [
+    {
+      "date": "2025-08-01",
+      "payment_amount": 3603.449403380428,
+      "principal_amount": 1380.5618205069436,
+      "interest_amount": 2222.8875828734845,
+      "remaining_balance": 641330.9180597782
+    },
+    {
+      "date": "2025-09-01",
+      "payment_amount": 3603.449403380428,
+      "principal_amount": 1638.696409629021,
+      "interest_amount": 1964.752993751407,
+      "remaining_balance": 639692.2216501491
+    },
+    {
+      "date": "2025-10-01",
+      "payment_amount": 3603.449403380428,
+      "principal_amount": 1202.4515672846705,
+      "interest_amount": 2400.9978360957575,
+      "remaining_balance": 638489.7700828644
+    },
+    {
+      "date": "2025-11-01",
+      "payment_amount": 3603.449403380428,
+      "principal_amount": 1251.1138319907632,
+      "interest_amount": 2352.335571389665,
+      "remaining_balance": 637238.6562508737
+    },
+    {
+      "date": "2025-12-01",
+      "payment_amount": 3603.449403380428,
+      "principal_amount": 1235.8300060099677,
+      "interest_amount": 2367.6193973704603,
+      "remaining_balance": 636002.8262448637
+    },
+    {
+      "date": "2026-01-01",
+      "payment_amount": 3603.449403380428,
+      "principal_amount": 1548.6299032235097,
+      "interest_amount": 2054.8195001569184,
+      "remaining_balance": 634454.1963416402
+    }
+  ],
+  "current_balance": 634454.1963416402
+}

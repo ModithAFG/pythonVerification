@@ -1,0 +1,28 @@
+{
+  "company_name": "TechCorp Pty Ltd",
+  "company_abn": "12 345 678 901",
+  "company_address": "456 Oak Avenue, Melbourne VIC 3000",
+  "employee_name": "John Lender",
+  "employee_id": "EMP72771",
+  "employee_address": "456 Oak Avenue, Melbourne VIC 3000",
+  "pay_period": "Monthly",
+  "period_start": "2025-12-08",
+  "period_end": "2026-01-07",
+  "pay_date": "2026-01-07",
+  "annual_salary": 85000,
+  "gross_pay": 7083.333333333333,
+  "tax": 2302.0833333333335,
+  "super": 779.1666666666666,
+  "deductions": {
+    "Union Fees": 22.864006129822
+  },
+  "total_deductions": 2324.9473394631555,
+  "net_pay": 4758.385993870177,
+  "ytd_gross": 7083.333333333333,
+  "ytd_tax": 2302.0833333333335,
+  "bank_account": "346-866 59151899",
+  "pay_period_end": "2026-01-07",
+  "pay_period_gross": 7083.333333333333,
+  "employer_name": "TechCorp Pty Ltd",
+  "employer_abn": "12 345 678 901"
+}

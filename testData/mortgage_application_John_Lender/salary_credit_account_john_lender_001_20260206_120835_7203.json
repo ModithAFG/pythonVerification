@@ -1,0 +1,197 @@
+{
+  "account_holder": "John Lender",
+  "account_number": "1054372381",
+  "bsb": "633-000",
+  "bank_name": "Bendigo Bank",
+  "statement_period": {
+    "start": "2025-11-07",
+    "end": "2026-02-05"
+  },
+  "transactions": [
+    {
+      "date": "2025-11-07",
+      "description": "EFTPOS Purchase - Optus",
+      "debit": 128.38459227928865,
+      "credit": null,
+      "balance": 1981.3816494437708
+    },
+    {
+      "date": "2025-11-10",
+      "description": "EFTPOS Purchase - Uber",
+      "debit": 66.89865823675942,
+      "credit": null,
+      "balance": 1914.4829912070113
+    },
+    {
+      "date": "2025-11-13",
+      "description": "EFTPOS Purchase - Woolworths",
+      "debit": 69.4436448022598,
+      "credit": null,
+      "balance": 1845.0393464047515
+    },
+    {
+      "date": "2025-11-13",
+      "description": "EFTPOS Purchase - Aldi",
+      "debit": 178.2428010697376,
+      "credit": null,
+      "balance": 1666.796545335014
+    },
+    {
+      "date": "2025-11-14",
+      "description": "EFTPOS Purchase - Chemist Warehouse",
+      "debit": 95.00904675197467,
+      "credit": null,
+      "balance": 1571.7874985830392
+    },
+    {
+      "date": "2025-11-21",
+      "description": "EFTPOS Purchase - KFC",
+      "debit": 71.37616857689113,
+      "credit": null,
+      "balance": 1500.411330006148
+    },
+    {
+      "date": "2025-11-28",
+      "description": "Salary Credit - Ramirez, Reynolds and Hunter",
+      "debit": null,
+      "credit": 7083.333333333333,
+      "balance": 8583.744663339481
+    },
+    {
+      "date": "2025-12-02",
+      "description": "EFTPOS Purchase - Harvey Norman",
+      "debit": 161.41509028666036,
+      "credit": null,
+      "balance": 8422.32957305282
+    },
+    {
+      "date": "2025-12-07",
+      "description": "EFTPOS Purchase - Hungry Jacks",
+      "debit": 138.89348861997237,
+      "credit": null,
+      "balance": 8283.436084432848
+    },
+    {
+      "date": "2025-12-08",
+      "description": "EFTPOS Purchase - Origin Energy",
+      "debit": 174.02475215141166,
+      "credit": null,
+      "balance": 8109.4113322814355
+    },
+    {
+      "date": "2025-12-08",
+      "description": "EFTPOS Purchase - AGL Energy",
+      "debit": 108.10835614316083,
+      "credit": null,
+      "balance": 8001.302976138275
+    },
+    {
+      "date": "2025-12-11",
+      "description": "EFTPOS Purchase - Spotify",
+      "debit": 117.79167605054305,
+      "credit": null,
+      "balance": 7883.511300087732
+    },
+    {
+      "date": "2025-12-15",
+      "description": "EFTPOS Purchase - Optus",
+      "debit": 179.8703256873122,
+      "credit": null,
+      "balance": 7703.6409744004195
+    },
+    {
+      "date": "2025-12-22",
+      "description": "EFTPOS Purchase - Gloria Jeans",
+      "debit": 132.95621625093804,
+      "credit": null,
+      "balance": 7570.684758149481
+    },
+    {
+      "date": "2025-12-28",
+      "description": "Salary Credit - Hahn-Atkinson",
+      "debit": null,
+      "credit": 7083.333333333333,
+      "balance": 14654.018091482814
+    },
+    {
+      "date": "2025-12-31",
+      "description": "EFTPOS Purchase - Netflix",
+      "debit": 49.04237301668218,
+      "credit": null,
+      "balance": 14604.975718466132
+    },
+    {
+      "date": "2026-01-05",
+      "description": "EFTPOS Purchase - KFC",
+      "debit": 144.8243227009737,
+      "credit": null,
+      "balance": 14460.151395765159
+    },
+    {
+      "date": "2026-01-05",
+      "description": "EFTPOS Purchase - Amazon",
+      "debit": 61.94021067999409,
+      "credit": null,
+      "balance": 14398.211185085165
+    },
+    {
+      "date": "2026-01-06",
+      "description": "EFTPOS Purchase - Gloria Jeans",
+      "debit": 91.38585425469813,
+      "credit": null,
+      "balance": 14306.825330830467
+    },
+    {
+      "date": "2026-01-14",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 92.02453974881352,
+      "credit": null,
+      "balance": 14214.800791081652
+    },
+    {
+      "date": "2026-01-17",
+      "description": "EFTPOS Purchase - Vodafone",
+      "debit": 96.61374257388881,
+      "credit": null,
+      "balance": 14118.187048507763
+    },
+    {
+      "date": "2026-01-17",
+      "description": "EFTPOS Purchase - Shell",
+      "debit": 46.69553727587959,
+      "credit": null,
+      "balance": 14071.491511231883
+    },
+    {
+      "date": "2026-01-20",
+      "description": "EFTPOS Purchase - Hungry Jacks",
+      "debit": 109.72738179537369,
+      "credit": null,
+      "balance": 13961.76412943651
+    },
+    {
+      "date": "2026-01-23",
+      "description": "EFTPOS Purchase - Shell",
+      "debit": 83.76785111633416,
+      "credit": null,
+      "balance": 13877.996278320175
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Salary Credit - Andrews-Morgan",
+      "debit": null,
+      "credit": 7083.333333333333,
+      "balance": 20961.32961165351
+    },
+    {
+      "date": "2026-02-02",
+      "description": "EFTPOS Purchase - KFC",
+      "debit": 129.05229822991572,
+      "credit": null,
+      "balance": 20832.277313423594
+    }
+  ],
+  "opening_balance": 2109.7662417230595,
+  "closing_balance": 20832.277313423594,
+  "monthly_salary": 7083.333333333333
+}

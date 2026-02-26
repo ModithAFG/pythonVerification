@@ -1,0 +1,16 @@
+{
+  "employee_name": "Sue Smith",
+  "employee_tfn": "581 459 460",
+  "employer_name": "Westpac Banking Corporation",
+  "employer_abn": "19 527 240 312",
+  "period_start": "2024-07-01T00:00:00",
+  "period_end": "2025-06-30T00:00:00",
+  "gross_income": 95000,
+  "tax_withheld": 23242.0,
+  "super_contribution": 10450.0,
+  "lump_sum_a": 13828.006541714338,
+  "lump_sum_b": 2074.2009812571505,
+  "total_tax_withheld": 25316.20098125715,
+  "income_code": "01",
+  "employment_type": "FULL TIME"
+}

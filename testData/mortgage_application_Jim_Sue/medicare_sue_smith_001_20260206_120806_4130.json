@@ -1,0 +1,13 @@
+{
+  "first_name": "Sue",
+  "last_name": "Smith",
+  "full_name": "Sue Smith",
+  "medicare_number": "6707994516",
+  "individual_number": "6",
+  "card_number": "670799451",
+  "dob": "1982-08-15T00:00:00",
+  "card_type": "Green",
+  "issue_date": "2021-11-03",
+  "expiry_date": "2026-11-02",
+  "card_color": "Green"
+}

@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Completeness Report</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            padding: 30px 40px;
+            background: #f8f9fa;
+            border-bottom: 2px solid #e9ecef;
+        }
+        .stat-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .stat-value {
+            font-size: 2.5em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+        .stat-label {
+            color: #6c757d;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .stat-expected { color: #17a2b8; }
+        .stat-extracted { color: #28a745; }
+        .stat-missing { color: #dc3545; }
+        .stat-rate { color: #667eea; }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section-title {
+            font-size: 1.8em;
+            font-weight: 600;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+            color: #2d3748;
+        }
+        .meta-info {
+            background: #e9ecef;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+        }
+        .meta-info p {
+            margin: 8px 0;
+            color: #495057;
+        }
+        .meta-info strong {
+            color: #2d3748;
+        }
+        .progress-bar {
+            height: 30px;
+            background: #e9ecef;
+            border-radius: 15px;
+            overflow: hidden;
+            margin: 20px 0;
+        }
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #28a745 0%, #20c997 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-weight: 600;
+            transition: width 1s ease;
+        }
+        .category-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 20px 0;
+        }
+        .category-card {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            transition: transform 0.2s;
+        }
+        .category-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+        .category-header {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .category-stats {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .stat-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 8px;
+            background: white;
+            border-radius: 4px;
+        }
+        .stat-row-label {
+            font-size: 0.9em;
+            color: #6c757d;
+        }
+        .stat-row-value {
+            font-weight: 600;
+        }
+        .rate-badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.9em;
+            font-weight: 600;
+            margin-top: 10px;
+        }
+        .rate-excellent { background: #28a745; color: white; }
+        .rate-good { background: #20c997; color: white; }
+        .rate-fair { background: #ffc107; color: #212529; }
+        .rate-poor { background: #dc3545; color: white; }
+        .field-list {
+            margin: 20px 0;
+        }
+        .field-item {
+            background: #f8f9fa;
+            border-left: 4px solid #dc3545;
+            padding: 15px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .field-item.extracted {
+            border-left-color: #28a745;
+            background: #f1f9f4;
+        }
+        .field-category {
+            font-size: 0.85em;
+            color: #6c757d;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        .field-person {
+            font-size: 1.1em;
+            font-weight: 600;
+            color: #2d3748;
+            margin-bottom: 5px;
+        }
+        .field-detail {
+            font-size: 0.95em;
+            color: #495057;
+            margin: 5px 0;
+        }
+        .field-value {
+            font-family: 'Courier New', monospace;
+            background: white;
+            padding: 8px 12px;
+            border-radius: 4px;
+            margin: 8px 0;
+            display: inline-block;
+        }
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 12px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-left: 10px;
+        }
+        .badge-success { background: #28a745; color: white; }
+        .badge-danger { background: #dc3545; color: white; }
+        .footer {
+            text-align: center;
+            padding: 20px;
+            background: #f8f9fa;
+            color: #6c757d;
+            font-size: 0.9em;
+        }
+        .group-section {
+            margin-bottom: 20px;
+            border: 1px solid #e9ecef;
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        .group-header {
+            background: #f8f9fa;
+            padding: 15px 20px;
+            cursor: pointer;
+            user-select: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.2s;
+        }
+        .group-header:hover {
+            background: #e9ecef;
+        }
+        .group-title {
+            font-size: 1.2em;
+            font-weight: 600;
+            color: #2d3748;
+        }
+        .group-toggle {
+            font-size: 1.5em;
+            color: #6c757d;
+            transition: transform 0.3s;
+        }
+        .group-toggle.open {
+            transform: rotate(180deg);
+        }
+        .group-content {
+            padding: 20px;
+            display: none;
+        }
+        .group-content.open {
+            display: block;
+        }
+    </style>
+    <script>
+        function toggleGroup(id) {
+            const content = document.getElementById('group-' + id);
+            const toggle = document.getElementById('toggle-' + id);
+            content.classList.toggle('open');
+            toggle.classList.toggle('open');
+        }
+        
+        // Expand all groups on load
+        window.addEventListener('DOMContentLoaded', function() {
+            document.querySelectorAll('.group-content').forEach(function(el) {
+                el.classList.add('open');
+            });
+            document.querySelectorAll('.group-toggle').forEach(function(el) {
+                el.classList.add('open');
+            });
+        });
+    </script>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Data Completeness Report</h1>
+            <p>February 24, 2026 at 01:03 PM</p>
+        </div>
+        
+        <div class="stats">
+            <div class="stat-card">
+                <div class="stat-value stat-expected">📋 15</div>
+                <div class="stat-label">Expected Fields</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value stat-extracted">✓ 15</div>
+                <div class="stat-label">Extracted</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value stat-missing">✗ 0</div>
+                <div class="stat-label">Missing</div>
+            </div>
+            <div class="stat-card">
+                <div class="stat-value stat-rate">100.0%</div>
+                <div class="stat-label">Extraction Rate</div>
+            </div>
+        </div>
+        
+        <div class="content">
+            <div class="meta-info">
+                <p><strong>📁 Aggregated File:</strong> volt3.json</p>
+                <p><strong>📂 Source Directory:</strong> testData\jameVolt2</p>
+                <p><strong>🔍 Direction:</strong> testData → toolResults (Checking Completeness)</p>
+            </div>
+            
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 100.0%">100.0%</div>
+            </div>
+            
+            <div class="section">
+                <h2 class="section-title">📊 Completeness by Category</h2>
+                <div class="category-grid">
+
+                    <div class="category-card">
+                        <div class="category-header">
+                            <span>👤 Personal Info</span>
+                        </div>
+                        <div class="category-stats">
+                            <div class="stat-row">
+                                <span class="stat-row-label">Expected:</span>
+                                <span class="stat-row-value">6</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Extracted:</span>
+                                <span class="stat-row-value" style="color: #28a745;">✓ 6</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Missing:</span>
+                                <span class="stat-row-value" style="color: #dc3545;">✗ 0</span>
+                            </div>
+                        </div>
+                        <div class="rate-badge rate-excellent">
+                            100.0% Complete
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-header">
+                            <span>🆔 Identification</span>
+                        </div>
+                        <div class="category-stats">
+                            <div class="stat-row">
+                                <span class="stat-row-label">Expected:</span>
+                                <span class="stat-row-value">3</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Extracted:</span>
+                                <span class="stat-row-value" style="color: #28a745;">✓ 3</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Missing:</span>
+                                <span class="stat-row-value" style="color: #dc3545;">✗ 0</span>
+                            </div>
+                        </div>
+                        <div class="rate-badge rate-excellent">
+                            100.0% Complete
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-header">
+                            <span>💼 Employment</span>
+                        </div>
+                        <div class="category-stats">
+                            <div class="stat-row">
+                                <span class="stat-row-label">Expected:</span>
+                                <span class="stat-row-value">2</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Extracted:</span>
+                                <span class="stat-row-value" style="color: #28a745;">✓ 2</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Missing:</span>
+                                <span class="stat-row-value" style="color: #dc3545;">✗ 0</span>
+                            </div>
+                        </div>
+                        <div class="rate-badge rate-excellent">
+                            100.0% Complete
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-header">
+                            <span>💰 Assets</span>
+                        </div>
+                        <div class="category-stats">
+                            <div class="stat-row">
+                                <span class="stat-row-label">Expected:</span>
+                                <span class="stat-row-value">3</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Extracted:</span>
+                                <span class="stat-row-value" style="color: #28a745;">✓ 3</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Missing:</span>
+                                <span class="stat-row-value" style="color: #dc3545;">✗ 0</span>
+                            </div>
+                        </div>
+                        <div class="rate-badge rate-excellent">
+                            100.0% Complete
+                        </div>
+                    </div>
+
+                    <div class="category-card">
+                        <div class="category-header">
+                            <span>🏠 Liabilities</span>
+                        </div>
+                        <div class="category-stats">
+                            <div class="stat-row">
+                                <span class="stat-row-label">Expected:</span>
+                                <span class="stat-row-value">1</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Extracted:</span>
+                                <span class="stat-row-value" style="color: #28a745;">✓ 1</span>
+                            </div>
+                            <div class="stat-row">
+                                <span class="stat-row-label">Missing:</span>
+                                <span class="stat-row-value" style="color: #dc3545;">✗ 0</span>
+                            </div>
+                        </div>
+                        <div class="rate-badge rate-excellent">
+                            100.0% Complete
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="section">
+                <h2 class="section-title">✓ Successfully Extracted Fields</h2>
+                <div class="group-section">
+                    <div class="group-header" onclick="toggleGroup(2)">
+                        <div class="group-title">Fields Found in Aggregated JSON</div>
+                        <span class="group-toggle" id="toggle-2">▼</span>
+                    </div>
+                    <div class="group-content" id="group-2">
+                        <div class="field-list">
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    PERSONAL INFO
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> first_name</div>
+                                <div class="field-value">James</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    PERSONAL INFO
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> last_name</div>
+                                <div class="field-value">Volt</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    PERSONAL INFO
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> dob</div>
+                                <div class="field-value">1978-11-22T00:00:00</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    PERSONAL INFO
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> gender</div>
+                                <div class="field-value">M</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    PERSONAL INFO
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> address</div>
+                                <div class="field-value">7 Samantha Circus</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    PERSONAL INFO
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> phone</div>
+                                <div class="field-value">0439 782 786</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    IDENTIFICATION
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> drivers_licence</div>
+                                <div class="field-value">57744203</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    IDENTIFICATION
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> drivers_licence</div>
+                                <div class="field-value">57744203</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    IDENTIFICATION
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> medicare</div>
+                                <div class="field-value">7705647129 / 9</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    EMPLOYMENT
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> employment</div>
+                                <div class="field-value">TechCorp Pty Ltd: $12,500.00</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    EMPLOYMENT
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> employment</div>
+                                <div class="field-value">TechCorp Pty Ltd: $12,500.00</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    ASSETS
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> bank_account</div>
+                                <div class="field-value">BSB: 062-000 | Account: 1490571423 | Balance: $18,479.64</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    ASSETS
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> bank_account</div>
+                                <div class="field-value">BSB: 013-000 | Account: 0814188963 | Balance: $21,771.79</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    ASSETS
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 Account James</div>
+                                <div class="field-detail"><strong>Field:</strong> bank_account</div>
+                                <div class="field-value">BSB: 032-000 | Account: 0863665821 | Balance: $36,405.80</div>
+                            </div>
+
+                            <div class="field-item extracted">
+                                <div class="field-category">
+                                    LIABILITIES
+                                    <span class="badge badge-success">EXTRACTED</span>
+                                </div>
+                                <div class="field-person">👤 James Volt</div>
+                                <div class="field-detail"><strong>Field:</strong> liability</div>
+                                <div class="field-value">Westpac: Account 2924805213 | Balance: $565,730.85</div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+        
+        <div class="footer">
+            Generated by Completeness Verification System | 2026-02-24 13:03:55
+        </div>
+    </div>
+</body>
+</html>

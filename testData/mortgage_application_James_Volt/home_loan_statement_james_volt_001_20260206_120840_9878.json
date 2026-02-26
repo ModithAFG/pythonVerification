@@ -1,0 +1,58 @@
+{
+  "account_holder": "James Volt",
+  "loan_account_number": "3594142516",
+  "bank_name": "ANZ",
+  "loan_amount": 732383.3017055041,
+  "interest_rate": 3.6657368078945542,
+  "term_years": 25,
+  "monthly_payment": 3731.904356140128,
+  "statement_period": {
+    "start": "2025-08-09",
+    "end": "2026-02-05"
+  },
+  "payments": [
+    {
+      "date": "2025-08-01",
+      "payment_amount": 3731.904356140128,
+      "principal_amount": 888.7740881588866,
+      "interest_amount": 2843.1302679812416,
+      "remaining_balance": 731494.5276173452
+    },
+    {
+      "date": "2025-09-01",
+      "payment_amount": 3731.904356140128,
+      "principal_amount": 710.813628015695,
+      "interest_amount": 3021.090728124433,
+      "remaining_balance": 730783.7139893295
+    },
+    {
+      "date": "2025-10-01",
+      "payment_amount": 3731.904356140128,
+      "principal_amount": 727.3195426658708,
+      "interest_amount": 3004.5848134742573,
+      "remaining_balance": 730056.3944466637
+    },
+    {
+      "date": "2025-11-01",
+      "payment_amount": 3731.904356140128,
+      "principal_amount": 1597.6721021885219,
+      "interest_amount": 2134.2322539516063,
+      "remaining_balance": 728458.7223444751
+    },
+    {
+      "date": "2025-12-01",
+      "payment_amount": 3731.904356140128,
+      "principal_amount": 1390.8658955240462,
+      "interest_amount": 2341.038460616082,
+      "remaining_balance": 727067.8564489511
+    },
+    {
+      "date": "2026-01-01",
+      "payment_amount": 3731.904356140128,
+      "principal_amount": 1355.2343204413064,
+      "interest_amount": 2376.6700356988217,
+      "remaining_balance": 725712.6221285098
+    }
+  ],
+  "current_balance": 725712.6221285098
+}

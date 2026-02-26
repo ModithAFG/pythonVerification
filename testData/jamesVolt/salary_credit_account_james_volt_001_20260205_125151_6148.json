@@ -1,0 +1,295 @@
+{
+  "account_holder": "James Volt",
+  "account_number": "0863665821",
+  "bsb": "032-000",
+  "bank_name": "Westpac",
+  "statement_period": {
+    "start": "2025-11-06",
+    "end": "2026-02-04"
+  },
+  "transactions": [
+    {
+      "date": "2025-11-10",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 110.1764537757093,
+      "credit": null,
+      "balance": 2927.223828426177
+    },
+    {
+      "date": "2025-11-11",
+      "description": "EFTPOS Purchase - Harvey Norman",
+      "debit": 122.27019168192543,
+      "credit": null,
+      "balance": 2804.9536367442515
+    },
+    {
+      "date": "2025-11-11",
+      "description": "EFTPOS Purchase - Officeworks",
+      "debit": 141.64904827790804,
+      "credit": null,
+      "balance": 2663.3045884663434
+    },
+    {
+      "date": "2025-11-13",
+      "description": "EFTPOS Purchase - Woolworths",
+      "debit": 80.28224247302816,
+      "credit": null,
+      "balance": 2583.0223459933154
+    },
+    {
+      "date": "2025-11-14",
+      "description": "EFTPOS Purchase - Shell",
+      "debit": 144.13632428894817,
+      "credit": null,
+      "balance": 2438.886021704367
+    },
+    {
+      "date": "2025-11-17",
+      "description": "EFTPOS Purchase - Uber Eats",
+      "debit": 73.56366438363332,
+      "credit": null,
+      "balance": 2365.3223573207338
+    },
+    {
+      "date": "2025-11-20",
+      "description": "EFTPOS Purchase - Amazon",
+      "debit": 59.83812032119202,
+      "credit": null,
+      "balance": 2305.4842369995417
+    },
+    {
+      "date": "2025-11-22",
+      "description": "EFTPOS Purchase - Woolworths",
+      "debit": 35.44398678442716,
+      "credit": null,
+      "balance": 2270.0402502151146
+    },
+    {
+      "date": "2025-11-22",
+      "description": "EFTPOS Purchase - Shell",
+      "debit": 58.043516856503466,
+      "credit": null,
+      "balance": 2211.996733358611
+    },
+    {
+      "date": "2025-11-23",
+      "description": "EFTPOS Purchase - Bunnings",
+      "debit": 78.71801843019739,
+      "credit": null,
+      "balance": 2133.2787149284136
+    },
+    {
+      "date": "2025-11-24",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 105.72065888685175,
+      "credit": null,
+      "balance": 2027.558056041562
+    },
+    {
+      "date": "2025-11-26",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 75.15561084992214,
+      "credit": null,
+      "balance": 1952.4024451916398
+    },
+    {
+      "date": "2025-11-28",
+      "description": "Salary Credit - Gardner-White",
+      "debit": null,
+      "credit": 12500.0,
+      "balance": 14452.40244519164
+    },
+    {
+      "date": "2025-12-04",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 157.31233571562078,
+      "credit": null,
+      "balance": 14295.09010947602
+    },
+    {
+      "date": "2025-12-05",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 171.75436620323595,
+      "credit": null,
+      "balance": 14123.335743272783
+    },
+    {
+      "date": "2025-12-07",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 136.7668512379018,
+      "credit": null,
+      "balance": 13986.56889203488
+    },
+    {
+      "date": "2025-12-09",
+      "description": "EFTPOS Purchase - Subway",
+      "debit": 193.32127510201542,
+      "credit": null,
+      "balance": 13793.247616932866
+    },
+    {
+      "date": "2025-12-10",
+      "description": "EFTPOS Purchase - Netflix",
+      "debit": 179.18399907825193,
+      "credit": null,
+      "balance": 13614.063617854614
+    },
+    {
+      "date": "2025-12-11",
+      "description": "EFTPOS Purchase - Shell",
+      "debit": 190.0403346805763,
+      "credit": null,
+      "balance": 13424.023283174038
+    },
+    {
+      "date": "2025-12-17",
+      "description": "EFTPOS Purchase - Uber",
+      "debit": 140.43550766197336,
+      "credit": null,
+      "balance": 13283.587775512064
+    },
+    {
+      "date": "2025-12-20",
+      "description": "EFTPOS Purchase - Stan",
+      "debit": 72.96349441993544,
+      "credit": null,
+      "balance": 13210.624281092129
+    },
+    {
+      "date": "2025-12-24",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 43.855584152785745,
+      "credit": null,
+      "balance": 13166.768696939343
+    },
+    {
+      "date": "2025-12-24",
+      "description": "EFTPOS Purchase - Menulog",
+      "debit": 118.86132349479892,
+      "credit": null,
+      "balance": 13047.907373444545
+    },
+    {
+      "date": "2025-12-28",
+      "description": "Salary Credit - Gaines-Allison",
+      "debit": null,
+      "credit": 12500.0,
+      "balance": 25547.907373444545
+    },
+    {
+      "date": "2025-12-30",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 52.156381863565315,
+      "credit": null,
+      "balance": 25495.75099158098
+    },
+    {
+      "date": "2026-01-03",
+      "description": "EFTPOS Purchase - IGA",
+      "debit": 36.41397491968879,
+      "credit": null,
+      "balance": 25459.33701666129
+    },
+    {
+      "date": "2026-01-05",
+      "description": "EFTPOS Purchase - 7-Eleven",
+      "debit": 155.7691898828844,
+      "credit": null,
+      "balance": 25303.567826778406
+    },
+    {
+      "date": "2026-01-10",
+      "description": "EFTPOS Purchase - Uber Eats",
+      "debit": 142.92364272360072,
+      "credit": null,
+      "balance": 25160.644184054807
+    },
+    {
+      "date": "2026-01-11",
+      "description": "EFTPOS Purchase - Chemist Warehouse",
+      "debit": 86.5780117529809,
+      "credit": null,
+      "balance": 25074.066172301827
+    },
+    {
+      "date": "2026-01-12",
+      "description": "EFTPOS Purchase - Coles",
+      "debit": 35.07851296780497,
+      "credit": null,
+      "balance": 25038.987659334023
+    },
+    {
+      "date": "2026-01-13",
+      "description": "EFTPOS Purchase - Bunnings",
+      "debit": 71.03798121822004,
+      "credit": null,
+      "balance": 24967.9496781158
+    },
+    {
+      "date": "2026-01-13",
+      "description": "EFTPOS Purchase - eBay",
+      "debit": 70.76595999983834,
+      "credit": null,
+      "balance": 24897.183718115964
+    },
+    {
+      "date": "2026-01-16",
+      "description": "EFTPOS Purchase - Aldi",
+      "debit": 198.3724306712565,
+      "credit": null,
+      "balance": 24698.811287444707
+    },
+    {
+      "date": "2026-01-18",
+      "description": "EFTPOS Purchase - Woolworths",
+      "debit": 84.2786427056605,
+      "credit": null,
+      "balance": 24614.532644739047
+    },
+    {
+      "date": "2026-01-19",
+      "description": "EFTPOS Purchase - Priceline",
+      "debit": 194.43082791645463,
+      "credit": null,
+      "balance": 24420.101816822593
+    },
+    {
+      "date": "2026-01-21",
+      "description": "EFTPOS Purchase - Telstra",
+      "debit": 146.74838446550848,
+      "credit": null,
+      "balance": 24273.353432357086
+    },
+    {
+      "date": "2026-01-24",
+      "description": "EFTPOS Purchase - Bunnings",
+      "debit": 103.44695264267709,
+      "credit": null,
+      "balance": 24169.90647971441
+    },
+    {
+      "date": "2026-01-24",
+      "description": "EFTPOS Purchase - Uber",
+      "debit": 108.09025153297766,
+      "credit": null,
+      "balance": 24061.816228181433
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Salary Credit - Torres-Dorsey",
+      "debit": null,
+      "credit": 12500.0,
+      "balance": 36561.81622818143
+    },
+    {
+      "date": "2026-02-01",
+      "description": "EFTPOS Purchase - JB Hi-Fi",
+      "debit": 156.0164103127361,
+      "credit": null,
+      "balance": 36405.79981786869
+    }
+  ],
+  "opening_balance": 3037.4002822018865,
+  "closing_balance": 36405.79981786869,
+  "monthly_salary": 12500.0
+}

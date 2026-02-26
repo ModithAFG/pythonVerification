@@ -1,0 +1,13 @@
+{
+  "first_name": "James",
+  "last_name": "Volt",
+  "full_name": "James Volt",
+  "medicare_number": "7705647129",
+  "individual_number": "9",
+  "card_number": "770564712",
+  "dob": "1978-11-22T00:00:00",
+  "card_type": "Green",
+  "issue_date": "2023-05-24",
+  "expiry_date": "2028-05-22",
+  "card_color": "Green"
+}

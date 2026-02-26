@@ -1,0 +1,131 @@
+{
+  "organization": "Westpac Customer Care",
+  "call_date": "2026-01-29",
+  "call_start_time": "06:17:56.128117",
+  "call_end_time": "06:22:56.128117",
+  "call_duration": "5 minutes",
+  "agent_name": "John",
+  "agent_id": "AG8170",
+  "customer_name": "John Lender",
+  "customer_phone": "0452 637 439",
+  "call_reference": "CALL79590108",
+  "recording_id": "REC8823526733",
+  "conversation": [
+    {
+      "timestamp": "2026-01-29T06:17:56.128117",
+      "speaker": "Agent",
+      "text": "Good morning, thank you for calling ABC Mortgage Brokers. My name is David, how can I help you today?"
+    },
+    {
+      "timestamp": "2026-01-29T06:18:10.128117",
+      "speaker": "Customer",
+      "text": "Hi David, I'm looking to refinance my home loan and wanted to discuss my options."
+    },
+    {
+      "timestamp": "2026-01-29T06:18:15.128117",
+      "speaker": "Agent",
+      "text": "I'd be happy to help with that. First, could you please confirm your full name and the property address?"
+    },
+    {
+      "timestamp": "2026-01-29T06:18:30.128117",
+      "speaker": "Customer",
+      "text": "Yes, I'm John Smith and the property is at 123 Main Street, Sydney."
+    },
+    {
+      "timestamp": "2026-01-29T06:18:41.128117",
+      "speaker": "Agent",
+      "text": "Thank you, John. Now, to give you the best advice, I need to understand your current financial situation. Could you tell me about your income?"
+    },
+    {
+      "timestamp": "2026-01-29T06:18:52.128117",
+      "speaker": "Customer",
+      "text": "Sure, I earn $95,000 per year from my job as a software engineer. My wife earns $75,000 as a teacher."
+    },
+    {
+      "timestamp": "2026-01-29T06:19:06.128117",
+      "speaker": "Agent",
+      "text": "Great, so combined household income of $170,000 annually. Do you have any other sources of income or investments?"
+    },
+    {
+      "timestamp": "2026-01-29T06:19:15.128117",
+      "speaker": "Customer",
+      "text": "No, that's our main income. We do have some superannuation but nothing that generates regular income."
+    },
+    {
+      "timestamp": "2026-01-29T06:19:23.128117",
+      "speaker": "Agent",
+      "text": "Understood. Now, let's talk about your expenses. What's your current home loan repayment?"
+    },
+    {
+      "timestamp": "2026-01-29T06:19:31.128117",
+      "speaker": "Customer",
+      "text": "Our current mortgage is $450,000 at 6.5% interest, and we pay about $2,800 per month including principal and interest."
+    },
+    {
+      "timestamp": "2026-01-29T06:19:46.128117",
+      "speaker": "Agent",
+      "text": "Okay, and what about other expenses? Do you have any credit cards, personal loans, or other debts?"
+    },
+    {
+      "timestamp": "2026-01-29T06:19:59.128117",
+      "speaker": "Customer",
+      "text": "We have one credit card with a $5,000 limit, balance is usually around $2,000. No other debts."
+    },
+    {
+      "timestamp": "2026-01-29T06:20:05.128117",
+      "speaker": "Agent",
+      "text": "Good. And living expenses - rent, utilities, groceries, etc.?"
+    },
+    {
+      "timestamp": "2026-01-29T06:20:16.128117",
+      "speaker": "Customer",
+      "text": "Our living expenses are about $4,500 per month including everything except the mortgage."
+    },
+    {
+      "timestamp": "2026-01-29T06:20:30.128117",
+      "speaker": "Agent",
+      "text": "Perfect. Now, what are your goals for this refinance? Are you looking to reduce monthly payments, switch to a fixed rate, or access equity?"
+    },
+    {
+      "timestamp": "2026-01-29T06:20:37.128117",
+      "speaker": "Customer",
+      "text": "Mainly to reduce our monthly payments and maybe get a better interest rate. We're also thinking about renovating in the next year."
+    },
+    {
+      "timestamp": "2026-01-29T06:20:47.128117",
+      "speaker": "Agent",
+      "text": "That makes sense. Based on what you've told me, I think we can definitely improve your situation. Let me run some numbers and get back to you with options."
+    },
+    {
+      "timestamp": "2026-01-29T06:20:59.128117",
+      "speaker": "Customer",
+      "text": "Sounds good. How long will that take?"
+    },
+    {
+      "timestamp": "2026-01-29T06:21:12.128117",
+      "speaker": "Agent",
+      "text": "I'll have some preliminary options for you within 24 hours. We'll need to provide some documentation to get formal quotes."
+    },
+    {
+      "timestamp": "2026-01-29T06:21:17.128117",
+      "speaker": "Customer",
+      "text": "Okay, what documents do you need?"
+    },
+    {
+      "timestamp": "2026-01-29T06:21:25.128117",
+      "speaker": "Agent",
+      "text": "Typically we need recent payslips, bank statements, tax returns, and proof of income. I can send you a full list."
+    },
+    {
+      "timestamp": "2026-01-29T06:21:32.128117",
+      "speaker": "Customer",
+      "text": "Alright, thanks David. I look forward to hearing from you."
+    },
+    {
+      "timestamp": "2026-01-29T06:21:39.128117",
+      "speaker": "Agent",
+      "text": "Thank you for your time, John. I'll be in touch soon. Have a great day!"
+    }
+  ],
+  "scenario": "mortgage_fact_find"
+}

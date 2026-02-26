@@ -1,0 +1,58 @@
+{
+  "account_holder": "Sue Smith",
+  "loan_account_number": "1584918376",
+  "bank_name": "Bendigo Bank",
+  "loan_amount": 761834.9101131803,
+  "interest_rate": 5.419196899034526,
+  "term_years": 30,
+  "monthly_payment": 4287.071273291242,
+  "statement_period": {
+    "start": "2025-08-09",
+    "end": "2026-02-05"
+  },
+  "payments": [
+    {
+      "date": "2025-08-01",
+      "payment_amount": 4287.071273291242,
+      "principal_amount": 1803.0686701378936,
+      "interest_amount": 2484.002603153348,
+      "remaining_balance": 760031.8414430424
+    },
+    {
+      "date": "2025-09-01",
+      "payment_amount": 4287.071273291242,
+      "principal_amount": 1962.6528797471724,
+      "interest_amount": 2324.418393544069,
+      "remaining_balance": 758069.1885632952
+    },
+    {
+      "date": "2025-10-01",
+      "payment_amount": 4287.071273291242,
+      "principal_amount": 2337.098563806392,
+      "interest_amount": 1949.9727094848495,
+      "remaining_balance": 755732.0899994888
+    },
+    {
+      "date": "2025-11-01",
+      "payment_amount": 4287.071273291242,
+      "principal_amount": 1512.7478675305179,
+      "interest_amount": 2774.3234057607237,
+      "remaining_balance": 754219.3421319582
+    },
+    {
+      "date": "2025-12-01",
+      "payment_amount": 4287.071273291242,
+      "principal_amount": 1265.7611638612775,
+      "interest_amount": 3021.310109429964,
+      "remaining_balance": 752953.580968097
+    },
+    {
+      "date": "2026-01-01",
+      "payment_amount": 4287.071273291242,
+      "principal_amount": 1907.7163413586286,
+      "interest_amount": 2379.354931932613,
+      "remaining_balance": 751045.8646267384
+    }
+  ],
+  "current_balance": 751045.8646267384
+}

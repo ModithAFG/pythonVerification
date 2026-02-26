@@ -1,0 +1,315 @@
+{
+  "bank_name": "ANZ",
+  "bsb": "013-000",
+  "account_number": "9235203633",
+  "account_name": "James Volt",
+  "account_type": "Savings Account",
+  "address": "789 Pine Road, Brisbane QLD 4000",
+  "statement_period_start": "2026-01-06",
+  "statement_period_end": "2026-02-05",
+  "opening_balance": 3966.8399389189876,
+  "closing_balance": 6.106599415180824,
+  "transactions": [
+    {
+      "date": "2026-01-07",
+      "description": "Direct Debit",
+      "debit": 891.3500969902058,
+      "credit": null,
+      "balance": 3075.489841928782
+    },
+    {
+      "date": "2026-01-08",
+      "description": "ATM Withdrawal - Fox Entrance ATM",
+      "debit": 20,
+      "credit": null,
+      "balance": 3055.489841928782
+    },
+    {
+      "date": "2026-01-08",
+      "description": "Bill Payment - AGL",
+      "debit": 149.4459908209412,
+      "credit": null,
+      "balance": 2906.043851107841
+    },
+    {
+      "date": "2026-01-10",
+      "description": "Direct Debit",
+      "debit": 971.2940709594093,
+      "credit": null,
+      "balance": 1934.7497801484317
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Direct Debit",
+      "debit": 314.0824104242531,
+      "credit": null,
+      "balance": 1620.6673697241786
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Bill Payment - AGL",
+      "debit": 285.7148410453477,
+      "credit": null,
+      "balance": 1334.9525286788307
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Direct Debit",
+      "debit": 567.6352135705126,
+      "credit": null,
+      "balance": 767.3173151083181
+    },
+    {
+      "date": "2026-01-12",
+      "description": "Transfer Out",
+      "debit": 364.7520882793035,
+      "credit": null,
+      "balance": 402.5652268290146
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Transfer In - James Volt",
+      "debit": null,
+      "credit": 344.24412759602194,
+      "balance": 746.8093544250365
+    },
+    {
+      "date": "2026-01-13",
+      "description": "Bill Payment - Telstra",
+      "debit": 193.78470041981097,
+      "credit": null,
+      "balance": 553.0246540052256
+    },
+    {
+      "date": "2026-01-15",
+      "description": "ATM Withdrawal - Austin Deviation ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 353.02465400522556
+    },
+    {
+      "date": "2026-01-15",
+      "description": "Transfer In - James Volt",
+      "debit": null,
+      "credit": 481.0310080823013,
+      "balance": 834.0556620875268
+    },
+    {
+      "date": "2026-01-17",
+      "description": "Transfer Out",
+      "debit": 990.4786426725344,
+      "credit": null,
+      "balance": -156.42298058500762
+    },
+    {
+      "date": "2026-01-18",
+      "description": "Direct Debit",
+      "debit": 266.2332300471338,
+      "credit": null,
+      "balance": -422.65621063214144
+    },
+    {
+      "date": "2026-01-18",
+      "description": "Direct Debit",
+      "debit": 590.7613359271558,
+      "credit": null,
+      "balance": -1013.4175465592972
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Salary Credit - Parker, Hill and Edwards",
+      "debit": null,
+      "credit": 5486.8014804066115,
+      "balance": 4473.383933847314
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Refund - James Volt",
+      "debit": null,
+      "credit": 396.94007936677593,
+      "balance": 4870.32401321409
+    },
+    {
+      "date": "2026-01-19",
+      "description": "Direct Debit",
+      "debit": 752.9924092804781,
+      "credit": null,
+      "balance": 4117.331603933611
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Online Purchase - AGL Energy",
+      "debit": 247.73664037387658,
+      "credit": null,
+      "balance": 3869.594963559735
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Direct Debit",
+      "debit": 867.7894160613675,
+      "credit": null,
+      "balance": 3001.8055474983676
+    },
+    {
+      "date": "2026-01-20",
+      "description": "ATM Withdrawal - Thomas Esplanade ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 2801.8055474983676
+    },
+    {
+      "date": "2026-01-20",
+      "description": "Bill Payment - AGL",
+      "debit": 497.72129595865437,
+      "credit": null,
+      "balance": 2304.084251539713
+    },
+    {
+      "date": "2026-01-21",
+      "description": "ATM Withdrawal - Mason Trunkway ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 2104.084251539713
+    },
+    {
+      "date": "2026-01-22",
+      "description": "Refund - James Volt",
+      "debit": null,
+      "credit": 126.14680450942406,
+      "balance": 2230.231056049137
+    },
+    {
+      "date": "2026-01-23",
+      "description": "Deposit - James Volt",
+      "debit": null,
+      "credit": 75.00103360510491,
+      "balance": 2305.232089654242
+    },
+    {
+      "date": "2026-01-25",
+      "description": "ATM Withdrawal - Spears Circuit ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 2105.232089654242
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 30.952691881641925,
+      "balance": 2136.1847815358838
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Transfer Out",
+      "debit": 103.93597520751592,
+      "credit": null,
+      "balance": 2032.248806328368
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Online Purchase - Caltex",
+      "debit": 50.92070642216211,
+      "credit": null,
+      "balance": 1981.3280999062058
+    },
+    {
+      "date": "2026-01-26",
+      "description": "Refund - James Volt",
+      "debit": null,
+      "credit": 225.57278932461068,
+      "balance": 2206.9008892308166
+    },
+    {
+      "date": "2026-01-27",
+      "description": "Deposit - James Volt",
+      "debit": null,
+      "credit": 59.80765458396035,
+      "balance": 2266.708543814777
+    },
+    {
+      "date": "2026-01-28",
+      "description": "Deposit - James Volt",
+      "debit": null,
+      "credit": 115.05051717490214,
+      "balance": 2381.7590609896793
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Refund - James Volt",
+      "debit": null,
+      "credit": 230.9097227270931,
+      "balance": 2612.6687837167724
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Interest Credit",
+      "debit": null,
+      "credit": 29.813099028394166,
+      "balance": 2642.481882745167
+    },
+    {
+      "date": "2026-01-29",
+      "description": "Refund - James Volt",
+      "debit": null,
+      "credit": 225.7073001898963,
+      "balance": 2868.189182935063
+    },
+    {
+      "date": "2026-01-30",
+      "description": "ATM Withdrawal - Sarah Quadrant ATM",
+      "debit": 200,
+      "credit": null,
+      "balance": 2668.189182935063
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Direct Debit",
+      "debit": 547.1687888675134,
+      "credit": null,
+      "balance": 2121.0203940675497
+    },
+    {
+      "date": "2026-02-01",
+      "description": "Direct Debit",
+      "debit": 478.7599122720225,
+      "credit": null,
+      "balance": 1642.260481795527
+    },
+    {
+      "date": "2026-02-02",
+      "description": "Online Purchase - Gloria Jeans",
+      "debit": 294.35972164838324,
+      "credit": null,
+      "balance": 1347.900760147144
+    },
+    {
+      "date": "2026-02-03",
+      "description": "Transfer In - James Volt",
+      "debit": null,
+      "credit": 171.25975439778284,
+      "balance": 1519.1605145449269
+    },
+    {
+      "date": "2026-02-04",
+      "description": "Transfer Out",
+      "debit": 963.0587945062538,
+      "credit": null,
+      "balance": 556.1017200386731
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Online Purchase - Woolworths",
+      "debit": 62.859437815255205,
+      "credit": null,
+      "balance": 493.2422822234179
+    },
+    {
+      "date": "2026-02-05",
+      "description": "Bill Payment - Origin",
+      "debit": 487.13568280823705,
+      "credit": null,
+      "balance": 6.106599415180824
+    }
+  ]
+}
